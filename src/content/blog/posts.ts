@@ -19,6 +19,8 @@ export type BlogCategory = (typeof BLOG_CATEGORIES)[number];
 export interface BlogPost {
   slug: string;
   title: string;
+  /** Shorter title for search results, when the headline is long. */
+  seoTitle?: string;
   excerpt: string;
   category: BlogCategory;
   tags: string[];
@@ -34,6 +36,7 @@ const POSTS: BlogPost[] = [
   {
     slug: 'student-acquisition-funnel-for-academies',
     title: 'How to Plan a Student Acquisition Funnel for Your Academy',
+    seoTitle: 'Student Acquisition Funnel for Academies',
     excerpt:
       'Map every step from first ad impression to enrolment, so you know where enquiries come from and where they quietly drop off.',
     category: 'Education Growth',
@@ -83,6 +86,7 @@ Want help mapping your funnel? Our [Lead Generation & Nurturing](/services/digit
   {
     slug: 'track-course-enquiries-from-google-ads',
     title: 'Tracking Course Enquiries from Google Ads: A Practical Setup Checklist',
+    seoTitle: 'Track Course Enquiries from Google Ads',
     excerpt:
       'If your ads report clicks but not enquiries, you are optimising for the wrong thing. Here is how to send real form submissions back as conversions.',
     category: 'Digital Marketing',
@@ -129,6 +133,7 @@ Need a second pair of eyes? See our [Analytics & Conversion Tracking](/services/
   {
     slug: 'monthly-social-media-content-calendar',
     title: 'Building a Monthly Social Media Content Calendar Your Team Will Actually Use',
+    seoTitle: 'Monthly Social Media Content Calendar',
     excerpt:
       'A content calendar only works if it is simple enough to keep updated. A practical structure for pillars, formats and approvals.',
     category: 'Social Media',
@@ -177,6 +182,7 @@ Our [Content Planning & Calendars](/services/social-media-marketing/content-plan
   {
     slug: 'local-seo-for-coaching-centres',
     title: 'Local SEO for Coaching Centres and Training Institutes',
+    seoTitle: 'Local SEO for Coaching Centres',
     excerpt:
       'Most students search with a location in mind. How to show up for "course near me" searches with your profile, pages and structured data.',
     category: 'SEO & Search',
@@ -278,6 +284,7 @@ See how we approach [Reels & Short-Form Video](/services/social-media-marketing/
   {
     slug: 'utm-tagging-for-student-enquiries',
     title: 'UTM Tagging: Know Which Campaign Brought Each Student Enquiry',
+    seoTitle: 'UTM Tagging for Student Enquiries',
     excerpt:
       'A five-minute habit that turns "it came from Instagram, probably" into data you can act on. Naming rules, examples and common mistakes.',
     category: 'Digital Marketing',

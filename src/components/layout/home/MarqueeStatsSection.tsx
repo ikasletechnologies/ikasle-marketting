@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Briefcase, Trophy, Users, Clock } from 'lucide-react';
+import { AWARDS, CUSTOMERS_K, PROJECTS_K, yearsOfExperience } from '../../../lib/company';
 import './MarqueeStatsSection.css';
 
 interface MarqueeItem {
@@ -30,7 +31,7 @@ interface StatItem {
 const STATS: StatItem[] = [
   {
     num: '01',
-    target: 7,
+    target: PROJECTS_K,
     suffix: 'K',
     label: 'Projects Completed',
     tag: 'Delivered',
@@ -39,7 +40,7 @@ const STATS: StatItem[] = [
   },
   {
     num: '02',
-    target: 16,
+    target: AWARDS,
     suffix: '',
     label: 'Honorable Award',
     tag: 'Recognized',
@@ -49,7 +50,7 @@ const STATS: StatItem[] = [
   },
   {
     num: '03',
-    target: 4,
+    target: CUSTOMERS_K,
     suffix: 'K',
     label: 'Satisfied Customers',
     tag: '96% Retention',
@@ -58,7 +59,7 @@ const STATS: StatItem[] = [
   },
   {
     num: '04',
-    target: 25,
+    target: yearsOfExperience(),
     suffix: '',
     label: 'Years Great Experience',
     tag: 'Proven Craft',
@@ -73,7 +74,7 @@ const StatCounter: React.FC<{ target: number; suffix: string; active: boolean }>
   active,
 }) => {
   const prefersReduced =
-    typeof window !== 'undefined' &&
+    typeof window === 'undefined' || // Prerendered HTML shows the final figure.
     window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const [count, setCount] = useState(prefersReduced ? target : 0);
 

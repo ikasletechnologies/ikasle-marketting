@@ -8,7 +8,7 @@ import { ServiceLandingPage } from '../ServiceLandingPage';
 import type { LandingContent, LandingPageProps } from '../types';
 
 const WHO: LandingContent['who'] = {
-  title: ['Built for ', 'your stage of growth'],
+  title: ['Built for ', 'Your Stage of Growth'],
   intro: 'Whether you are launching, scaling or fixing marketing that has stalled, the work is shaped around your business, not a template.',
   items: [
     [Rocket, 'Startups & New Brands', 'Launching a new brand or offer? Start with campaigns that reach the right people first and win early customers.'],
@@ -28,20 +28,20 @@ const DIGITAL: Record<string, LandingContent> = {
     section: 'Digital Marketing Strategy',
     crumb: 'Strategy',
     kicker: 'Digital Marketing Strategy Services',
-    h1: ['A digital marketing', 'strategy that turns', 'goals into growth.'],
+    h1: ['A Digital Marketing', 'Strategy That Turns', 'Goals into Growth.'],
     lead: 'We connect your business goals, audience, message, channels and budget in one practical marketing roadmap, so every campaign has a purpose and every rupee has a direction.',
     cta: 'Book a Strategy Call',
     visual: { variant: 'roadmap', title: 'Growth Roadmap', items: ['Audit', 'Plan', 'Launch', 'Scale'], chips: [[Users, 'Audience'], [Layers, 'Channels'], [Wallet, 'Budget'], [Target, 'KPIs']], mini: ['Qualified leads', 'Trending up'] },
     why: {
       eyebrow: 'Why Strategy Comes First',
-      title: ['Why your business needs a ', 'digital marketing strategy'],
+      title: ['Why Your Business Needs a ', 'Digital Marketing Strategy'],
       intro: 'Without a plan, marketing turns into a series of disconnected tasks. A clear digital marketing strategy decides who to reach, what to say and where to focus, before you spend on campaigns.',
       sides: ['Marketing without a strategy', 'Marketing with a clear strategy'],
       without: ['Random posts and boosted ads with no clear goal', 'Budget spread thinly across too many channels', 'A different message on every platform', 'No reliable way to tell what is working'],
       with: ['Every campaign tied to a measurable business goal', 'Budget focused on the channels that suit your audience', 'One clear message across ads, social, search and email', 'KPIs and tracking that show what to scale or stop'],
     },
     pillars: {
-      title: ['Our 6-pillar ', 'digital marketing strategy', ' framework'],
+      title: ['Our 6-Pillar ', 'Digital Marketing Strategy', ' Framework'],
       intro: 'Every strategy we build covers six connected areas. Select a pillar to see what we cover and what you receive.',
       items: [
         [FileSearch, 'Business & Marketing Audit', 'We start by understanding where your marketing stands today: your goals, offers, website, channels, past campaigns and results. The audit shows what is working, what is wasting budget and where the quickest wins are.', ['Business goals and growth targets', 'Website, landing pages and tracking', 'Past campaigns, channels and spend'], 'Audit summary with strengths, gaps and quick wins'],
@@ -54,7 +54,7 @@ const DIGITAL: Record<string, LandingContent> = {
     },
     journey: {
       eyebrow: 'Channel & Funnel Planning',
-      title: ['How we map channels to your ', 'customer journey'],
+      title: ['How We Map Channels to Your ', 'Customer Journey'],
       intro: 'People rarely buy on the first click. We give every channel a job at each stage of the marketing funnel, with a KPI that shows whether it is doing that job.',
       stages: [
         ['Awareness', 'Get discovered by the right people', ['SEO', 'Social media', 'YouTube & display', 'Content'], 'Reach and qualified traffic'],
@@ -64,7 +64,7 @@ const DIGITAL: Record<string, LandingContent> = {
       ],
     },
     deliverables: {
-      title: ['What is included in your ', 'marketing roadmap'],
+      title: ['What Is Included in Your ', 'Marketing Roadmap'],
       intro: 'You leave with practical documents your team can use from day one, not a slide deck that sits in a folder.',
       items: [
         ['Marketing Audit Summary', 'A clear view of your current marketing, with strengths, gaps and quick wins.'],
@@ -76,7 +76,7 @@ const DIGITAL: Record<string, LandingContent> = {
       ],
     },
     process: {
-      title: ['Our digital marketing strategy ', 'process'],
+      title: ['Our Digital Marketing Strategy ', 'Process'],
       intro: 'A clear, collaborative process that takes you from understanding to action in four steps.',
       steps: [
         ['Discover', 'A kickoff session to understand your goals, challenges, offers and current marketing.', 'Goals & brief'],
@@ -87,7 +87,7 @@ const DIGITAL: Record<string, LandingContent> = {
     },
     measure: {
       eyebrow: 'KPIs & Measurement',
-      title: ['How we measure ', 'marketing success'],
+      title: ['How We Measure ', 'Marketing Success'],
       intro: 'A strategy is only useful if you can tell whether it is working. We agree the KPIs that connect marketing activity to business results, then plan the tracking and reporting to review them.',
       points: ['Lead and sales goals tied to business targets', 'Channel KPIs such as CTR, cost per lead, ROAS and engagement', 'A Google Analytics 4 and conversion tracking plan', 'A monthly review and optimisation rhythm'],
       dash: { up: ['Qualified leads', 'Rising'], down: ['Cost per lead', 'Falling'], ring: 'Goal progress', donut: ['Channel mix', 'Search', 'Social', 'Email'] },
@@ -113,18 +113,18 @@ const DIGITAL: Record<string, LandingContent> = {
     section: 'Audience & Competitor Research',
     crumb: 'Audience & Competitor Research',
     kicker: 'Audience & Competitor Research',
-    h1: ['Know your audience.', 'Understand your market.', 'Market with confidence.'],
+    h1: ['Know Your Audience.', 'Understand Your Market.', 'Market with Confidence.'],
     lead: 'Audience research and competitor analysis that reveal who your customers are, what they need, how they search and where your brand can stand out from the competition.',
     cta: 'Discuss Your Research Needs',
     visual: { variant: 'persona', title: 'Buyer Personas', items: ['Price-conscious', 'Researches online', 'Wants proof', 'Mobile-first'], chips: [[Users, 'Personas'], [Search, 'Search intent'], [Eye, 'Competitors'], [Target, 'Gaps']], mini: ['Market clarity', 'Getting sharper'] },
     why: {
-      title: ['Why ', 'audience and competitor research', ' matters'],
+      title: ['Why ', 'Audience and Competitor Research', ' Matters'],
       intro: 'Marketing built on assumptions wastes budget. Customer research and competitive analysis give you evidence about who to target, what to say and how to position your brand.',
       without: ['Campaigns aimed at everyone and no one', 'Messaging based on guesses, not customer language', 'Competitors winning on offers you never noticed', 'Budget spent testing the wrong ideas'],
       with: ['Clear personas built from real behaviour and data', 'Messages that use the words your customers use', 'A competitive map showing where you can win', 'Campaigns focused on proven needs and motivations'],
     },
     pillars: {
-      title: ['What our ', 'market research', ' covers'],
+      title: ['What Our ', 'Market Research', ' Covers'],
       intro: 'Six research areas that together give you a complete picture of your customers and your competition.',
       items: [
         [Users, 'Customer Personas', 'We build practical buyer personas from your data, customer conversations and market signals, covering goals, pain points, objections and decision triggers.', ['Demographics and motivations', 'Pain points and objections', 'Decision-making process'], 'Persona profiles your team can use'],
@@ -136,7 +136,7 @@ const DIGITAL: Record<string, LandingContent> = {
       ],
     },
     journey: {
-      title: ['How research shapes ', 'every stage of marketing'],
+      title: ['How Research Shapes ', 'Every Stage of Marketing'],
       intro: 'Insights only matter when they change what you do. Here is how audience and competitor research feeds each stage of your marketing.',
       stages: [
         ['Positioning', 'Decide where you stand in the market', ['Competitor map', 'Differentiators', 'Value proposition'], 'Clear, distinct positioning'],
@@ -146,7 +146,7 @@ const DIGITAL: Record<string, LandingContent> = {
       ],
     },
     deliverables: {
-      title: ['Your ', 'research insights', ' pack'],
+      title: ['Your ', 'Research Insights', ' Pack'],
       intro: 'Clear, visual research outputs your marketing, sales and leadership teams can act on.',
       items: [
         ['Audience Personas', 'Profiles of your key customer groups with needs, motivations and objections.'],
@@ -158,7 +158,7 @@ const DIGITAL: Record<string, LandingContent> = {
       ],
     },
     process: {
-      title: ['Our audience research ', 'process'],
+      title: ['Our Audience Research ', 'Process'],
       intro: 'A structured research process that turns scattered data into clear marketing direction.',
       steps: [
         ['Define', 'Agree the questions the research must answer and the markets to cover.', 'Research brief'],
@@ -168,7 +168,7 @@ const DIGITAL: Record<string, LandingContent> = {
       ],
     },
     measure: {
-      title: ['How research ', 'improves results'],
+      title: ['How Research ', 'Improves Results'],
       intro: 'Good research shows up in sharper campaigns. These are the signals we use to confirm insights are improving your marketing.',
       points: ['Higher click-through rates from more relevant messaging', 'Better lead quality from tighter targeting', 'Improved conversion rates after addressing objections', 'Clear differentiation reflected in brand search growth'],
       dash: { up: ['Message relevance', 'Improving'], down: ['Wasted ad spend', 'Reducing'], ring: 'Insight coverage', donut: ['Audience segments', 'Primary', 'Secondary', 'Emerging'] },
@@ -193,18 +193,18 @@ const DIGITAL: Record<string, LandingContent> = {
     section: 'Google Search Ads',
     crumb: 'Google Search Ads',
     kicker: 'Google Ads Management',
-    h1: ['Google Search Ads', 'that reach buyers', 'the moment they search.'],
+    h1: ['Google Search Ads', 'That Reach Buyers', 'the Moment They Search.'],
     lead: 'Pay-per-click campaigns built around high-intent keywords, compelling ad copy and focused landing pages, so your budget goes towards enquiries and sales rather than wasted clicks.',
     cta: 'Get a Google Ads Review',
     visual: { variant: 'ads', title: 'marketing agency near me', items: ['Grow Your Business With Expert Marketing', 'yourbrand.com', 'Free Consultation', 'Our Services'], chips: [[Search, 'Keywords'], [MousePointerClick, 'Clicks'], [Wallet, 'Budget'], [Target, 'Conversions']], mini: ['Conversions', 'Growing'] },
     why: {
-      title: ['Why ', 'Google Search Ads', ' work for growing businesses'],
+      title: ['Why ', 'Google Search Ads', ' Work for Growing Businesses'],
       intro: 'Search ads put your business in front of people who are already looking for what you offer. With the right structure and controls, Google Ads can be one of the fastest ways to generate qualified leads.',
       without: ['Broad keywords that attract irrelevant clicks', 'Generic ads that look like every competitor', 'Traffic sent to a homepage that does not convert', 'No conversion tracking, so no idea what is working'],
       with: ['Tightly themed keywords matched to buying intent', 'Ad copy and extensions that earn the click', 'Dedicated landing pages built to convert', 'Conversion tracking that shows cost per lead and ROI'],
     },
     pillars: {
-      title: ['Our ', 'Google Ads management', ' services'],
+      title: ['Our ', 'Google Ads Management', ' Services'],
       intro: 'Everything needed to plan, launch and continually improve profitable search campaigns.',
       items: [
         [Search, 'Keyword Research & Intent', 'We find the search terms your customers use when they are ready to act, and separate them from research-only searches that waste budget.', ['Commercial and local keywords', 'Match types and search terms', 'Negative keyword lists'], 'Keyword plan grouped by intent'],
@@ -217,7 +217,7 @@ const DIGITAL: Record<string, LandingContent> = {
     },
     journey: {
       eyebrow: 'From Search to Sale',
-      title: ['How a search becomes ', 'a customer'],
+      title: ['How a Search Becomes ', 'a Customer'],
       intro: 'Every stage of a search campaign is managed so that clicks turn into enquiries and enquiries turn into revenue.',
       stages: [
         ['Search', 'Appear for high-intent searches', ['Keywords', 'Match types', 'Locations'], 'Impression share'],
@@ -227,7 +227,7 @@ const DIGITAL: Record<string, LandingContent> = {
       ],
     },
     deliverables: {
-      title: ['What you get with ', 'Google Ads management'],
+      title: ['What You Get with ', 'Google Ads Management'],
       intro: 'Transparent setup, clear reporting and continuous improvement, with full visibility of your account.',
       items: [
         ['Account & Keyword Plan', 'Campaign structure, keywords and negatives organised by intent.'],
@@ -240,7 +240,7 @@ const DIGITAL: Record<string, LandingContent> = {
       note: 'Ad spend is paid directly to Google. Management scope is agreed before launch.',
     },
     process: {
-      title: ['Our Google Ads ', 'process'],
+      title: ['Our Google Ads ', 'Process'],
       intro: 'A careful launch followed by steady, data-led optimisation.',
       steps: [
         ['Audit & Plan', 'Review your goals, past campaigns and competitors to plan keywords and budget.', 'Campaign plan'],
@@ -250,7 +250,7 @@ const DIGITAL: Record<string, LandingContent> = {
       ],
     },
     measure: {
-      title: ['How we measure ', 'Google Ads performance'],
+      title: ['How We Measure ', 'Google Ads Performance'],
       intro: 'Clicks are not the goal. We report on the numbers that connect your ad spend to real business outcomes.',
       points: ['Conversions, cost per lead and cost per acquisition', 'Click-through rate and quality score trends', 'Search term quality and wasted spend removed', 'Return on ad spend for e-commerce campaigns'],
       dash: { up: ['Conversions', 'Rising'], down: ['Cost per lead', 'Falling'], ring: 'Impression share', donut: ['Spend by campaign', 'Brand', 'Services', 'Locations'] },
@@ -275,18 +275,18 @@ const DIGITAL: Record<string, LandingContent> = {
     section: 'Display & YouTube Advertising',
     crumb: 'Display & YouTube Advertising',
     kicker: 'Display & YouTube Ads',
-    h1: ['Display and YouTube', 'advertising that keeps', 'your brand in view.'],
+    h1: ['Display and YouTube', 'Advertising That Keeps', 'Your Brand in View.'],
     lead: 'Visual banner ads and YouTube video campaigns that build awareness, reach new audiences and bring interested visitors back to complete their enquiry or purchase.',
     cta: 'Plan a Video Campaign',
     visual: { variant: 'video', title: 'Your Brand', items: ['Display banner', 'Responsive ad', 'Remarketing', 'Shown on YouTube and trusted websites'], chips: [[Play, 'YouTube'], [Image, 'Banners'], [Repeat, 'Remarketing'], [Eye, 'Awareness']], mini: ['Audience reach', 'Expanding'] },
     why: {
-      title: ['Why invest in ', 'display and YouTube ads'],
+      title: ['Why Invest in ', 'Display and YouTube Ads'],
       intro: 'Most people are not searching for you yet. Display and video advertising introduce your brand to the right audiences and remind past visitors why they were interested.',
       without: ['Only reaching people who already know your brand', 'Losing visitors who leave without enquiring', 'Banner ads shown on irrelevant or low-quality sites', 'Video views that never lead to action'],
       with: ['Reach new audiences by interest, intent and demographics', 'Remarketing that brings warm visitors back', 'Placement controls that protect your brand', 'Video creative built around a clear next step'],
     },
     pillars: {
-      title: ['Our ', 'display and video advertising', ' services'],
+      title: ['Our ', 'Display and Video Advertising', ' Services'],
       intro: 'Planning, creative direction, targeting and optimisation for campaigns across the Google Display Network and YouTube.',
       items: [
         [Users, 'Audience Targeting', 'We combine custom segments, interests, in-market audiences and your own data to show ads to people likely to care about your offer.', ['Custom and in-market segments', 'Demographics and locations', 'Customer match lists'], 'Audience targeting plan'],
@@ -298,7 +298,7 @@ const DIGITAL: Record<string, LandingContent> = {
       ],
     },
     journey: {
-      title: ['How display and video ads ', 'guide your audience'],
+      title: ['How Display and Video Ads ', 'Guide Your Audience'],
       intro: 'Each campaign type plays a role, from first impression to returning customer.',
       stages: [
         ['Introduce', 'Make your brand known to new audiences', ['YouTube in-stream', 'Display reach', 'Shorts'], 'Reach and view rate'],
@@ -308,7 +308,7 @@ const DIGITAL: Record<string, LandingContent> = {
       ],
     },
     deliverables: {
-      title: ['What your ', 'display and YouTube campaigns', ' include'],
+      title: ['What Your ', 'Display and YouTube Campaigns', ' Include'],
       intro: 'Everything needed to launch, protect and improve visual campaigns.',
       items: [
         ['Audience & Placement Plan', 'Who we target, where ads appear and what to exclude.'],
@@ -321,7 +321,7 @@ const DIGITAL: Record<string, LandingContent> = {
       note: 'Video and banner production can be added to the scope. Ad spend is paid directly to Google.',
     },
     process: {
-      title: ['Our display and YouTube ', 'campaign process'],
+      title: ['Our Display and YouTube ', 'Campaign Process'],
       intro: 'A process built around the right audience, strong creative and steady optimisation.',
       steps: [
         ['Plan', 'Define goals, audiences, placements and budgets.', 'Campaign plan'],
@@ -331,7 +331,7 @@ const DIGITAL: Record<string, LandingContent> = {
       ],
     },
     measure: {
-      title: ['How we measure ', 'awareness and impact'],
+      title: ['How We Measure ', 'Awareness and Impact'],
       intro: 'We track both brand reach and the actions that follow, so you can see the full value of visual advertising.',
       points: ['Reach, frequency and view rates', 'Watch time and video completion', 'Site visits and engaged sessions from ads', 'Conversions and assisted conversions'],
       dash: { up: ['Video views', 'Growing'], down: ['Cost per view', 'Falling'], ring: 'View-through rate', donut: ['Spend by format', 'YouTube', 'Display', 'Remarketing'] },
@@ -356,18 +356,18 @@ const DIGITAL: Record<string, LandingContent> = {
     section: 'Meta Advertising',
     crumb: 'Meta Advertising',
     kicker: 'Facebook & Instagram Ads',
-    h1: ['Meta advertising that', 'turns scrolling into', 'enquiries and sales.'],
+    h1: ['Meta Advertising That', 'Turns Scrolling into', 'Enquiries and Sales.'],
     lead: 'Facebook and Instagram ad campaigns with precise audience targeting, scroll-stopping creative and full-funnel structure, built to generate leads, sales and loyal customers.',
     cta: 'Plan Your Meta Campaigns',
     visual: { variant: 'leadform', title: 'YourBrand', items: ['Full name', 'Phone number', 'City', 'Submit'], chips: [[Users, 'Audiences'], [Image, 'Creatives'], [Filter, 'Funnel'], [Target, 'Leads']], mini: ['Lead volume', 'Climbing'] },
     why: {
-      title: ['Why ', 'Facebook and Instagram ads', ' drive growth'],
+      title: ['Why ', 'Facebook and Instagram Ads', ' Drive Growth'],
       intro: 'Meta platforms let you reach people by interests, behaviours and lookalike audiences, with creative formats designed to stop the scroll. Done well, Meta ads build demand and convert it.',
       without: ['Boosted posts with no clear objective', 'Audiences that are too broad or too narrow', 'Creative that blends into the feed', 'Leads that never get followed up'],
       with: ['Campaigns built around a clear business objective', 'Tested audiences, including lookalikes and retargeting', 'Creative designed for each funnel stage', 'Lead forms and follow-up connected to your team'],
     },
     pillars: {
-      title: ['Our ', 'Meta ads management', ' services'],
+      title: ['Our ', 'Meta Ads Management', ' Services'],
       intro: 'Full-funnel Facebook and Instagram advertising, from audience strategy to creative testing and reporting.',
       items: [
         [Users, 'Audience Strategy', 'We build audiences from interests, behaviours, your customer lists, website visitors and lookalikes, then test which groups respond best.', ['Interest and behaviour targeting', 'Custom and lookalike audiences', 'Advantage+ audience testing'], 'Audience testing plan'],
@@ -380,7 +380,7 @@ const DIGITAL: Record<string, LandingContent> = {
     },
     journey: {
       eyebrow: 'Full-Funnel Meta Ads',
-      title: ['How Meta ads move people ', 'from scroll to sale'],
+      title: ['How Meta Ads Move People ', 'from Scroll to Sale'],
       intro: 'Each campaign stage has its own audience, creative and goal.',
       stages: [
         ['Attention', 'Stop the scroll with strong creative', ['Reels', 'Video ads', 'Broad audiences'], 'Reach and thumb-stop rate'],
@@ -390,7 +390,7 @@ const DIGITAL: Record<string, LandingContent> = {
       ],
     },
     deliverables: {
-      title: ['What is included in ', 'Meta ads management'],
+      title: ['What Is Included in ', 'Meta Ads Management'],
       intro: 'A complete setup and an ongoing rhythm of testing and reporting.',
       items: [
         ['Campaign Strategy', 'Objectives, audiences, budget split and funnel structure.'],
@@ -403,7 +403,7 @@ const DIGITAL: Record<string, LandingContent> = {
       note: 'Ad spend is paid directly to Meta. Creative production scope is agreed separately.',
     },
     process: {
-      title: ['Our Meta advertising ', 'process'],
+      title: ['Our Meta Advertising ', 'Process'],
       intro: 'A test-and-learn approach that finds what works and scales it.',
       steps: [
         ['Strategy', 'Define goals, audiences, offers and budget.', 'Campaign plan'],
@@ -413,7 +413,7 @@ const DIGITAL: Record<string, LandingContent> = {
       ],
     },
     measure: {
-      title: ['How we measure ', 'Meta ad results'],
+      title: ['How We Measure ', 'Meta Ad Results'],
       intro: 'We focus on business results first, then use platform metrics to explain why performance is changing.',
       points: ['Leads, purchases and cost per result', 'Return on ad spend for e-commerce', 'Creative performance and fatigue signals', 'Lead quality feedback from your sales team'],
       dash: { up: ['Leads generated', 'Rising'], down: ['Cost per result', 'Falling'], ring: 'Lead quality', donut: ['Spend by stage', 'Prospecting', 'Retargeting', 'Retention'] },
@@ -438,18 +438,18 @@ const DIGITAL: Record<string, LandingContent> = {
     section: 'Content Marketing',
     crumb: 'Content Marketing',
     kicker: 'Content Marketing Services',
-    h1: ['Content marketing that', 'answers questions and', 'builds lasting trust.'],
+    h1: ['Content Marketing That', 'Answers Questions and', 'Builds Lasting Trust.'],
     lead: 'Strategic blogs, guides, case studies and resources that attract the right audience, rank in search, support your sales conversations and position your brand as the expert.',
     cta: 'Plan Your Content',
     visual: { variant: 'article', title: 'Blog: The Complete Guide', items: ['What it is and why it matters', 'Step-by-step process', 'Common mistakes to avoid', 'SEO score'], chips: [[FileText, 'Articles'], [Search, 'SEO'], [Users, 'Audience'], [TrendingUp, 'Traffic']], mini: ['Organic visits', 'Growing'] },
     why: {
-      title: ['Why ', 'content marketing', ' is worth the investment'],
+      title: ['Why ', 'Content Marketing', ' Is Worth the Investment'],
       intro: 'Good content keeps working long after it is published. It brings in search traffic, answers buyer questions and makes every other channel more effective.',
       without: ['Blog posts written without a clear purpose', 'Topics nobody is actually searching for', 'Content that is published once and forgotten', 'No connection between content and enquiries'],
       with: ['A content plan built around audience questions', 'Topics chosen for search demand and business value', 'Content repurposed across social, email and ads', 'Clear calls to action that turn readers into leads'],
     },
     pillars: {
-      title: ['Our ', 'content marketing', ' services'],
+      title: ['Our ', 'Content Marketing', ' Services'],
       intro: 'From planning to promotion, we create content that serves your audience and your business goals.',
       items: [
         [Target, 'Content Strategy', 'We define your content goals, audience questions, themes and formats, so every piece has a clear purpose.', ['Audience questions and needs', 'Content pillars and themes', 'Format and channel plan'], 'Content strategy document'],
@@ -461,7 +461,7 @@ const DIGITAL: Record<string, LandingContent> = {
       ],
     },
     journey: {
-      title: ['How content supports ', 'every stage of the buying journey'],
+      title: ['How Content Supports ', 'Every Stage of the Buying Journey'],
       intro: 'Different questions need different content. We plan formats for each stage so readers keep moving forward.',
       stages: [
         ['Discover', 'Answer early questions', ['Blog posts', 'Guides', 'Social snippets'], 'Organic traffic and reach'],
@@ -471,7 +471,7 @@ const DIGITAL: Record<string, LandingContent> = {
       ],
     },
     deliverables: {
-      title: ['What your ', 'content marketing', ' plan includes'],
+      title: ['What Your ', 'Content Marketing', ' Plan Includes'],
       intro: 'A steady flow of useful, search-friendly content with a clear plan behind it.',
       items: [
         ['Content Strategy', 'Goals, audiences, pillars and formats in one plan.'],
@@ -483,7 +483,7 @@ const DIGITAL: Record<string, LandingContent> = {
       ],
     },
     process: {
-      title: ['Our content marketing ', 'process'],
+      title: ['Our Content Marketing ', 'Process'],
       intro: 'A repeatable process that keeps quality high and publishing consistent.',
       steps: [
         ['Research', 'Understand your audience, keywords and competitor content.', 'Topic plan'],
@@ -493,7 +493,7 @@ const DIGITAL: Record<string, LandingContent> = {
       ],
     },
     measure: {
-      title: ['How we measure ', 'content performance'],
+      title: ['How We Measure ', 'Content Performance'],
       intro: 'We track content from first visit to enquiry, so you can see how content contributes to growth.',
       points: ['Organic traffic and keyword rankings', 'Engagement such as scroll depth and time on page', 'Leads and assisted conversions from content', 'Content updated and its performance after refresh'],
       dash: { up: ['Organic sessions', 'Growing'], down: ['Bounce rate', 'Improving'], ring: 'Publishing goal', donut: ['Traffic by format', 'Guides', 'Blogs', 'Case studies'] },
@@ -518,18 +518,18 @@ const DIGITAL: Record<string, LandingContent> = {
     section: 'Email Marketing',
     crumb: 'Email Marketing',
     kicker: 'Email Marketing Services',
-    h1: ['Email marketing that', 'builds relationships and', 'drives repeat business.'],
+    h1: ['Email Marketing That', 'Builds Relationships and', 'Drives Repeat Business.'],
     lead: 'Newsletters, automated email journeys and targeted campaigns that keep your brand in the inbox, nurture leads and turn subscribers into loyal customers.',
     cta: 'Grow Your Email List',
     visual: { variant: 'inbox', title: 'Subscriber Inbox', items: ['Welcome! Here is your free guide', '5 quick tips to get started', 'Your exclusive offer is waiting', 'We saved something for you'], chips: [[Mail, 'Campaigns'], [Workflow, 'Automation'], [Users, 'Segments'], [MousePointerClick, 'Clicks']], mini: ['Email revenue', 'Increasing'] },
     why: {
-      title: ['Why ', 'email marketing', ' still delivers'],
+      title: ['Why ', 'Email Marketing', ' Still Delivers'],
       intro: 'Email is a channel you own. It reaches people who have already shown interest and is one of the most cost-effective ways to nurture leads and encourage repeat purchases.',
       without: ['Occasional bulk emails sent to everyone', 'No welcome or follow-up sequences', 'Emails landing in spam or promotions folders', 'No insight into what subscribers want'],
       with: ['Segmented lists with relevant, timely messages', 'Automated journeys that work around the clock', 'Healthy deliverability and sender reputation', 'Clear reporting on opens, clicks and revenue'],
     },
     pillars: {
-      title: ['Our ', 'email marketing', ' services'],
+      title: ['Our ', 'Email Marketing', ' Services'],
       intro: 'Strategy, design, automation and optimisation for campaigns that people want to open.',
       items: [
         [Target, 'Email Strategy', 'We plan your email goals, audiences, content themes and sending rhythm, aligned with your wider marketing.', ['Goals and audience segments', 'Content themes', 'Sending frequency'], 'Email marketing plan'],
@@ -541,7 +541,7 @@ const DIGITAL: Record<string, LandingContent> = {
       ],
     },
     journey: {
-      title: ['How email nurtures ', 'subscribers into customers'],
+      title: ['How Email Nurtures ', 'Subscribers into Customers'],
       intro: 'Every subscriber is at a different stage. Automated journeys deliver the right message at the right moment.',
       stages: [
         ['Welcome', 'Make a strong first impression', ['Welcome series', 'Brand story', 'First offer'], 'Open and click rates'],
@@ -551,7 +551,7 @@ const DIGITAL: Record<string, LandingContent> = {
       ],
     },
     deliverables: {
-      title: ['What you get with ', 'email marketing'],
+      title: ['What You Get with ', 'Email Marketing'],
       intro: 'A complete email programme that keeps working after it is set up.',
       items: [
         ['Email Strategy', 'Audiences, journeys, themes and sending rhythm.'],
@@ -564,7 +564,7 @@ const DIGITAL: Record<string, LandingContent> = {
       note: 'We work with your email platform, such as Mailchimp, Brevo, Klaviyo or HubSpot.',
     },
     process: {
-      title: ['Our email marketing ', 'process'],
+      title: ['Our Email Marketing ', 'Process'],
       intro: 'A clear process from audit to ongoing optimisation.',
       steps: [
         ['Audit', 'Review your list, platform, past emails and deliverability.', 'Email audit'],
@@ -574,7 +574,7 @@ const DIGITAL: Record<string, LandingContent> = {
       ],
     },
     measure: {
-      title: ['How we measure ', 'email marketing success'],
+      title: ['How We Measure ', 'Email Marketing Success'],
       intro: 'We look beyond opens to the clicks, conversions and revenue email brings to your business.',
       points: ['Open, click and click-to-open rates', 'Conversions and revenue per email', 'List growth and unsubscribe rates', 'Deliverability and inbox placement'],
       dash: { up: ['Click rate', 'Rising'], down: ['Unsubscribe rate', 'Falling'], ring: 'Automation coverage', donut: ['Revenue by type', 'Automations', 'Campaigns', 'Newsletters'] },
@@ -599,18 +599,18 @@ const DIGITAL: Record<string, LandingContent> = {
     section: 'Lead Generation & Nurturing',
     crumb: 'Lead Generation & Nurturing',
     kicker: 'Lead Generation Services',
-    h1: ['Lead generation that', 'fills your pipeline with', 'ready-to-buy enquiries.'],
+    h1: ['Lead Generation That', 'Fills Your Pipeline with', 'Ready-to-Buy Enquiries.'],
     lead: 'Multi-channel lead generation campaigns combined with lead scoring and automated nurturing, so more of your enquiries turn into qualified conversations and customers.',
     cta: 'Grow Your Pipeline',
     visual: { variant: 'pipeline', title: 'Sales Pipeline', items: ['New', 'Qualified', 'Won', 'Hot lead'], chips: [[Megaphone, 'Campaigns'], [Filter, 'Scoring'], [Bell, 'Follow-up'], [Users, 'Sales']], mini: ['Qualified leads', 'Increasing'] },
     why: {
-      title: ['Why ', 'lead generation and nurturing', ' go together'],
+      title: ['Why ', 'Lead Generation and Nurturing', ' Go Together'],
       intro: 'Most enquiries are not ready to buy on day one. A good lead generation system captures interest, qualifies it and keeps nurturing people until they are ready to talk to sales.',
       without: ['Leads that go cold because follow-up is slow', 'Sales teams chasing unqualified enquiries', 'Leads scattered across inboxes and spreadsheets', 'No way to know which channel brings good leads'],
       with: ['Instant, automated follow-up for every enquiry', 'Lead scoring that highlights the hottest prospects', 'One CRM view of every lead and its source', 'Reporting on lead quality, not just quantity'],
     },
     pillars: {
-      title: ['Our ', 'lead generation', ' services'],
+      title: ['Our ', 'Lead Generation', ' Services'],
       intro: 'A connected system that attracts, captures, qualifies and nurtures leads until they become customers.',
       items: [
         [Megaphone, 'Lead Generation Campaigns', 'We run campaigns across search, social and content to attract people who match your ideal customer profile.', ['Google and Meta lead campaigns', 'Content and lead magnets', 'Landing pages and forms'], 'Multi-channel lead campaigns'],
@@ -623,7 +623,7 @@ const DIGITAL: Record<string, LandingContent> = {
     },
     journey: {
       eyebrow: 'The Lead Pipeline',
-      title: ['How a stranger becomes ', 'a qualified lead'],
+      title: ['How a Stranger Becomes ', 'a Qualified Lead'],
       intro: 'A clear pipeline with automation at every step means no lead slips through the cracks.',
       stages: [
         ['Attract', 'Reach people who match your ideal customer', ['Search ads', 'Social ads', 'Content'], 'Traffic and reach'],
@@ -633,7 +633,7 @@ const DIGITAL: Record<string, LandingContent> = {
       ],
     },
     deliverables: {
-      title: ['What your ', 'lead generation system', ' includes'],
+      title: ['What Your ', 'Lead Generation System', ' Includes'],
       intro: 'The campaigns, tools and processes needed to generate and convert more qualified leads.',
       items: [
         ['Lead Generation Plan', 'Channels, offers and targets for your ideal customers.'],
@@ -645,7 +645,7 @@ const DIGITAL: Record<string, LandingContent> = {
       ],
     },
     process: {
-      title: ['Our lead generation ', 'process'],
+      title: ['Our Lead Generation ', 'Process'],
       intro: 'We build the system, launch campaigns and improve lead quality over time.',
       steps: [
         ['Define', 'Agree your ideal customer, offers and what counts as a qualified lead.', 'Lead criteria'],
@@ -655,7 +655,7 @@ const DIGITAL: Record<string, LandingContent> = {
       ],
     },
     measure: {
-      title: ['How we measure ', 'lead quality and growth'],
+      title: ['How We Measure ', 'Lead Quality and Growth'],
       intro: 'We measure leads all the way to revenue, so marketing and sales share the same view of success.',
       points: ['Lead volume and cost per lead by channel', 'Marketing and sales-qualified lead rates', 'Lead-to-customer conversion rate', 'Speed to first response'],
       dash: { up: ['Qualified leads', 'Rising'], down: ['Response time', 'Faster'], ring: 'Lead-to-sale rate', donut: ['Leads by source', 'Search', 'Social', 'Referral'] },
@@ -680,18 +680,18 @@ const DIGITAL: Record<string, LandingContent> = {
     section: 'Landing Pages & CRO',
     crumb: 'Landing Pages & CRO',
     kicker: 'Landing Pages & Conversion Rate Optimisation',
-    h1: ['Landing pages and CRO', 'that turn more visitors', 'into customers.'],
+    h1: ['Landing Pages and CRO', 'That Turn More Visitors', 'into Customers.'],
     lead: 'High-converting landing pages and conversion rate optimisation that remove friction, sharpen your message and get more enquiries and sales from the traffic you already have.',
     cta: 'Improve Your Conversions',
     visual: { variant: 'abtest', title: 'Landing Page Test', items: ['Variant A', 'Variant B', 'Conversion rate', 'Winner'], chips: [[LayoutTemplate, 'Layout'], [Split, 'A/B tests'], [MousePointerClick, 'CTA'], [Gauge, 'Speed']], mini: ['Conversion rate', 'Improving'] },
     why: {
-      title: ['Why ', 'conversion rate optimisation', ' multiplies your results'],
+      title: ['Why ', 'Conversion Rate Optimisation', ' Multiplies Your Results'],
       intro: 'Doubling your conversion rate has the same effect as doubling your traffic, without doubling your ad spend. CRO makes every marketing channel more profitable.',
       without: ['Ads sending traffic to a generic homepage', 'Long, confusing forms that people abandon', 'Pages slow to load on mobile', 'Design changes based on opinions, not data'],
       with: ['Dedicated pages matched to each campaign', 'Simple forms and clear calls to action', 'Fast, mobile-first page experiences', 'A/B tests that prove what works'],
     },
     pillars: {
-      title: ['Our ', 'landing page and CRO', ' services'],
+      title: ['Our ', 'Landing Page and CRO', ' Services'],
       intro: 'Research, design, copy and testing that work together to lift your conversion rate.',
       items: [
         [FileSearch, 'Conversion Audit', 'We review analytics, heatmaps and user journeys to find exactly where and why visitors drop off.', ['Funnel and drop-off analysis', 'Heatmaps and recordings', 'Usability review'], 'Conversion audit with priorities'],
@@ -704,7 +704,7 @@ const DIGITAL: Record<string, LandingContent> = {
     },
     journey: {
       eyebrow: 'Conversion Path',
-      title: ['How we guide visitors ', 'to take action'],
+      title: ['How We Guide Visitors ', 'to Take Action'],
       intro: 'A high-converting page answers each question a visitor has, in the right order.',
       stages: [
         ['Hook', 'Grab attention in seconds', ['Headline', 'Hero visual', 'Message match'], 'Bounce rate'],
@@ -714,7 +714,7 @@ const DIGITAL: Record<string, LandingContent> = {
       ],
     },
     deliverables: {
-      title: ['What you get with ', 'landing pages and CRO'],
+      title: ['What You Get with ', 'Landing Pages and CRO'],
       intro: 'Pages and insights that keep improving your conversion rate over time.',
       items: [
         ['Conversion Audit', 'Where visitors drop off and what to fix first.'],
@@ -726,7 +726,7 @@ const DIGITAL: Record<string, LandingContent> = {
       ],
     },
     process: {
-      title: ['Our CRO ', 'process'],
+      title: ['Our CRO ', 'Process'],
       intro: 'A data-led cycle of research, design, testing and learning.',
       steps: [
         ['Research', 'Analyse data and user behaviour to find conversion barriers.', 'Insights'],
@@ -736,7 +736,7 @@ const DIGITAL: Record<string, LandingContent> = {
       ],
     },
     measure: {
-      title: ['How we measure ', 'conversion improvements'],
+      title: ['How We Measure ', 'Conversion Improvements'],
       intro: 'Every change is measured against clear goals, so you know exactly what improved results.',
       points: ['Conversion rate by page, device and source', 'Form completion and abandonment rates', 'Cost per conversion from paid traffic', 'Revenue or leads gained from winning tests'],
       dash: { up: ['Conversion rate', 'Rising'], down: ['Form abandonment', 'Falling'], ring: 'Test win rate', donut: ['Conversions by device', 'Mobile', 'Desktop', 'Tablet'] },
@@ -761,18 +761,18 @@ const DIGITAL: Record<string, LandingContent> = {
     section: 'Analytics & Conversion Tracking',
     crumb: 'Analytics & Conversion Tracking',
     kicker: 'GA4 & Conversion Tracking',
-    h1: ['Analytics and tracking', 'that show what really', 'drives your growth.'],
+    h1: ['Analytics and Tracking', 'That Show What Really', 'Drives Your Growth.'],
     lead: 'Google Analytics 4, Google Tag Manager and conversion tracking set up properly, with clear dashboards that show which channels, campaigns and pages bring enquiries and revenue.',
     cta: 'Audit Your Tracking',
     visual: { variant: 'tracking', title: 'Tag Manager', items: ['page_view', 'generate_lead', 'click_to_call', 'purchase'], chips: [[BarChart3, 'GA4'], [Tag, 'Tag Manager'], [Target, 'Conversions'], [LineChart, 'Dashboards']], mini: ['Data accuracy', 'Verified'] },
     why: {
-      title: ['Why accurate ', 'analytics and conversion tracking', ' matter'],
+      title: ['Why Accurate ', 'Analytics and Conversion Tracking', ' Matter'],
       intro: 'If tracking is broken, every marketing decision is a guess. Reliable analytics shows where your leads come from, what they cost and where to invest next.',
       without: ['Leads and sales that are not attributed to any channel', 'Duplicate or missing conversions in ad platforms', 'Reports full of numbers nobody trusts', 'Budget decisions made on gut feeling'],
       with: ['Every form, call and purchase tracked correctly', 'Ad platforms optimising on accurate conversions', 'Clear dashboards your whole team understands', 'Confident budget decisions backed by data'],
     },
     pillars: {
-      title: ['Our ', 'analytics and tracking', ' services'],
+      title: ['Our ', 'Analytics and Tracking', ' Services'],
       intro: 'Everything needed to collect trustworthy data and turn it into useful insight.',
       items: [
         [FileSearch, 'Tracking Audit', 'We review your current analytics, tags and conversions to find gaps, duplicates and errors.', ['GA4 configuration', 'Tag and pixel review', 'Conversion accuracy'], 'Tracking audit report'],
@@ -785,7 +785,7 @@ const DIGITAL: Record<string, LandingContent> = {
     },
     journey: {
       eyebrow: 'From Data to Decisions',
-      title: ['How data turns into ', 'better marketing decisions'],
+      title: ['How Data Turns into ', 'Better Marketing Decisions'],
       intro: 'Tracking is the foundation. Insight and action are where the value comes from.',
       stages: [
         ['Collect', 'Capture the right data accurately', ['GA4 events', 'GTM tags', 'Pixels'], 'Tracking coverage'],
@@ -795,7 +795,7 @@ const DIGITAL: Record<string, LandingContent> = {
       ],
     },
     deliverables: {
-      title: ['What is included in ', 'analytics setup'],
+      title: ['What Is Included in ', 'Analytics Setup'],
       intro: 'Reliable tracking, clear documentation and dashboards your team will actually use.',
       items: [
         ['Tracking Audit', 'Issues, gaps and fixes in your current setup.'],
@@ -807,7 +807,7 @@ const DIGITAL: Record<string, LandingContent> = {
       ],
     },
     process: {
-      title: ['Our analytics setup ', 'process'],
+      title: ['Our Analytics Setup ', 'Process'],
       intro: 'A careful, tested process that gives you data you can trust.',
       steps: [
         ['Audit', 'Review current tracking and identify issues.', 'Audit findings'],
@@ -817,7 +817,7 @@ const DIGITAL: Record<string, LandingContent> = {
       ],
     },
     measure: {
-      title: ['What good ', 'analytics looks like'],
+      title: ['What Good ', 'Analytics Looks Like'],
       intro: 'We check tracking quality regularly, so your reports stay accurate as your website and campaigns change.',
       points: ['All key conversions tracked and verified', 'Consistent numbers across GA4 and ad platforms', 'Clear attribution by channel and campaign', 'Dashboards reviewed and used in decision-making'],
       dash: { up: ['Tracked conversions', 'Complete'], down: ['Data discrepancies', 'Reduced'], ring: 'Tracking coverage', donut: ['Conversions by channel', 'Paid', 'Organic', 'Direct'] },

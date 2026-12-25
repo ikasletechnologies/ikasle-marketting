@@ -19,7 +19,7 @@ async function fillApplication(page: Page, email: string, resume: typeof pdf = p
 
 test('careers listing shows open jobs, filters them and paginates', async ({ page }) => {
   await page.goto('/careers');
-  await expect(page.getByRole('heading', { level: 1 })).toContainText('Build your future');
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('Build Your Future');
   await expect(page.locator('.cj-results-head p')).toHaveText(`${openJobs.length} open positions`);
   const cards = page.locator('.cj-card');
   await expect(cards).toHaveCount(Math.min(6, openJobs.length));
@@ -53,7 +53,7 @@ test('View Details opens the job page with full content and SEO data', async ({ 
     await expect(page.getByRole('heading', { level: 2, name: heading })).toBeVisible();
   }
   await expect(page.locator('.cj-overview')).toContainText('IKS-PER-001');
-  await expect(page).toHaveTitle(/Google Ads Expert .* Careers at IKASLĒ Marketing/);
+  await expect(page).toHaveTitle(/Google Ads Expert Job in Coimbatore \| IKASLĒ Marketing/);
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', /\/careers\/jobs\/google-ads-expert$/);
   const schema = await page.locator('script#ikasle-seo-schema').textContent();
   expect(schema).toContain('"JobPosting"');
@@ -64,14 +64,14 @@ test('View Details opens the job page with full content and SEO data', async ({ 
 
 test('job pages ship their own meta and JobPosting data in the HTML', async ({ request }) => {
   const html = await (await request.get(jobPath('video-editor'))).text();
-  expect(html).toContain('<title>Video Editor – Coimbatore | Careers at IKASLĒ Marketing</title>');
+  expect(html).toContain('<title>Video Editor Job in Coimbatore | IKASLĒ Marketing</title>');
   expect(html).toContain('"@type":"JobPosting"');
 });
 
 test('unknown job slugs show a not-found state', async ({ page }) => {
   const response = await page.goto('/careers/jobs/not-a-real-job');
   expect(response?.status()).toBe(404);
-  await expect(page.getByRole('heading', { name: /couldn’t find that job/ })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /Couldn’t Find That Job/ })).toBeVisible();
   await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /noindex/);
 });
 

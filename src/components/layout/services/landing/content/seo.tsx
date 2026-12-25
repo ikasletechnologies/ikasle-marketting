@@ -8,7 +8,7 @@ import { ServiceLandingPage } from '../ServiceLandingPage';
 import type { LandingContent, LandingPageProps } from '../types';
 
 const WHO: LandingContent['who'] = {
-  title: ['SEO that fits ', 'your business and market'],
+  title: ['SEO That Fits ', 'Your Business and Market'],
   intro: 'Whether you serve one city or ship nationwide, we shape SEO around how your customers search and what your business needs.',
   items: [
     [Rocket, 'New Websites & Startups', 'Build search visibility from launch with a solid technical and content foundation.'],
@@ -28,19 +28,19 @@ const SEO: Record<string, LandingContent> = {
     section: 'SEO Audit & Strategy',
     crumb: 'SEO Audit & Strategy',
     kicker: 'SEO Audit & Strategy Services',
-    h1: ['An SEO audit and', 'strategy that shows', 'where to grow next.'],
+    h1: ['An SEO Audit and', 'Strategy That Shows', 'Where to Grow Next.'],
     lead: 'A complete SEO audit covering technical health, content, keywords, backlinks and competitors, turned into a prioritised SEO strategy that tells you exactly what to fix and build first.',
     cta: 'Request an SEO Audit',
     visual: { variant: 'audit', title: 'SEO Audit', items: ['Indexing', 'Page speed', 'Duplicate titles', 'Backlink profile'], chips: [[Settings, 'Technical'], [FileText, 'Content'], [Link, 'Backlinks'], [Target, 'Keywords']], mini: ['Organic traffic', 'Growing'] },
     why: {
-      title: ['Why every website needs an ', 'SEO audit and strategy'],
+      title: ['Why Every Website Needs an ', 'SEO Audit and Strategy'],
       intro: 'SEO has many moving parts. An audit shows what is holding your site back, and a strategy puts every fix and opportunity in the right order.',
       sides: ['SEO without an audit', 'SEO with a clear audit and plan'],
       without: ['Guessing why rankings and traffic have dropped', 'Fixing small issues while big ones remain', 'Writing content with no keyword direction', 'No benchmark to measure progress against'],
       with: ['A clear view of technical, content and link health', 'Issues prioritised by impact and effort', 'Keyword and content opportunities mapped', 'Baselines and KPIs to track progress'],
     },
     pillars: {
-      title: ['What our ', 'SEO audit', ' covers'],
+      title: ['What Our ', 'SEO Audit', ' Covers'],
       intro: 'Six areas reviewed in depth and brought together into one practical SEO strategy.',
       items: [
         [Settings, 'Technical SEO Review', 'We check crawlability, indexing, site speed, mobile usability and structured data to make sure search engines can access your site.', ['Crawl and index status', 'Core Web Vitals', 'Structured data and sitemaps'], 'Technical issue list'],
@@ -53,7 +53,7 @@ const SEO: Record<string, LandingContent> = {
     },
     journey: {
       eyebrow: 'From Audit to Growth',
-      title: ['How an SEO audit becomes ', 'sustainable growth'],
+      title: ['How an SEO Audit Becomes ', 'Sustainable Growth'],
       intro: 'An audit is the start. The strategy guides every SEO decision that follows.',
       stages: [
         ['Diagnose', 'Find what is holding your site back', ['Technical', 'Content', 'Links'], 'Issues identified'],
@@ -63,7 +63,7 @@ const SEO: Record<string, LandingContent> = {
       ],
     },
     deliverables: {
-      title: ['What your ', 'SEO audit and strategy', ' includes'],
+      title: ['What Your ', 'SEO Audit and Strategy', ' Includes'],
       intro: 'Clear findings and a roadmap your team can follow.',
       items: [
         ['Technical Audit', 'Crawl, index, speed and structure issues.'],
@@ -75,7 +75,7 @@ const SEO: Record<string, LandingContent> = {
       ],
     },
     process: {
-      title: ['Our SEO audit ', 'process'],
+      title: ['Our SEO Audit ', 'Process'],
       intro: 'A thorough, structured review with clear outcomes.',
       steps: [
         ['Discover', 'Understand your goals, market and website history.', 'SEO brief'],
@@ -85,7 +85,7 @@ const SEO: Record<string, LandingContent> = {
       ],
     },
     measure: {
-      title: ['How we measure ', 'SEO progress'],
+      title: ['How We Measure ', 'SEO Progress'],
       intro: 'We set baselines during the audit, then track how your search performance changes.',
       points: ['Organic sessions and conversions', 'Keyword rankings and visibility', 'Technical health score', 'Pages indexed and earning clicks'],
       dash: { up: ['Organic traffic', 'Rising'], down: ['Technical issues', 'Falling'], ring: 'Roadmap progress', donut: ['Traffic by page type', 'Services', 'Blog', 'Location'] },
@@ -101,6 +101,7 @@ const SEO: Record<string, LandingContent> = {
       ['How long does an SEO audit take?', 'It depends on the size of your website. We confirm the timeline before we start.'],
       ['Do you also implement the fixes?', 'Implementation can be included or handled by your team. We clearly separate what we do and what needs developer support.'],
       ['How often should we audit our website?', 'A full audit once or twice a year is a good rhythm, with ongoing monitoring between audits.'],
+      ['Does the audit check whether AI search tools can read our website?', 'Yes. We can check whether crawlers used by Google, ChatGPT and other AI search tools are allowed, and whether your key content is available to them without running scripts.'],
       ['Can an audit explain a drop in traffic?', 'Often, yes. We look at technical changes, algorithm updates, competitors and content to find the likely causes.'],
     ],
   },
@@ -110,18 +111,18 @@ const SEO: Record<string, LandingContent> = {
     section: 'Keyword & Search Intent Research',
     crumb: 'Keyword Research',
     kicker: 'Keyword & Search Intent Research',
-    h1: ['Keyword research that', 'targets what your', 'customers search for.'],
+    h1: ['Keyword Research That', 'Targets What Your', 'Customers Search For.'],
     lead: 'In-depth keyword and search intent research that finds the terms your customers use, groups them by intent and maps them to the right pages, so your SEO and content target real demand.',
     cta: 'Start Keyword Research',
     visual: { variant: 'keywords', title: 'Keyword Research', items: ['ielts coaching near me', 'best ielts coaching', 'how to prepare for ielts', 'book ielts course online'], chips: [[Search, 'Keywords'], [Target, 'Intent'], [Layers, 'Clusters'], [TrendingUp, 'Demand']], mini: ['Keyword coverage', 'Expanding'] },
     why: {
-      title: ['Why ', 'keyword and search intent research', ' matters'],
+      title: ['Why ', 'Keyword and Search Intent Research', ' Matters'],
       intro: 'Ranking for the wrong keywords brings the wrong visitors. Understanding search intent helps you target terms that bring buyers, not just browsers.',
       without: ['Targeting keywords based on guesses', 'Chasing high-volume terms you cannot win', 'Pages that compete with each other', 'Traffic that rarely converts'],
       with: ['Keywords backed by real search data', 'Realistic targets matched to your authority', 'One clear keyword focus per page', 'Visitors whose intent matches your offer'],
     },
     pillars: {
-      title: ['What our ', 'keyword research', ' includes'],
+      title: ['What Our ', 'Keyword Research', ' Includes'],
       intro: 'Research that goes beyond lists of keywords to a clear plan for your website.',
       items: [
         [Search, 'Seed & Topic Discovery', 'We start with your services, customers and competitors to uncover every relevant topic.', ['Service and product terms', 'Customer language', 'Competitor keywords'], 'Topic and seed list'],
@@ -133,7 +134,7 @@ const SEO: Record<string, LandingContent> = {
       ],
     },
     journey: {
-      title: ['How search intent maps to ', 'the buyer journey'],
+      title: ['How Search Intent Maps to ', 'the Buyer Journey'],
       intro: 'Different searches signal different stages. We match each one to the right content.',
       stages: [
         ['Learn', 'Answer early questions', ['How-to', 'What is', 'Guides'], 'Informational traffic'],
@@ -143,7 +144,7 @@ const SEO: Record<string, LandingContent> = {
       ],
     },
     deliverables: {
-      title: ['What your ', 'keyword research', ' delivers'],
+      title: ['What Your ', 'Keyword Research', ' Delivers'],
       intro: 'A clear, prioritised keyword plan for SEO and content.',
       items: [
         ['Keyword Research Sheet', 'Keywords with volume, difficulty and intent.'],
@@ -155,7 +156,7 @@ const SEO: Record<string, LandingContent> = {
       ],
     },
     process: {
-      title: ['Our keyword research ', 'process'],
+      title: ['Our Keyword Research ', 'Process'],
       intro: 'Thorough research, organised into an easy-to-use plan.',
       steps: [
         ['Brief', 'Understand your offers, audience and goals.', 'Research brief'],
@@ -165,7 +166,7 @@ const SEO: Record<string, LandingContent> = {
       ],
     },
     measure: {
-      title: ['How we measure ', 'keyword success'],
+      title: ['How We Measure ', 'Keyword Success'],
       intro: 'We track how your target keywords perform and what they bring to your business.',
       points: ['Rankings for priority keyword clusters', 'Impressions and clicks in Google Search Console', 'Organic conversions from target pages', 'Growth in ranking keywords over time'],
       dash: { up: ['Ranking keywords', 'Growing'], down: ['Average position', 'Improving'], ring: 'Keywords mapped', donut: ['Keywords by intent', 'Commercial', 'Informational', 'Local'] },
@@ -190,18 +191,18 @@ const SEO: Record<string, LandingContent> = {
     section: 'Technical SEO',
     crumb: 'Technical SEO',
     kicker: 'Technical SEO Services',
-    h1: ['Technical SEO that', 'builds a stronger', 'foundation for search.'],
+    h1: ['Technical SEO That', 'Builds a Stronger', 'Foundation for Search.'],
     lead: 'Technical SEO that helps search engines crawl, index and understand your website, covering site speed, Core Web Vitals, site structure, redirects, structured data and more.',
     cta: 'Discuss Your Website',
     visual: { variant: 'vitals', title: 'Core Web Vitals', items: ['LCP', 'INP', 'CLS', 'Key pages indexed'], chips: [[Gauge, 'Core Web Vitals'], [Network, 'Structure'], [Code, 'Schema'], [Settings, 'Crawl']], mini: ['Site health', 'Improving'] },
     why: {
-      title: ['Why ', 'technical SEO', ' comes first'],
+      title: ['Why ', 'Technical SEO', ' Comes First'],
       intro: 'Great content cannot rank if search engines struggle to access it. Technical SEO removes the barriers that hold your whole website back.',
       without: ['Important pages missing from Google', 'Slow pages that frustrate visitors', 'Broken links and redirect chains', 'Duplicate URLs splitting ranking signals'],
       with: ['Key pages crawled and indexed reliably', 'Fast pages that pass Core Web Vitals', 'Clean redirects and internal links', 'Clear canonical signals and structured data'],
     },
     pillars: {
-      title: ['Key areas of ', 'technical SEO'],
+      title: ['Key Areas of ', 'Technical SEO'],
       intro: 'We focus on the technical factors that most affect how search engines see your site.',
       items: [
         [Search, 'Crawlability & Indexation', 'Ensure search engines can access and index your important pages, and keep low-value pages out.', ['Robots.txt and meta robots', 'Index coverage', 'Crawl budget'], 'Indexation fixes'],
@@ -214,7 +215,7 @@ const SEO: Record<string, LandingContent> = {
     },
     journey: {
       eyebrow: 'How Search Engines See Your Site',
-      title: ['How technical SEO helps ', 'pages reach the results'],
+      title: ['How Technical SEO Helps ', 'Pages Reach the Results'],
       intro: 'Before a page can rank, it has to pass through several technical steps.',
       stages: [
         ['Crawl', 'Let search engines discover pages', ['Robots.txt', 'Internal links', 'Sitemaps'], 'Pages crawled'],
@@ -224,7 +225,7 @@ const SEO: Record<string, LandingContent> = {
       ],
     },
     deliverables: {
-      title: ['Clear fixes. A healthier ', 'technical foundation'],
+      title: ['Clear Fixes. A Healthier ', 'Technical Foundation'],
       intro: 'Practical outputs your developers can act on straight away.',
       items: [
         ['Technical Audit Findings', 'A clear summary of key technical issues.'],
@@ -237,7 +238,7 @@ const SEO: Record<string, LandingContent> = {
       note: 'Access, platform limitations and implementation responsibilities are agreed before work begins.',
     },
     process: {
-      title: ['Our technical SEO ', 'process'],
+      title: ['Our Technical SEO ', 'Process'],
       intro: 'A methodical approach that fixes the issues that matter most.',
       steps: [
         ['Review', 'Understand your platform and priorities.', 'Technical brief'],
@@ -247,7 +248,7 @@ const SEO: Record<string, LandingContent> = {
       ],
     },
     measure: {
-      title: ['How we measure ', 'technical SEO health'],
+      title: ['How We Measure ', 'Technical SEO Health'],
       intro: 'We track the signals that show search engines can access and trust your site.',
       points: ['Indexed pages and coverage errors in Search Console', 'Core Web Vitals pass rate', 'Crawl errors, broken links and redirect chains', 'Organic impressions after fixes'],
       dash: { up: ['Indexed pages', 'Rising'], down: ['Crawl errors', 'Falling'], ring: 'Core Web Vitals pass', donut: ['Issues by type', 'Indexing', 'Speed', 'Links'] },
@@ -263,6 +264,7 @@ const SEO: Record<string, LandingContent> = {
       ['Can you support a website migration?', 'Yes. We help plan redirects, check crawlability and monitor indexing before and after a migration.'],
       ['Will technical fixes guarantee higher rankings?', 'No one can guarantee rankings. Technical fixes remove barriers so your content has a better chance to perform.'],
       ['What are Core Web Vitals?', 'Core Web Vitals are Google’s measures of loading speed, responsiveness and visual stability, which affect user experience and search performance.'],
+      ['What is schema markup, and do you add it?', 'Schema markup is structured data, usually written in JSON-LD, that tells search engines what a page describes, such as an article, a product or a local business. We recommend the right types and check that the code is valid.'],
       ['Which platforms do you work with?', 'We work with WordPress, Shopify, Webflow, custom builds and most modern website platforms.'],
     ],
   },
@@ -272,18 +274,18 @@ const SEO: Record<string, LandingContent> = {
     section: 'On-Page SEO',
     crumb: 'On-Page SEO',
     kicker: 'On-Page SEO Services',
-    h1: ['On-page SEO that helps', 'your pages rank and', 'convert visitors.'],
+    h1: ['On-Page SEO That Helps', 'Your Pages Rank and', 'Convert Visitors.'],
     lead: 'Page-by-page SEO optimisation of titles, meta descriptions, headings, content, images and internal links, so every important page clearly matches what people search for.',
     cta: 'Optimise Your Pages',
     visual: { variant: 'snippet', title: 'Digital Marketing Services | YourBrand', items: ['Title tag', 'Meta description', 'H1 & headings', 'Internal links'], chips: [[FileText, 'Titles'], [ListChecks, 'Headings'], [Link, 'Internal links'], [Image, 'Images']], mini: ['Page rankings', 'Climbing'] },
     why: {
-      title: ['Why ', 'on-page SEO', ' makes a difference'],
+      title: ['Why ', 'On-Page SEO', ' Makes a Difference'],
       intro: 'On-page SEO tells search engines and visitors exactly what each page is about. Small, focused changes can lift rankings and click-through rates.',
       without: ['Generic titles that do not match searches', 'Missing or duplicate meta descriptions', 'Thin content that does not answer questions', 'Important pages with few internal links'],
       with: ['Titles and descriptions that earn clicks', 'A clear heading structure on every page', 'Content that fully answers search intent', 'Internal links that pass authority to key pages'],
     },
     pillars: {
-      title: ['What our ', 'on-page SEO', ' covers'],
+      title: ['What Our ', 'On-Page SEO', ' Covers'],
       intro: 'Every element of your pages reviewed and optimised for search and users.',
       items: [
         [FileText, 'Titles & Meta Descriptions', 'Compelling, keyword-focused titles and descriptions that improve click-through rates.', ['Title tags', 'Meta descriptions', 'SERP previews'], 'Optimised titles and metas'],
@@ -295,7 +297,7 @@ const SEO: Record<string, LandingContent> = {
       ],
     },
     journey: {
-      title: ['How on-page SEO improves ', 'every visit'],
+      title: ['How On-Page SEO Improves ', 'Every Visit'],
       intro: 'On-page SEO helps at each step, from appearing in results to converting a visitor.',
       stages: [
         ['Appear', 'Match the search query', ['Keywords', 'Titles', 'Schema'], 'Impressions'],
@@ -305,7 +307,7 @@ const SEO: Record<string, LandingContent> = {
       ],
     },
     deliverables: {
-      title: ['What you get with ', 'on-page SEO'],
+      title: ['What You Get with ', 'On-Page SEO'],
       intro: 'Optimised pages and clear documentation of every change.',
       items: [
         ['Page Audit', 'On-page issues across your key pages.'],
@@ -317,7 +319,7 @@ const SEO: Record<string, LandingContent> = {
       ],
     },
     process: {
-      title: ['Our on-page SEO ', 'process'],
+      title: ['Our On-Page SEO ', 'Process'],
       intro: 'Focused on the pages that matter most to your business.',
       steps: [
         ['Select', 'Choose priority pages and target keywords.', 'Page list'],
@@ -327,7 +329,7 @@ const SEO: Record<string, LandingContent> = {
       ],
     },
     measure: {
-      title: ['How we measure ', 'on-page improvements'],
+      title: ['How We Measure ', 'On-Page Improvements'],
       intro: 'We compare each page’s performance before and after optimisation.',
       points: ['Rankings for each page’s target keywords', 'Impressions and click-through rate', 'Engagement and conversions on optimised pages', 'Rich results earned'],
       dash: { up: ['Click-through rate', 'Rising'], down: ['Average position', 'Improving'], ring: 'Pages optimised', donut: ['Clicks by page type', 'Services', 'Blog', 'Location'] },
@@ -352,18 +354,18 @@ const SEO: Record<string, LandingContent> = {
     section: 'Local SEO',
     crumb: 'Local SEO',
     kicker: 'Local SEO Services',
-    h1: ['Local SEO that puts', 'your business on the map', 'for nearby customers.'],
+    h1: ['Local SEO That Puts', 'Your Business on the Map', 'for Nearby Customers.'],
     lead: 'Local SEO services that help your business appear in Google Maps, the local pack and “near me” searches, with optimised listings, location pages, citations and reviews.',
     cta: 'Grow Local Visibility',
     visual: { variant: 'map', title: 'Your Business', items: ['Open now', 'Calls', 'Directions', 'Reviews'], chips: [[MapPin, 'Google Maps'], [Star, 'Reviews'], [Phone, 'Calls'], [Store, 'Citations']], mini: ['Local calls', 'Increasing'] },
     why: {
-      title: ['Why ', 'local SEO', ' matters for your business'],
+      title: ['Why ', 'Local SEO', ' Matters for Your Business'],
       intro: 'When people search for services nearby, they usually choose from the first few results in Google Maps. Local SEO helps you be one of them.',
       without: ['Competitors appearing above you on Google Maps', 'Inconsistent business details across the web', 'Few reviews or unanswered reviews', 'No pages targeting the areas you serve'],
       with: ['Higher visibility in the local pack and Maps', 'Consistent name, address and phone everywhere', 'A steady flow of positive reviews', 'Location pages that rank for each service area'],
     },
     pillars: {
-      title: ['What our ', 'local SEO', ' services include'],
+      title: ['What Our ', 'Local SEO', ' Services Include'],
       intro: 'Everything that influences how you appear in local search.',
       items: [
         [MapPin, 'Google Business Profile', 'We optimise your profile with the right categories, services, photos and posts.', ['Categories and services', 'Photos and updates', 'Q&A and attributes'], 'Optimised Business Profile'],
@@ -375,7 +377,7 @@ const SEO: Record<string, LandingContent> = {
       ],
     },
     journey: {
-      title: ['How local customers ', 'find and choose you'],
+      title: ['How Local Customers ', 'Find and Choose You'],
       intro: 'Local search journeys are short. Each step needs to make choosing you easy.',
       stages: [
         ['Search', 'Appear for nearby searches', ['Local keywords', 'Maps', 'Local pack'], 'Local impressions'],
@@ -385,7 +387,7 @@ const SEO: Record<string, LandingContent> = {
       ],
     },
     deliverables: {
-      title: ['What you get with ', 'local SEO'],
+      title: ['What You Get with ', 'Local SEO'],
       intro: 'A stronger local presence across Google and the web.',
       items: [
         ['Local SEO Audit', 'Your current local visibility and gaps.'],
@@ -397,7 +399,7 @@ const SEO: Record<string, LandingContent> = {
       ],
     },
     process: {
-      title: ['Our local SEO ', 'process'],
+      title: ['Our Local SEO ', 'Process'],
       intro: 'A clear plan to improve your local visibility step by step.',
       steps: [
         ['Audit', 'Review profiles, citations, reviews and rankings.', 'Local audit'],
@@ -407,7 +409,7 @@ const SEO: Record<string, LandingContent> = {
       ],
     },
     measure: {
-      title: ['How we measure ', 'local SEO results'],
+      title: ['How We Measure ', 'Local SEO Results'],
       intro: 'We track the actions local customers take after finding you.',
       points: ['Local pack and Maps rankings by area', 'Calls, direction requests and website clicks', 'Review count and average rating', 'Organic traffic to location pages'],
       dash: { up: ['Calls from Maps', 'Rising'], down: ['Citation errors', 'Falling'], ring: 'Review goal', donut: ['Actions from profile', 'Calls', 'Directions', 'Website'] },
@@ -432,18 +434,18 @@ const SEO: Record<string, LandingContent> = {
     section: 'Google Business Profile',
     crumb: 'Google Business Profile',
     kicker: 'Google Business Profile Optimisation',
-    h1: ['A Google Business Profile', 'that brings more calls,', 'visits and enquiries.'],
+    h1: ['A Google Business Profile', 'That Brings More Calls,', 'Visits and Enquiries.'],
     lead: 'Google Business Profile setup, optimisation and management, including categories, services, photos, posts, Q&A and review responses, so you stand out on Google Search and Maps.',
     cta: 'Optimise Your Profile',
     visual: { variant: 'listing', title: 'Your Business', items: ['Call', 'Directions', 'Website', 'Save'], chips: [[MapPin, 'Maps'], [Star, 'Reviews'], [Image, 'Photos'], [Phone, 'Calls']], mini: ['Profile actions', 'Growing'] },
     why: {
-      title: ['Why your ', 'Google Business Profile', ' matters'],
+      title: ['Why Your ', 'Google Business Profile', ' Matters'],
       intro: 'Your Google Business Profile is often the first thing customers see. A complete, active profile builds trust and turns searches into calls and visits.',
       without: ['Wrong hours, phone numbers or categories', 'Few photos and no recent updates', 'Unanswered reviews and questions', 'Competitors with richer, more active profiles'],
       with: ['Accurate details and the right categories', 'Fresh photos, posts and offers', 'Professional replies to every review', 'A profile that stands out in Maps and Search'],
     },
     pillars: {
-      title: ['What our ', 'Google Business Profile', ' service includes'],
+      title: ['What Our ', 'Google Business Profile', ' Service Includes'],
       intro: 'Setup, optimisation and ongoing management of your profile.',
       items: [
         [Settings, 'Setup & Verification', 'We create or claim your profile and guide you through Google’s verification process.', ['Profile creation or claiming', 'Verification support', 'Ownership and access'], 'Verified, owned profile'],
@@ -455,7 +457,7 @@ const SEO: Record<string, LandingContent> = {
       ],
     },
     journey: {
-      title: ['How a Google profile turns ', 'searches into customers'],
+      title: ['How a Google Profile Turns ', 'Searches into Customers'],
       intro: 'Each part of your profile helps people decide to call, visit or enquire.',
       stages: [
         ['Discover', 'Show up for local searches', ['Categories', 'Keywords', 'Location'], 'Search and Maps views'],
@@ -465,7 +467,7 @@ const SEO: Record<string, LandingContent> = {
       ],
     },
     deliverables: {
-      title: ['What you get with ', 'Google Business Profile management'],
+      title: ['What You Get with ', 'Google Business Profile Management'],
       intro: 'A complete, active and trustworthy Google presence.',
       items: [
         ['Profile Audit', 'Gaps and errors in your current profile.'],
@@ -477,7 +479,7 @@ const SEO: Record<string, LandingContent> = {
       ],
     },
     process: {
-      title: ['Our Google Business Profile ', 'process'],
+      title: ['Our Google Business Profile ', 'Process'],
       intro: 'Quick improvements first, then steady ongoing activity.',
       steps: [
         ['Audit', 'Review your profile and competitors.', 'Profile audit'],
@@ -487,7 +489,7 @@ const SEO: Record<string, LandingContent> = {
       ],
     },
     measure: {
-      title: ['How we measure ', 'profile performance'],
+      title: ['How We Measure ', 'Profile Performance'],
       intro: 'We track how people find and interact with your profile.',
       points: ['Profile views in Search and Maps', 'Calls, website clicks and direction requests', 'Review count, rating and response rate', 'Searches for your services and brand'],
       dash: { up: ['Calls & clicks', 'Rising'], down: ['Unanswered reviews', 'Falling'], ring: 'Profile completeness', donut: ['How people find you', 'Discovery', 'Direct', 'Branded'] },
@@ -512,18 +514,18 @@ const SEO: Record<string, LandingContent> = {
     section: 'SEO Content & Topic Planning',
     crumb: 'SEO Content & Topic Planning',
     kicker: 'SEO Content Planning',
-    h1: ['SEO content planning', 'that builds topical', 'authority over time.'],
+    h1: ['SEO Content Planning', 'That Builds Topical', 'Authority Over Time.'],
     lead: 'SEO content and topic planning that maps keyword clusters into pillar pages and supporting articles, so your website covers topics in depth and earns lasting search visibility.',
     cta: 'Plan Your SEO Content',
     visual: { variant: 'cluster', title: 'Pillar Topic', items: ['Guide', 'How-to', 'Checklist', 'FAQs'], chips: [[Layers, 'Clusters'], [FileText, 'Pillar pages'], [Link, 'Internal links'], [TrendingUp, 'Rankings']], mini: ['Topical coverage', 'Expanding'] },
     why: {
-      title: ['Why ', 'topic planning', ' beats random blogging'],
+      title: ['Why ', 'Topic Planning', ' Beats Random Blogging'],
       intro: 'Search engines reward websites that cover topics thoroughly. A topic plan turns scattered blog posts into connected content that ranks.',
       without: ['Blog topics chosen at random', 'Several posts competing for the same keyword', 'No links between related articles', 'Content that never reaches page one'],
       with: ['Topic clusters built around your services', 'One clear purpose and keyword per page', 'Internal links that build topical authority', 'A publishing plan focused on impact'],
     },
     pillars: {
-      title: ['What our ', 'SEO content planning', ' includes'],
+      title: ['What Our ', 'SEO Content Planning', ' Includes'],
       intro: 'From research to briefs, a complete plan for content that ranks.',
       items: [
         [Search, 'Topic Research', 'We find the topics and questions your audience searches for around your services.', ['Topic discovery', 'Questions and subtopics', 'Competitor coverage'], 'Topic research list'],
@@ -536,7 +538,7 @@ const SEO: Record<string, LandingContent> = {
     },
     journey: {
       eyebrow: 'Building Topical Authority',
-      title: ['How topic clusters ', 'build search authority'],
+      title: ['How Topic Clusters ', 'Build Search Authority'],
       intro: 'Each layer of content supports the next, creating a strong signal of expertise.',
       stages: [
         ['Research', 'Find topics with demand', ['Keywords', 'Questions', 'Gaps'], 'Topics identified'],
@@ -546,7 +548,7 @@ const SEO: Record<string, LandingContent> = {
       ],
     },
     deliverables: {
-      title: ['What your ', 'SEO content plan', ' includes'],
+      title: ['What Your ', 'SEO Content Plan', ' Includes'],
       intro: 'A clear roadmap for content that grows your organic traffic.',
       items: [
         ['Topic Research', 'Topics and questions your audience searches for.'],
@@ -558,7 +560,7 @@ const SEO: Record<string, LandingContent> = {
       ],
     },
     process: {
-      title: ['Our SEO content planning ', 'process'],
+      title: ['Our SEO Content Planning ', 'Process'],
       intro: 'Research-led planning that keeps content focused on results.',
       steps: [
         ['Research', 'Analyse topics, keywords and competitors.', 'Research findings'],
@@ -568,7 +570,7 @@ const SEO: Record<string, LandingContent> = {
       ],
     },
     measure: {
-      title: ['How we measure ', 'content performance'],
+      title: ['How We Measure ', 'Content Performance'],
       intro: 'We track how each cluster grows in rankings, traffic and conversions.',
       points: ['Rankings and traffic by topic cluster', 'New keywords ranking each month', 'Conversions and assisted conversions from content', 'Performance of refreshed content'],
       dash: { up: ['Cluster traffic', 'Growing'], down: ['Keyword cannibalisation', 'Reduced'], ring: 'Content published', donut: ['Traffic by cluster', 'Pillar A', 'Pillar B', 'Pillar C'] },
@@ -583,6 +585,7 @@ const SEO: Record<string, LandingContent> = {
       ['What is a topic cluster?', 'A topic cluster is a group of related content: a main pillar page covering a broad topic, linked to supporting articles covering subtopics in depth.'],
       ['Do you write the content too?', 'Planning and briefs are the core of this service. Writing can be added through our content marketing service.'],
       ['How many articles do we need?', 'It depends on the topic and competition. We prioritise the content that will make the biggest difference first.'],
+      ['How do you plan content for ChatGPT and Google AI Overviews?', 'We plan pages that answer real customer questions directly, use clear headings, show who wrote them and include facts worth citing. This is often called GEO or AEO. It can improve your chances of being cited, but no one can guarantee it.'],
       ['Can you plan content for a new website?', 'Yes. Planning content early helps new websites build authority faster.'],
       ['Will you update our old blog posts?', 'We identify posts to update, merge or remove as part of the content refresh plan.'],
     ],
@@ -593,18 +596,18 @@ const SEO: Record<string, LandingContent> = {
     section: 'Off-Page SEO & Digital PR',
     crumb: 'Off-Page SEO & Digital PR',
     kicker: 'Off-Page SEO & Link Building',
-    h1: ['Off-page SEO and', 'digital PR that build', 'trust and authority.'],
+    h1: ['Off-Page SEO and', 'Digital PR That Build', 'Trust and Authority.'],
     lead: 'Ethical link building and digital PR that earn quality backlinks, brand mentions and media coverage from relevant websites, strengthening your authority in search.',
     cta: 'Build Your Authority',
     visual: { variant: 'backlinks', title: 'yourbrand.com', items: ['Industry publication', 'Partner blog', 'Local news site', 'Trade directory'], chips: [[Link, 'Backlinks'], [Newspaper, 'Media'], [Megaphone, 'Mentions'], [Star, 'Authority']], mini: ['Referring domains', 'Growing'] },
     why: {
-      title: ['Why ', 'off-page SEO and digital PR', ' matter'],
+      title: ['Why ', 'Off-Page SEO and Digital PR', ' Matter'],
       intro: 'Links and mentions from trusted websites signal that your brand is credible. Quality matters far more than quantity.',
       without: ['Few links from relevant, trusted websites', 'Low-quality or spammy links that add risk', 'Competitors with stronger authority', 'Little brand presence beyond your own website'],
       with: ['Backlinks from relevant, authoritative sites', 'A clean, natural link profile', 'Authority that supports all your pages', 'Brand mentions that build trust and awareness'],
     },
     pillars: {
-      title: ['Our ', 'off-page SEO', ' services'],
+      title: ['Our ', 'Off-Page SEO', ' Services'],
       intro: 'White-hat link building and PR focused on quality and relevance.',
       items: [
         [Link, 'Backlink Audit', 'We review your current links, spot risks and compare your profile with competitors.', ['Link quality review', 'Toxic link checks', 'Competitor link gaps'], 'Backlink audit report'],
@@ -616,7 +619,7 @@ const SEO: Record<string, LandingContent> = {
       ],
     },
     journey: {
-      title: ['How authority grows ', 'over time'],
+      title: ['How Authority Grows ', 'Over Time'],
       intro: 'Off-page SEO builds steadily, with each link and mention adding to your reputation.',
       stages: [
         ['Assess', 'Understand your current authority', ['Link audit', 'Competitors', 'Gaps'], 'Baseline authority'],
@@ -626,7 +629,7 @@ const SEO: Record<string, LandingContent> = {
       ],
     },
     deliverables: {
-      title: ['What you get with ', 'off-page SEO'],
+      title: ['What You Get with ', 'Off-Page SEO'],
       intro: 'Transparent link building with full reporting.',
       items: [
         ['Backlink Audit', 'Your link profile, risks and gaps.'],
@@ -639,7 +642,7 @@ const SEO: Record<string, LandingContent> = {
       note: 'We use ethical, white-hat methods only and do not buy links from link farms.',
     },
     process: {
-      title: ['Our off-page SEO ', 'process'],
+      title: ['Our Off-Page SEO ', 'Process'],
       intro: 'Research, create, reach out and report.',
       steps: [
         ['Audit', 'Review your links and competitors.', 'Link audit'],
@@ -649,7 +652,7 @@ const SEO: Record<string, LandingContent> = {
       ],
     },
     measure: {
-      title: ['How we measure ', 'off-page SEO'],
+      title: ['How We Measure ', 'Off-Page SEO'],
       intro: 'We focus on the quality and relevance of links, and their effect on rankings.',
       points: ['Quality referring domains earned', 'Brand mentions and media coverage', 'Referral traffic from earned links', 'Ranking improvements for linked pages'],
       dash: { up: ['Referring domains', 'Rising'], down: ['Toxic links', 'Reduced'], ring: 'Outreach success', donut: ['Links by type', 'Editorial', 'Partners', 'Listings'] },
@@ -674,18 +677,18 @@ const SEO: Record<string, LandingContent> = {
     section: 'E-Commerce SEO',
     crumb: 'E-Commerce SEO',
     kicker: 'E-Commerce SEO Services',
-    h1: ['E-commerce SEO that', 'puts your products in', 'front of ready buyers.'],
+    h1: ['E-Commerce SEO That', 'Puts Your Products in', 'Front of Ready Buyers.'],
     lead: 'E-commerce SEO for online stores, covering category and product page optimisation, site structure, faceted navigation, product schema and technical fixes that grow organic sales.',
     cta: 'Grow Organic Sales',
     visual: { variant: 'products', title: 'Online Store', items: ['Running Shoes', 'Smart Watch', 'Backpack', 'Water Bottle'], chips: [[ShoppingCart, 'Products'], [Layers, 'Categories'], [Code, 'Schema'], [TrendingUp, 'Sales']], mini: ['Organic revenue', 'Rising'] },
     why: {
-      title: ['Why your store needs ', 'e-commerce SEO'],
+      title: ['Why Your Store Needs ', 'E-Commerce SEO'],
       intro: 'Shoppers search Google before they buy. E-commerce SEO helps your categories and products appear for those searches without paying for every click.',
       without: ['Category pages with little or no content', 'Duplicate product descriptions from suppliers', 'Filter URLs creating thousands of duplicates', 'Products missing rich results like price and reviews'],
       with: ['Category pages optimised for high-intent searches', 'Unique, helpful product descriptions', 'Clean structure and controlled filters', 'Product schema that earns rich results'],
     },
     pillars: {
-      title: ['Our ', 'e-commerce SEO', ' services'],
+      title: ['Our ', 'E-Commerce SEO', ' Services'],
       intro: 'SEO built for the scale and structure of online stores.',
       items: [
         [Layers, 'Category Page SEO', 'We optimise category pages, often your biggest traffic opportunity, with the right keywords and content.', ['Category keywords', 'Intro and FAQ content', 'Titles and metas'], 'Optimised category pages'],
@@ -697,7 +700,7 @@ const SEO: Record<string, LandingContent> = {
       ],
     },
     journey: {
-      title: ['How e-commerce SEO supports ', 'the shopping journey'],
+      title: ['How E-Commerce SEO Supports ', 'the Shopping Journey'],
       intro: 'Shoppers search differently at each stage. We optimise for every step.',
       stages: [
         ['Research', 'Help shoppers learn and compare', ['Buying guides', 'Comparisons', 'Blog'], 'Informational traffic'],
@@ -707,7 +710,7 @@ const SEO: Record<string, LandingContent> = {
       ],
     },
     deliverables: {
-      title: ['What you get with ', 'e-commerce SEO'],
+      title: ['What You Get with ', 'E-Commerce SEO'],
       intro: 'Practical SEO improvements for stores of every size.',
       items: [
         ['Store SEO Audit', 'Technical, category and product issues.'],
@@ -719,7 +722,7 @@ const SEO: Record<string, LandingContent> = {
       ],
     },
     process: {
-      title: ['Our e-commerce SEO ', 'process'],
+      title: ['Our E-Commerce SEO ', 'Process'],
       intro: 'Prioritising the pages and fixes with the biggest revenue impact.',
       steps: [
         ['Audit', 'Review your store’s technical and on-page SEO.', 'Store audit'],
@@ -729,7 +732,7 @@ const SEO: Record<string, LandingContent> = {
       ],
     },
     measure: {
-      title: ['How we measure ', 'e-commerce SEO'],
+      title: ['How We Measure ', 'E-Commerce SEO'],
       intro: 'We report on what matters most to online stores: revenue.',
       points: ['Organic revenue and transactions', 'Traffic to category and product pages', 'Rankings for high-value product keywords', 'Rich result impressions and clicks'],
       dash: { up: ['Organic revenue', 'Rising'], down: ['Duplicate URLs', 'Falling'], ring: 'Products optimised', donut: ['Revenue by page type', 'Categories', 'Products', 'Guides'] },
@@ -754,18 +757,18 @@ const SEO: Record<string, LandingContent> = {
     section: 'Search Analytics & Reporting',
     crumb: 'Search Analytics & Reporting',
     kicker: 'SEO Reporting & Analytics',
-    h1: ['Search analytics and', 'SEO reporting that make', 'progress easy to see.'],
+    h1: ['Search Analytics and', 'SEO Reporting That Make', 'Progress Easy to See.'],
     lead: 'Clear SEO reporting using Google Search Console, GA4 and rank tracking, with dashboards that show visibility, traffic, conversions and the actions that are moving your search performance.',
     cta: 'Get Clear SEO Reports',
     visual: { variant: 'search', title: 'rank tracking: your target keyword', items: ['Competitor Page', 'Your Page', 'Directory Listing', 'Blog Article'], chips: [[BarChart3, 'Search Console'], [LineChart, 'GA4'], [Target, 'Rankings'], [AppWindow, 'Dashboards']], mini: ['Organic clicks', 'Up'] },
     why: {
-      title: ['Why ', 'search analytics and reporting', ' matter'],
+      title: ['Why ', 'Search Analytics and Reporting', ' Matter'],
       intro: 'SEO takes time, so you need clear evidence that it is working. Good reporting connects rankings and traffic to the enquiries and sales they bring.',
       without: ['Reports full of rankings with no context', 'No link between SEO and business results', 'Problems noticed only after traffic drops', 'Data spread across too many tools'],
       with: ['One dashboard for all your search data', 'Clear links between SEO and conversions', 'Early warning of drops and issues', 'Plain-language insights and next steps'],
     },
     pillars: {
-      title: ['What our ', 'SEO reporting', ' covers'],
+      title: ['What Our ', 'SEO Reporting', ' Covers'],
       intro: 'Tracking, dashboards and analysis that make search performance clear.',
       items: [
         [BarChart3, 'Search Console Setup', 'We set up and verify Google Search Console and connect it to your reporting.', ['Property verification', 'Sitemaps', 'Users and access'], 'Configured Search Console'],
@@ -777,7 +780,7 @@ const SEO: Record<string, LandingContent> = {
       ],
     },
     journey: {
-      title: ['How reporting guides ', 'better SEO decisions'],
+      title: ['How Reporting Guides ', 'Better SEO Decisions'],
       intro: 'Reporting is part of a cycle that keeps your SEO improving.',
       stages: [
         ['Measure', 'Collect accurate search data', ['Search Console', 'GA4', 'Rank tracking'], 'Data accuracy'],
@@ -787,7 +790,7 @@ const SEO: Record<string, LandingContent> = {
       ],
     },
     deliverables: {
-      title: ['What you get with ', 'search analytics and reporting'],
+      title: ['What You Get with ', 'Search Analytics and Reporting'],
       intro: 'Clear visibility of your SEO performance at any time.',
       items: [
         ['Tracking Setup', 'Search Console, GA4 and rank tracking configured.'],
@@ -799,7 +802,7 @@ const SEO: Record<string, LandingContent> = {
       ],
     },
     process: {
-      title: ['Our SEO reporting ', 'process'],
+      title: ['Our SEO Reporting ', 'Process'],
       intro: 'Set up accurate tracking, then report consistently.',
       steps: [
         ['Set Up', 'Configure tracking and verify data.', 'Accurate data'],
@@ -809,7 +812,7 @@ const SEO: Record<string, LandingContent> = {
       ],
     },
     measure: {
-      title: ['The search metrics ', 'we report on'],
+      title: ['The Search Metrics ', 'We Report On'],
       intro: 'A complete view from search visibility to business results.',
       points: ['Impressions, clicks and click-through rate', 'Keyword rankings and visibility', 'Organic traffic, engagement and conversions', 'Top pages, queries and opportunities'],
       dash: { up: ['Organic clicks', 'Rising'], down: ['Average position', 'Improving'], ring: 'Goal progress', donut: ['Clicks by device', 'Mobile', 'Desktop', 'Tablet'] },

@@ -44,7 +44,7 @@ export const CareerJobPage: React.FC<CareerJobPageProps> = ({ slug, onNavigate }
         <section className="cj-shell cj-notfound">
           <div className="cj-empty" role="status">
             <SearchX aria-hidden="true" />
-            <h1>We couldn’t find that job</h1>
+            <h1>We Couldn’t Find That Job</h1>
             <p>The position may have been filled or the link may be incorrect. Take a look at our current openings instead.</p>
             <AppLink to="/careers" onNavigate={onNavigate} className="cj-btn cj-btn--primary">View all jobs <ArrowRight aria-hidden="true" /></AppLink>
           </div>
@@ -109,15 +109,15 @@ export const CareerJobPage: React.FC<CareerJobPageProps> = ({ slug, onNavigate }
       <div className="cj-shell cj-detail-grid">
         <article className="cj-content">
           <section aria-labelledby="cj-about">
-            <h2 id="cj-about">About the role</h2>
+            <h2 id="cj-about">About the Role</h2>
             {job.about.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
           </section>
           <section aria-labelledby="cj-resp">
-            <h2 id="cj-resp">Key responsibilities</h2>
+            <h2 id="cj-resp">Key Responsibilities</h2>
             <ul className="cj-list">{job.responsibilities.map((item) => <li key={item}><CheckCircle2 aria-hidden="true" />{item}</li>)}</ul>
           </section>
           <section aria-labelledby="cj-skills">
-            <h2 id="cj-skills">Required skills</h2>
+            <h2 id="cj-skills">Required Skills</h2>
             <ul className="cj-chips">{job.skills.map((item) => <li key={item}>{item}</li>)}</ul>
           </section>
           <section aria-labelledby="cj-quals">
@@ -125,18 +125,18 @@ export const CareerJobPage: React.FC<CareerJobPageProps> = ({ slug, onNavigate }
             <ul className="cj-list">{job.qualifications.map((item) => <li key={item}><BadgeCheck aria-hidden="true" />{item}</li>)}</ul>
           </section>
           <section aria-labelledby="cj-pref">
-            <h2 id="cj-pref">Preferred skills</h2>
+            <h2 id="cj-pref">Preferred Skills</h2>
             <ul className="cj-chips cj-chips--soft">{job.preferred.map((item) => <li key={item}>{item}</li>)}</ul>
           </section>
           <section aria-labelledby="cj-offer" className="cj-offer">
-            <h2 id="cj-offer">What we offer</h2>
+            <h2 id="cj-offer">What We Offer</h2>
             <ul>{WHAT_WE_OFFER.map((item) => <li key={item}><Check aria-hidden="true" />{item}</li>)}</ul>
           </section>
         </article>
 
         <aside className="cj-aside" aria-label="Job overview">
           <div className="cj-overview">
-            <h2>Job overview</h2>
+            <h2>Job Overview</h2>
             <dl>
               {overview.map(([Icon, label, value]) => (
                 <div key={label}><dt><Icon aria-hidden="true" />{label}</dt><dd>{value}</dd></div>
@@ -149,7 +149,7 @@ export const CareerJobPage: React.FC<CareerJobPageProps> = ({ slug, onNavigate }
           </div>
 
           <div className="cj-share">
-            <h2><Share2 aria-hidden="true" />Share this job</h2>
+            <h2><Share2 aria-hidden="true" />Share This Job</h2>
             <div>
               <button type="button" onClick={copyLink} aria-label="Copy job link">{copied ? <Check /> : <Copy />}<span>{copied ? 'Copied' : 'Copy link'}</span></button>
               <a href={`https://wa.me/?text=${encodeURIComponent(`${shareText} ${url}`)}`} target="_blank" rel="noopener noreferrer" aria-label="Share on WhatsApp"><Link2 /><span>WhatsApp</span></a>
@@ -165,7 +165,7 @@ export const CareerJobPage: React.FC<CareerJobPageProps> = ({ slug, onNavigate }
         <div className="cj-shell cj-apply-inner">
           <header>
             <p className="cj-eyebrow">Application form</p>
-            <h2 id="cj-apply-title">{open ? <>Apply for <em>{job.title}</em></> : 'This position is closed'}</h2>
+            <h2 id="cj-apply-title">{open ? <>Apply for <em>{job.title}</em></> : 'This Position Is Closed'}</h2>
             <p>{open ? 'Fields marked * are required. It takes about five minutes.' : 'We are no longer accepting applications for this role. Take a look at our other openings below.'}</p>
           </header>
           {open ? <JobApplicationForm job={job} /> : (
@@ -182,7 +182,7 @@ export const CareerJobPage: React.FC<CareerJobPageProps> = ({ slug, onNavigate }
         <section className="cj-related" aria-labelledby="cj-related-title">
           <div className="cj-shell">
             <div className="cj-results-head">
-              <h2 id="cj-related-title">Related openings</h2>
+              <h2 id="cj-related-title">Related Openings</h2>
               <AppLink to="/careers" onNavigate={onNavigate} className="cj-link">View all jobs <ArrowRight aria-hidden="true" /></AppLink>
             </div>
             <div className="cj-grid cj-grid--3">{related.map((item) => <JobCard key={item.id} job={item} onNavigate={onNavigate} />)}</div>

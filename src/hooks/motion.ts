@@ -39,10 +39,21 @@ export const useInView = (ref: RefObject<Element | null>): [boolean, boolean] =>
   return [inView, seen];
 };
 
+/**
+ * Class for a one-time scroll reveal: "is-waiting" until the element is first seen, then "is-seen".
+ * Prerendered HTML and reduced-motion visitors get "is-seen" straight away, so nothing stays hidden.
+ */
+export const useRevealClass = (ref: RefObject<Element | null>): string => {
+  const reduced = usePrefersReducedMotion();
+  const [, seen] = useInView(ref);
+  return typeof window === 'undefined' || reduced || seen ? 'is-seen' : 'is-waiting';
+};
+
 /** Eased count from 0 to `target` once `run` turns true. */
 export const useCountUp = (target: number, run: boolean, duration = 1600): number => {
   const reduced = usePrefersReducedMotion();
-  const [value, setValue] = useState(0);
+  // Prerendered HTML has no animation, so it must carry the real figure, not 0.
+  const [value, setValue] = useState(typeof window === 'undefined' ? target : 0);
 
   useEffect(() => {
     if (!run || reduced) return;

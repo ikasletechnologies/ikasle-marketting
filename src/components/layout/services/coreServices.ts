@@ -32,6 +32,8 @@ export interface CoreService {
   description: string;
   features: { label: string; icon: LucideIcon }[];
   linkText: string;
+  /** App section this card opens. */
+  section: string;
 }
 
 /** The four main service hubs, shared by the Services listing and the home page. */
@@ -42,7 +44,7 @@ export const CORE_SERVICES: CoreService[] = [
     number: '01',
     art: digitalArt,
     title: 'Digital Marketing',
-    description: 'Connect your audience, campaigns and content with a clear plan.',
+    description: 'Plan and run Google Ads, Meta Ads, content and email that bring in enquiries you can measure.',
     features: [
       { label: 'Marketing Strategy', icon: Target },
       { label: 'Google & Meta Ads', icon: ChartNoAxesColumnIncreasing },
@@ -50,6 +52,7 @@ export const CORE_SERVICES: CoreService[] = [
       { label: 'Analytics & Reporting', icon: ChartLine },
     ],
     linkText: 'Explore Digital Marketing',
+    section: 'Digital Marketing',
   },
   {
     id: 'social-media',
@@ -57,7 +60,7 @@ export const CORE_SERVICES: CoreService[] = [
     number: '02',
     art: socialArt,
     title: 'Social Media Marketing',
-    description: 'Build a consistent presence that connects with your audience.',
+    description: 'Keep your Instagram, Facebook, LinkedIn and YouTube active with planned content, reels and replies.',
     features: [
       { label: 'Social Media Strategy', icon: UsersRound },
       { label: 'Account Management', icon: CalendarDays },
@@ -65,6 +68,7 @@ export const CORE_SERVICES: CoreService[] = [
       { label: 'Social Advertising', icon: Megaphone },
     ],
     linkText: 'Explore Social Media',
+    section: 'Social Media Marketing',
   },
   {
     id: 'seo-search',
@@ -72,7 +76,7 @@ export const CORE_SERVICES: CoreService[] = [
     number: '03',
     art: seoArt,
     title: 'SEO & Search Growth',
-    description: 'Help the right people discover your business through search.',
+    description: 'Help customers find you on Google Search and Maps with technical, on-page, local and content SEO.',
     features: [
       { label: 'Technical SEO', icon: Settings },
       { label: 'On-Page Optimisation', icon: FileText },
@@ -80,6 +84,7 @@ export const CORE_SERVICES: CoreService[] = [
       { label: 'SEO Content & Reporting', icon: ChartNoAxesColumnIncreasing },
     ],
     linkText: 'Explore SEO',
+    section: 'SEO & Search Growth',
   },
   {
     id: 'brand-growth',
@@ -87,7 +92,7 @@ export const CORE_SERVICES: CoreService[] = [
     number: '04',
     art: brandArt,
     title: 'Brand Growth & Creative',
-    description: 'Create an identity and experience people recognise and remember.',
+    description: 'Give your business a clear position, logo, message and website that customers recognise.',
     features: [
       { label: 'Brand Strategy & Positioning', icon: Lightbulb },
       { label: 'Visual Identity', icon: Palette },
@@ -95,5 +100,6 @@ export const CORE_SERVICES: CoreService[] = [
       { label: 'Website Design & CRO', icon: MousePointer2 },
     ],
     linkText: 'Explore Branding',
+    section: 'Brand Growth & Creative',
   },
 ];

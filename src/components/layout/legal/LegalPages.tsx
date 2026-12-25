@@ -1,8 +1,10 @@
 import React from 'react';
-import { ArrowRight, ChevronDown } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import { ROUTES } from '../../../routes';
 import { BLOG_POSTS, blogPostPath } from '../../../content/blog/posts';
 import { COOKIES, FAQ_GROUPS, PRIVACY, TERMS, type LegalDocument } from './legalContent';
+import { QuestionBlock } from '../shared/QuestionBlock';
+import { SectionLink } from '../shared/SectionLink';
 import './LegalPages.css';
 
 interface LegalHeroProps {
@@ -20,7 +22,7 @@ const LegalHero: React.FC<LegalHeroProps> = ({ overline, title, intro, current, 
       <h1 id="legal-hero-title">{title}</h1>
       <p>{intro}</p>
       <nav className="legal-breadcrumb" aria-label="Breadcrumb">
-        <button type="button" onClick={onHomeClick}>Home</button>
+        <SectionLink section="Home" onOpen={onHomeClick}>Home</SectionLink>
         <span aria-hidden="true">/</span>
         <span aria-current="page">{current}</span>
       </nav>
@@ -45,7 +47,7 @@ const LegalDocumentPage: React.FC<PageProps & { doc: LegalDocument }> = ({ doc, 
 
     <div className="legal-body">
       <aside className="legal-toc" aria-label="On this page">
-        <h2>On this page</h2>
+        <h2>On This Page</h2>
         <ol>
           {doc.sections.map((section) => (
             <li key={section.id}>
@@ -90,31 +92,37 @@ export const TermsPage: React.FC<PageProps> = (props) => <LegalDocumentPage doc=
 
 export const CookiePolicyPage: React.FC<PageProps> = (props) => <LegalDocumentPage doc={COOKIES} {...props} />;
 
+const FAQ_JSON_LD = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: FAQ_GROUPS.flatMap((group) => group.items).map((item) => ({
+    '@type': 'Question',
+    name: item.question,
+    acceptedAnswer: { '@type': 'Answer', text: item.answer },
+  })),
+}).replace(/</g, '\\u003c');
+
 export const FaqPage: React.FC<PageProps> = ({ onHomeClick, onContactClick }) => (
   <main className="legal-page">
     <LegalHero
       overline="HELP"
-      title="Frequently asked questions"
+      title="Frequently Asked Questions"
       intro="Quick answers about working with IKASLĒ Marketing, our services and how we work."
       current="FAQ"
       onHomeClick={onHomeClick}
     />
 
     <div className="legal-body legal-body--single">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: FAQ_JSON_LD }} />
       <div className="legal-content faq-content">
-        {FAQ_GROUPS.map((group) => (
-          <section className="faq-group" key={group.title} aria-label={group.title}>
-            <h2>{group.title}</h2>
-            {group.items.map((item) => (
-              <details className="faq-item" key={item.question}>
-                <summary>
-                  <span>{item.question}</span>
-                  <ChevronDown size={20} aria-hidden="true" />
-                </summary>
-                <p>{item.answer}</p>
-              </details>
-            ))}
-          </section>
+        {FAQ_GROUPS.map((group, i) => (
+          <QuestionBlock
+            key={group.title}
+            title={group.title}
+            faqs={group.items.map((item) => [item.question, item.answer] as const)}
+            openFirst={i === 0}
+            tangle={i}
+          />
         ))}
 
         <div className="legal-help">

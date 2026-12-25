@@ -1,7 +1,9 @@
-import React from 'react';
+import React, { useEffect, useRef } from 'react';
 import { Mail, MapPin, Phone } from 'lucide-react';
 import faviconImg from '../../../assets/favicon.png';
 import logoImg from '../../../assets/logo-clean.png';
+import { SectionLink } from './SectionLink';
+import { currentYear } from '../../../lib/company';
 import './Footer.css';
 import { COUNTRY_NAMES, CountryFlag } from '../../ui/CountryFlag';
 
@@ -26,7 +28,7 @@ interface FooterProps {
   onNavigate?: (section: string) => void;
 }
 
-const QUICK_LINKS = ['Home', 'About', 'Services', 'Blogs', 'Careers', 'Contact'];
+const QUICK_LINKS = ['Home', 'About', 'Services', 'Clients', 'Blogs', 'Careers', 'Contact'];
 const SERVICES = [
   'Digital Marketing',
   'Social Media Marketing',
@@ -38,28 +40,44 @@ const GOOGLE_PROFILE_URL =
   'https://www.google.com/maps/place/Ikasle+Business+Group/@11.0266048,77.0175292,1076m/data=!3m2!1e3!5s0x3ba85784ff312249:0xcdbbd4f2722d8c8!4m14!1m7!3m6!1s0x3ba857124f786eb7:0x54b639fa94ae6c7c!2sIkasle+Business+Group!8m2!3d11.0265995!4d77.0201041!16s%2Fg%2F11xghp381c!3m5!1s0x3ba857124f786eb7:0x54b639fa94ae6c7c!8m2!3d11.0265995!4d77.0201041!16s%2Fg%2F11xghp381c?entry=ttu&g_ep=EgoyMDI2MTEyMi4wIKXMDSoASAFQAw%3D%3D';
 
 export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
+  const bottomRef = useRef<HTMLDivElement>(null);
+
+  // On phones the WhatsApp and chat buttons move up while the last lines show (see ChatBot.css).
+  useEffect(() => {
+    const bottom = bottomRef.current;
+    if (!bottom) return;
+    const root = document.documentElement;
+    const observer = new IntersectionObserver(([entry]) => root.classList.toggle('is-footer-end', entry.isIntersecting));
+    observer.observe(bottom);
+    return () => {
+      observer.disconnect();
+      root.classList.remove('is-footer-end');
+    };
+  }, []);
+
   return (
     <footer className="site-footer">
       <div className="footer-main">
         <div className="footer-brand">
-          <button
-            type="button"
-            className="footer-logo-button"
-            onClick={() => onNavigate?.('Home')}
-            aria-label="Go to home"
-          >
+          <SectionLink section="Home" className="footer-logo-button" onOpen={() => onNavigate?.('Home')} aria-label="Go to home">
             <img src={logoImg} alt="Ikasle Marketing" />
-          </button>
-          <p>Strategy, creativity and digital marketing for brands ready to grow.</p>
+          </SectionLink>
+          <p>A Coimbatore marketing agency for digital marketing, social media, SEO and branding.</p>
+          <div className="footer-socials" aria-label="Social media channels">
+            <span className="footer-social-placeholder" role="img" aria-label="Instagram (coming soon)" title="Coming soon"><Instagram size={19} /></span>
+            <span className="footer-social-placeholder" role="img" aria-label="LinkedIn (coming soon)" title="Coming soon"><Linkedin size={19} /></span>
+            <span className="footer-social-placeholder" role="img" aria-label="Facebook (coming soon)" title="Coming soon"><Facebook size={19} /></span>
+            <span className="footer-social-placeholder" role="img" aria-label="X (coming soon)" title="Coming soon"><XLogo size={19} /></span>
+          </div>
         </div>
 
-        <div className="footer-column">
+        <div className="footer-column footer-quick">
           <h2>Quick Links</h2>
           <nav aria-label="Footer quick links">
             {QUICK_LINKS.map((link) => (
-              <button type="button" key={link} onClick={() => onNavigate?.(link)}>
+              <SectionLink section={link} key={link} onOpen={() => onNavigate?.(link)}>
                 <img src={faviconImg} alt="" aria-hidden="true" />{link}
-              </button>
+              </SectionLink>
             ))}
           </nav>
         </div>
@@ -68,9 +86,9 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
           <h2>Our Services</h2>
           <nav aria-label="Our services">
             {SERVICES.map((service) => (
-              <button type="button" key={service} onClick={() => onNavigate?.(service)}>
+              <SectionLink section={service} key={service} onOpen={() => onNavigate?.(service)}>
                 <img src={faviconImg} alt="" aria-hidden="true" />{service}
-              </button>
+              </SectionLink>
             ))}
           </nav>
         </div>
@@ -80,13 +98,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
           <div className="footer-contact-details">
             <a href="tel:+917845132962"><Phone size={18} aria-hidden="true" /><span>Phone: +91 78451 32962</span></a>
             <a href="mailto:business@ikasle.in"><Mail size={18} aria-hidden="true" /><span>Email: business@ikasle.in</span></a>
-            <address><MapPin size={18} aria-hidden="true" /><span>1639/A, 2nd Floor, Hopes, Peelamedu,<br />Coimbatore, Tamil Nadu, India – 641004</span></address>
-          </div>
-          <div className="footer-socials" aria-label="Social media channels">
-            <span className="footer-social-placeholder" role="img" aria-label="Instagram (coming soon)" title="Coming soon"><Instagram size={19} /></span>
-            <span className="footer-social-placeholder" role="img" aria-label="LinkedIn (coming soon)" title="Coming soon"><Linkedin size={19} /></span>
-            <span className="footer-social-placeholder" role="img" aria-label="Facebook (coming soon)" title="Coming soon"><Facebook size={19} /></span>
-            <span className="footer-social-placeholder" role="img" aria-label="X (coming soon)" title="Coming soon"><XLogo size={19} /></span>
+            <address><MapPin size={18} aria-hidden="true" /><span>1639/A, 2nd Floor, Hopes, Peelamedu, Coimbatore, Tamil Nadu, India – 641004</span></address>
           </div>
         </div>
 
@@ -129,15 +141,15 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
         </div>
       </div>
 
-      <div className="footer-bottom">
-        <p>© 2026 IKASLĒ Marketing. All rights reserved.</p>
+      <div className="footer-bottom" ref={bottomRef}>
+        <p>© {currentYear()} IKASLĒ Marketing. All rights reserved.</p>
         <p className="footer-crafted">Crafted by <a href="https://www.ikasletechnologies.com/" target="_blank" rel="noreferrer">Ikasle Technologies</a></p>
         <nav className="footer-bottom-legal" aria-label="Help and legal">
-          <button type="button" onClick={() => onNavigate?.('Privacy Policy')}>Privacy Policy</button>
-          <button type="button" onClick={() => onNavigate?.('Terms & Conditions')}>Terms &amp; Conditions</button>
-          <button type="button" onClick={() => onNavigate?.('Cookie Policy')}>Cookie Policy</button>
-          <button type="button" onClick={() => onNavigate?.('FAQ')}>FAQ</button>
-          <button type="button" onClick={() => onNavigate?.('Sitemap')}>Sitemap</button>
+          <SectionLink section="Privacy Policy" onOpen={() => onNavigate?.('Privacy Policy')}>Privacy Policy</SectionLink>
+          <SectionLink section="Terms & Conditions" onOpen={() => onNavigate?.('Terms & Conditions')}>Terms &amp; Conditions</SectionLink>
+          <SectionLink section="Cookie Policy" onOpen={() => onNavigate?.('Cookie Policy')}>Cookie Policy</SectionLink>
+          <SectionLink section="FAQ" onOpen={() => onNavigate?.('FAQ')}>FAQ</SectionLink>
+          <SectionLink section="Sitemap" onOpen={() => onNavigate?.('Sitemap')}>Sitemap</SectionLink>
         </nav>
       </div>
     </footer>

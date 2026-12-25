@@ -33,7 +33,8 @@
   font-size: 13px;
 }
 
-.dm-breadcrumb button {
+.dm-breadcrumb a {
+  text-decoration: none;
   padding: 0;
   border: 0;
   background: transparent;
@@ -42,7 +43,7 @@
   font: inherit;
 }
 
-.dm-breadcrumb button:hover { text-decoration: underline; }
+.dm-breadcrumb a:hover { text-decoration: underline; }
 
 .dm-hero-copy { position: relative; z-index: 2; padding: 56px 0 28px; }
 
@@ -188,6 +189,7 @@
 }
 
 .dm-card-link {
+  text-decoration: none;
   display: inline-flex;
   align-items: center;
   gap: 8px;

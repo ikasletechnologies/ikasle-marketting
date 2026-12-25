@@ -3,6 +3,7 @@ import { ArrowLeft, ArrowRight, Check, Clock, FileQuestion, Link2, Share2 } from
 import { BLOG_POSTS, blogPostPath, getPostBySlug, readingMinutes } from '../../../content/blog/posts';
 import { getBlogPostMeta } from '../../../seo/pages';
 import { applyPageMeta } from '../../../seo/applyMeta';
+import { siteOrigin } from '../../../lib/siteOrigin';
 import NewsletterSignup from '../../ui/NewsletterSignup';
 import { Markdown } from './Markdown';
 import { parseMarkdown } from './markdownParser';
@@ -81,8 +82,8 @@ export const BlogPostPage: React.FC<BlogPostPageProps> = ({ slug, onNavigate }) 
     );
   }
 
-  const url = window.location.origin + blogPostPath(post.slug);
-  const canNativeShare = typeof navigator.share === 'function';
+  const url = siteOrigin() + blogPostPath(post.slug);
+  const canNativeShare = typeof navigator !== 'undefined' && typeof navigator.share === 'function';
   const scrollToHeading = (id: string) => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
 
   return (

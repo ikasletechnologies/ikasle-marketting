@@ -13,7 +13,7 @@ export const NotFoundPage: React.FC<NotFoundPageProps> = ({ onHomeClick, onServi
     <div className="not-found-card">
       <span className="not-found-icon" aria-hidden="true"><Compass size={30} /></span>
       <p className="not-found-code">404</p>
-      <h1>This page took a different route.</h1>
+      <h1>This Page Took a Different Route.</h1>
       <p>The link may be outdated or mistyped. Let’s get you back on track.</p>
       <div className="not-found-actions">
         <button type="button" className="primary" onClick={onHomeClick}>Go to home <ArrowRight size={18} aria-hidden="true" /></button>

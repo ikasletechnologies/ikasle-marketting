@@ -8,7 +8,7 @@ import { ServiceLandingPage } from '../ServiceLandingPage';
 import type { LandingContent, LandingPageProps } from '../types';
 
 const WHO: LandingContent['who'] = {
-  title: ['Social media support for ', 'every kind of brand'],
+  title: ['Social Media Support for ', 'Every Kind of Brand'],
   intro: 'From first profiles to established communities, we shape social media around your audience, your resources and your goals.',
   items: [
     [Rocket, 'New & Growing Brands', 'Build a professional social presence from day one and grow an audience that fits your business.'],
@@ -28,19 +28,19 @@ const SOCIAL: Record<string, LandingContent> = {
     section: 'Social Media Strategy',
     crumb: 'Social Media Strategy',
     kicker: 'Social Media Strategy Services',
-    h1: ['A social media', 'strategy that gives', 'every post a purpose.'],
+    h1: ['A Social Media', 'Strategy That Gives', 'Every Post a Purpose.'],
     lead: 'A clear social media strategy that defines your goals, audience, platforms, content pillars and tone of voice, so your brand shows up consistently and grows with intent.',
     cta: 'Book a Social Strategy Call',
     visual: { variant: 'pillars', title: 'Content Pillars', items: ['Educate', 'Inspire', 'Prove', 'Promote'], chips: [[Users, 'Audience'], [LayoutGrid, 'Platforms'], [MessageSquareText, 'Voice'], [Target, 'Goals']], mini: ['Engagement rate', 'Rising'] },
     why: {
-      title: ['Why your brand needs a ', 'social media strategy'],
+      title: ['Why Your Brand Needs a ', 'Social Media Strategy'],
       intro: 'Posting without a plan leads to inconsistent content, low engagement and burnout. A social media strategy connects every post to a business goal and a real audience need.',
       sides: ['Social media without a strategy', 'Social media with a clear strategy'],
       without: ['Posting whatever comes to mind each day', 'Trying to be active on every platform', 'A tone that changes from post to post', 'No idea whether social media helps the business'],
       with: ['Content pillars that reflect what your audience cares about', 'Focus on the platforms where your customers are', 'A recognisable voice and visual style', 'Goals and KPIs that link social to results'],
     },
     pillars: {
-      title: ['What goes into your ', 'social media strategy'],
+      title: ['What Goes into Your ', 'Social Media Strategy'],
       intro: 'Six areas that together form a practical, repeatable plan for social media growth.',
       items: [
         [Search, 'Social Media Audit', 'We review your current profiles, content, engagement and audience to see what is working and what is holding you back.', ['Profile and content review', 'Engagement and growth trends', 'Strengths and gaps'], 'Social media audit summary'],
@@ -52,7 +52,7 @@ const SOCIAL: Record<string, LandingContent> = {
       ],
     },
     journey: {
-      title: ['How social media moves people ', 'from follower to customer'],
+      title: ['How Social Media Moves People ', 'from Follower to Customer'],
       intro: 'Social media works best as a journey. Each content type has a job in helping people discover, trust and choose your brand.',
       stages: [
         ['Discover', 'Get seen by new people', ['Reels', 'Trending topics', 'Collaborations'], 'Reach and new followers'],
@@ -62,7 +62,7 @@ const SOCIAL: Record<string, LandingContent> = {
       ],
     },
     deliverables: {
-      title: ['What your ', 'social media strategy', ' includes'],
+      title: ['What Your ', 'Social Media Strategy', ' Includes'],
       intro: 'Practical documents your team or ours can use to plan and publish with confidence.',
       items: [
         ['Social Media Audit', 'A clear view of your current profiles and performance.'],
@@ -74,7 +74,7 @@ const SOCIAL: Record<string, LandingContent> = {
       ],
     },
     process: {
-      title: ['Our social media strategy ', 'process'],
+      title: ['Our Social Media Strategy ', 'Process'],
       intro: 'A collaborative process that turns insight into a clear social plan.',
       steps: [
         ['Discover', 'Understand your brand, goals and audience.', 'Strategy brief'],
@@ -84,7 +84,7 @@ const SOCIAL: Record<string, LandingContent> = {
       ],
     },
     measure: {
-      title: ['How we measure ', 'social media success'],
+      title: ['How We Measure ', 'Social Media Success'],
       intro: 'We connect social activity to business results, not just likes.',
       points: ['Reach and follower growth on priority platforms', 'Engagement rate, saves and shares', 'Profile visits, link clicks and DMs', 'Enquiries and leads from social media'],
       dash: { up: ['Engagement rate', 'Rising'], down: ['Unfollows', 'Falling'], ring: 'Posting consistency', donut: ['Reach by platform', 'Instagram', 'Facebook', 'LinkedIn'] },
@@ -109,18 +109,18 @@ const SOCIAL: Record<string, LandingContent> = {
     section: 'Profile Setup & Optimisation',
     crumb: 'Profile Setup & Optimisation',
     kicker: 'Social Profile Optimisation',
-    h1: ['Social profiles', 'optimised to make a', 'strong first impression.'],
+    h1: ['Social Profiles', 'Optimised to Make a', 'Strong First Impression.'],
     lead: 'Professional social media profile setup and optimisation for Instagram, Facebook, LinkedIn and YouTube, with clear bios, branded visuals and the right links to turn visitors into followers and enquiries.',
     cta: 'Optimise Your Profiles',
     visual: { variant: 'profile', title: 'YourBrand', items: ['About', 'Reviews', 'Services', 'Contact'], chips: [[BadgeCheck, 'Verified look'], [AtSign, 'Handles'], [Image, 'Branding'], [Search, 'Searchable']], mini: ['Profile visits', 'Increasing'] },
     why: {
-      title: ['Why ', 'social profile optimisation', ' matters'],
+      title: ['Why ', 'Social Profile Optimisation', ' Matters'],
       intro: 'Your profile is often the first place people check before they follow, message or buy. An incomplete or inconsistent profile loses trust in seconds.',
       without: ['Unclear bios that do not explain what you do', 'Different names, logos and links on each platform', 'Missing contact buttons and business details', 'Profiles that are hard to find in search'],
       with: ['A clear bio that says who you help and how', 'Consistent branding across every platform', 'Contact options and links that make action easy', 'Keyword-friendly names and descriptions'],
     },
     pillars: {
-      title: ['What our ', 'profile optimisation', ' covers'],
+      title: ['What Our ', 'Profile Optimisation', ' Covers'],
       intro: 'Every detail of your social profiles reviewed and improved for trust and discoverability.',
       items: [
         [AtSign, 'Account Setup & Handles', 'We set up new business accounts or tidy existing ones, with consistent, easy-to-find usernames.', ['Business and creator accounts', 'Consistent handles', 'Account categories'], 'Correctly configured accounts'],
@@ -132,7 +132,7 @@ const SOCIAL: Record<string, LandingContent> = {
       ],
     },
     journey: {
-      title: ['What happens when someone ', 'visits your profile'],
+      title: ['What Happens When Someone ', 'Visits Your Profile'],
       intro: 'In a few seconds, visitors decide whether to follow, message or leave. Each part of your profile has a job.',
       stages: [
         ['Find', 'Appear in social search', ['Name keywords', 'Handle', 'Category'], 'Profile search visits'],
@@ -142,7 +142,7 @@ const SOCIAL: Record<string, LandingContent> = {
       ],
     },
     deliverables: {
-      title: ['What you get with ', 'profile optimisation'],
+      title: ['What You Get with ', 'Profile Optimisation'],
       intro: 'Complete, consistent and secure profiles ready for growth.',
       items: [
         ['Profile Audit', 'What is missing or inconsistent across your profiles.'],
@@ -154,7 +154,7 @@ const SOCIAL: Record<string, LandingContent> = {
       ],
     },
     process: {
-      title: ['Our profile setup ', 'process'],
+      title: ['Our Profile Setup ', 'Process'],
       intro: 'Quick, thorough and consistent across every platform.',
       steps: [
         ['Audit', 'Review every profile for gaps and inconsistencies.', 'Audit list'],
@@ -164,7 +164,7 @@ const SOCIAL: Record<string, LandingContent> = {
       ],
     },
     measure: {
-      title: ['How we measure ', 'profile improvements'],
+      title: ['How We Measure ', 'Profile Improvements'],
       intro: 'Better profiles show up as more visits, follows and enquiries.',
       points: ['Profile visits and follow rate', 'Website and link-in-bio clicks', 'Messages, calls and enquiries', 'Profile completeness across platforms'],
       dash: { up: ['Profile visits', 'Rising'], down: ['Bounce from profile', 'Falling'], ring: 'Profile completeness', donut: ['Clicks by link', 'Website', 'WhatsApp', 'Booking'] },
@@ -189,18 +189,18 @@ const SOCIAL: Record<string, LandingContent> = {
     section: 'Social Media Management',
     crumb: 'Social Media Management',
     kicker: 'Social Media Management Services',
-    h1: ['Social media management', 'that keeps your brand', 'active and growing.'],
+    h1: ['Social Media Management', 'That Keeps Your Brand', 'Active and Growing.'],
     lead: 'End-to-end social media management covering content planning, design, captions, scheduling, community replies and monthly reporting, so your brand stays consistent while you focus on your business.',
     cta: 'Talk About Social Management',
     visual: { variant: 'queue', title: 'This Week', items: ['Mon · Carousel', 'Wed · Reel', 'Fri · Offer post', 'Sun · Story'], chips: [[CalendarDays, 'Scheduling'], [Image, 'Design'], [MessageCircle, 'Replies'], [BarChart3, 'Reports']], mini: ['Monthly reach', 'Growing'] },
     why: {
-      title: ['Why outsource ', 'social media management'],
+      title: ['Why Outsource ', 'Social Media Management'],
       intro: 'Consistent, quality social media takes time, creative skill and attention every day. A dedicated team keeps your profiles active, on-brand and responsive.',
       without: ['Posting stops when the team gets busy', 'Designs and captions look rushed', 'Comments and messages go unanswered', 'No clear view of what social media achieves'],
       with: ['A steady posting schedule planned in advance', 'On-brand designs and well-written captions', 'Timely replies that build relationships', 'Monthly reports with insights and next steps'],
     },
     pillars: {
-      title: ['What our ', 'social media management', ' includes'],
+      title: ['What Our ', 'Social Media Management', ' Includes'],
       intro: 'A complete service that covers planning, creation, publishing, engagement and reporting.',
       items: [
         [CalendarDays, 'Monthly Content Planning', 'We plan each month’s content around your goals, offers, events and audience interests.', ['Content calendar', 'Campaign and offer themes', 'Key dates and festivals'], 'Approved monthly calendar'],
@@ -213,7 +213,7 @@ const SOCIAL: Record<string, LandingContent> = {
     },
     journey: {
       eyebrow: 'Our Monthly Cycle',
-      title: ['How we manage your social media ', 'every month'],
+      title: ['How We Manage Your Social Media ', 'Every Month'],
       intro: 'A repeatable monthly rhythm keeps quality high and your team informed.',
       stages: [
         ['Plan', 'Agree themes and the content calendar', ['Calendar', 'Campaigns', 'Approvals'], 'Calendar approved on time'],
@@ -223,7 +223,7 @@ const SOCIAL: Record<string, LandingContent> = {
       ],
     },
     deliverables: {
-      title: ['What you get each month with ', 'social media management'],
+      title: ['What You Get Each Month with ', 'Social Media Management'],
       intro: 'A consistent, professional social presence managed by a dedicated team.',
       items: [
         ['Content Calendar', 'A monthly plan of posts, stories and campaigns.'],
@@ -236,7 +236,7 @@ const SOCIAL: Record<string, LandingContent> = {
       note: 'The number of posts and platforms is agreed in your monthly package.',
     },
     process: {
-      title: ['Our social media management ', 'process'],
+      title: ['Our Social Media Management ', 'Process'],
       intro: 'A smooth onboarding followed by a reliable monthly rhythm.',
       steps: [
         ['Onboard', 'Learn your brand, goals and approval process.', 'Brand brief'],
@@ -246,7 +246,7 @@ const SOCIAL: Record<string, LandingContent> = {
       ],
     },
     measure: {
-      title: ['How we measure ', 'social media growth'],
+      title: ['How We Measure ', 'Social Media Growth'],
       intro: 'We track the metrics that show your audience is growing and engaging with your brand.',
       points: ['Reach, impressions and follower growth', 'Engagement rate, saves and shares', 'Response time to comments and messages', 'Website clicks and enquiries from social'],
       dash: { up: ['Followers', 'Growing'], down: ['Response time', 'Faster'], ring: 'Posting consistency', donut: ['Engagement by format', 'Reels', 'Carousels', 'Posts'] },
@@ -271,18 +271,18 @@ const SOCIAL: Record<string, LandingContent> = {
     section: 'Content Planning',
     crumb: 'Content Planning',
     kicker: 'Social Media Content Planning',
-    h1: ['Social media content', 'planning that keeps', 'ideas flowing.'],
+    h1: ['Social Media Content', 'Planning That Keeps', 'Ideas Flowing.'],
     lead: 'Monthly social media content calendars built around your goals, audience, offers and key dates, so you always know what to post, when to post it and why.',
     cta: 'Plan Your Content Calendar',
     visual: { variant: 'calendar', title: 'Content Calendar', items: ['Educate', 'Inspire', 'Promote', 'Festival'], chips: [[CalendarDays, 'Calendar'], [Layers, 'Pillars'], [Hash, 'Hashtags'], [Sparkles, 'Ideas']], mini: ['Posting consistency', 'On track'] },
     why: {
-      title: ['Why ', 'content planning', ' makes social media easier'],
+      title: ['Why ', 'Content Planning', ' Makes Social Media Easier'],
       intro: 'Last-minute posting leads to rushed content and missed opportunities. A content calendar gives your social media direction, balance and consistency.',
       without: ['Scrambling for ideas every morning', 'Missing important dates and festivals', 'Too many promotional posts in a row', 'Gaps of days or weeks between posts'],
       with: ['A month of ideas planned in advance', 'Content aligned with offers, launches and events', 'A healthy mix of value, proof and promotion', 'A consistent schedule your audience can rely on'],
     },
     pillars: {
-      title: ['What our ', 'content planning', ' covers'],
+      title: ['What Our ', 'Content Planning', ' Covers'],
       intro: 'A practical, well-balanced content plan your team can follow or we can execute.',
       items: [
         [Layers, 'Content Pillars & Mix', 'We balance educational, entertaining, inspiring and promotional content around your core themes.', ['Content pillars', 'Content mix ratios', 'Series ideas'], 'Balanced content framework'],
@@ -294,7 +294,7 @@ const SOCIAL: Record<string, LandingContent> = {
       ],
     },
     journey: {
-      title: ['How a content idea becomes ', 'a published post'],
+      title: ['How a Content Idea Becomes ', 'a Published Post'],
       intro: 'Every post in your calendar goes through a simple, structured path from idea to publishing.',
       stages: [
         ['Ideate', 'Collect ideas from goals and trends', ['Audience questions', 'Trends', 'Offers'], 'Ideas per month'],
@@ -304,7 +304,7 @@ const SOCIAL: Record<string, LandingContent> = {
       ],
     },
     deliverables: {
-      title: ['What your ', 'content plan', ' includes'],
+      title: ['What Your ', 'Content Plan', ' Includes'],
       intro: 'Everything needed to post consistently and confidently each month.',
       items: [
         ['Content Pillars', 'The core themes that guide your content.'],
@@ -316,7 +316,7 @@ const SOCIAL: Record<string, LandingContent> = {
       ],
     },
     process: {
-      title: ['Our content planning ', 'process'],
+      title: ['Our Content Planning ', 'Process'],
       intro: 'A simple monthly cycle that keeps your social media one step ahead.',
       steps: [
         ['Brief', 'Gather your goals, offers and dates for the month.', 'Monthly brief'],
@@ -326,7 +326,7 @@ const SOCIAL: Record<string, LandingContent> = {
       ],
     },
     measure: {
-      title: ['How we measure ', 'content plan success'],
+      title: ['How We Measure ', 'Content Plan Success'],
       intro: 'A good plan shows up in consistency, engagement and fewer last-minute scrambles.',
       points: ['Posting consistency against the calendar', 'Engagement by content pillar and format', 'Top-performing themes used to shape next month', 'Campaign results around key dates'],
       dash: { up: ['Engagement by pillar', 'Improving'], down: ['Missed post days', 'Falling'], ring: 'Calendar delivered', donut: ['Content mix', 'Educate', 'Inspire', 'Promote'] },
@@ -351,18 +351,18 @@ const SOCIAL: Record<string, LandingContent> = {
     section: 'Creative Posts & Carousels',
     crumb: 'Creative Posts & Carousels',
     kicker: 'Social Media Post Design',
-    h1: ['Creative posts and', 'carousels designed to', 'stop the scroll.'],
+    h1: ['Creative Posts and', 'Carousels Designed to', 'Stop the Scroll.'],
     lead: 'Eye-catching social media graphics, carousels and story designs that follow your brand, explain ideas clearly and encourage people to like, save, share and take action.',
     cta: 'Get Creative Posts',
     visual: { variant: 'carousel', title: 'Carousel Post', items: ['5 tips to grow online', 'Tip 1: Know your audience', 'Tip 2: Post with purpose', 'Save this for later'], chips: [[Palette, 'Brand colours'], [LayoutGrid, 'Carousels'], [PenTool, 'Copy'], [Heart, 'Engagement']], mini: ['Saves & shares', 'Rising'] },
     why: {
-      title: ['Why ', 'social media design', ' affects results'],
+      title: ['Why ', 'Social Media Design', ' Affects Results'],
       intro: 'People scroll fast. Clear, attractive design and well-structured carousels help your message land in seconds and give people a reason to stop, save and share.',
       without: ['Busy designs with too much text', 'Inconsistent colours, fonts and styles', 'Carousels that lose people after the first slide', 'Posts that look like every competitor'],
       with: ['Clean layouts with one clear message', 'A recognisable, consistent brand style', 'Carousels with strong hooks and flow', 'Designs that make your brand memorable'],
     },
     pillars: {
-      title: ['Our ', 'social media design', ' services'],
+      title: ['Our ', 'Social Media Design', ' Services'],
       intro: 'Design and copy that work together to make your social content stand out.',
       items: [
         [LayoutGrid, 'Carousel Design', 'Swipeable carousels that teach, tell stories or showcase products with a strong first slide and clear flow.', ['Hook slides', 'Story and tip sequences', 'Final call to action'], 'Designed carousels'],
@@ -374,7 +374,7 @@ const SOCIAL: Record<string, LandingContent> = {
       ],
     },
     journey: {
-      title: ['How great design moves people ', 'from scroll to action'],
+      title: ['How Great Design Moves People ', 'from Scroll to Action'],
       intro: 'Every design choice has a job, from stopping the scroll to prompting the next step.',
       stages: [
         ['Stop', 'Catch the eye in the feed', ['Bold hook', 'Contrast', 'Faces & products'], 'Thumb-stop rate'],
@@ -384,7 +384,7 @@ const SOCIAL: Record<string, LandingContent> = {
       ],
     },
     deliverables: {
-      title: ['What you get with ', 'creative post design'],
+      title: ['What You Get with ', 'Creative Post Design'],
       intro: 'Polished, on-brand designs ready to publish or use in ads.',
       items: [
         ['Carousel Designs', 'Multi-slide posts with strong hooks and flow.'],
@@ -396,7 +396,7 @@ const SOCIAL: Record<string, LandingContent> = {
       ],
     },
     process: {
-      title: ['Our post design ', 'process'],
+      title: ['Our Post Design ', 'Process'],
       intro: 'A clear creative process from brief to final files.',
       steps: [
         ['Brief', 'Agree topics, messages and formats.', 'Creative brief'],
@@ -406,7 +406,7 @@ const SOCIAL: Record<string, LandingContent> = {
       ],
     },
     measure: {
-      title: ['How we measure ', 'creative performance'],
+      title: ['How We Measure ', 'Creative Performance'],
       intro: 'We look at which designs earn attention and action, then use those insights in the next round.',
       points: ['Saves and shares per post', 'Carousel swipe-through and completion', 'Engagement rate by design style', 'Clicks and enquiries from posts and ads'],
       dash: { up: ['Saves & shares', 'Rising'], down: ['Cost per click (ads)', 'Falling'], ring: 'Brand consistency', donut: ['Engagement by format', 'Carousels', 'Posts', 'Stories'] },
@@ -431,18 +431,18 @@ const SOCIAL: Record<string, LandingContent> = {
     section: 'Reels & Short-Form Video',
     crumb: 'Reels & Short-Form Video',
     kicker: 'Reels & Short-Form Video Production',
-    h1: ['Reels and short videos', 'that grow reach and', 'keep people watching.'],
+    h1: ['Reels and Short Videos', 'That Grow Reach and', 'Keep People Watching.'],
     lead: 'Instagram Reels, YouTube Shorts and short-form videos planned, scripted and edited with strong hooks, clear stories and trending formats that reach new audiences.',
     cta: 'Start Creating Reels',
     visual: { variant: 'reel', title: 'YourBrand', items: ['Views', 'Watch time', 'Shares', 'Follows'], chips: [[Clapperboard, 'Scripts'], [Film, 'Editing'], [Music, 'Audio'], [TrendingUp, 'Reach']], mini: ['Reel views', 'Climbing'] },
     why: {
-      title: ['Why ', 'short-form video', ' is essential for growth'],
+      title: ['Why ', 'Short-Form Video', ' Is Essential for Growth'],
       intro: 'Reels and Shorts are the fastest way to reach people who do not follow you yet. Short videos show your personality, explain ideas quickly and build trust.',
       without: ['Videos that lose viewers in the first second', 'Long, unedited clips that feel unplanned', 'No consistent video style or series', 'Views that never turn into followers'],
       with: ['Strong hooks that hold attention', 'Tight editing, captions and on-brand graphics', 'Recurring video series people look forward to', 'Clear calls to action that grow followers and leads'],
     },
     pillars: {
-      title: ['Our ', 'reels and short-form video', ' services'],
+      title: ['Our ', 'Reels and Short-Form Video', ' Services'],
       intro: 'Everything from ideas and scripts to editing and publishing.',
       items: [
         [Sparkles, 'Video Ideas & Trends', 'We develop video ideas based on your audience, goals and current trends, adapted to your brand.', ['Trend research', 'Series concepts', 'Monthly video ideas'], 'Reel idea bank'],
@@ -454,7 +454,7 @@ const SOCIAL: Record<string, LandingContent> = {
       ],
     },
     journey: {
-      title: ['How a reel turns viewers ', 'into followers and customers'],
+      title: ['How a Reel Turns Viewers ', 'into Followers and Customers'],
       intro: 'Short-form video works in seconds. Each part of a reel is designed to move viewers to the next step.',
       stages: [
         ['Hook', 'Stop the scroll in the first second', ['Bold opening', 'Question', 'Visual surprise'], '3-second hold rate'],
@@ -464,7 +464,7 @@ const SOCIAL: Record<string, LandingContent> = {
       ],
     },
     deliverables: {
-      title: ['What you get with ', 'reels production'],
+      title: ['What You Get with ', 'Reels Production'],
       intro: 'A steady flow of short videos that grow your reach.',
       items: [
         ['Video Idea Bank', 'Monthly reel ideas based on trends and goals.'],
@@ -477,7 +477,7 @@ const SOCIAL: Record<string, LandingContent> = {
       note: 'On-location shooting and number of videos per month are agreed in your scope.',
     },
     process: {
-      title: ['Our reels production ', 'process'],
+      title: ['Our Reels Production ', 'Process'],
       intro: 'A simple workflow that makes regular video creation easy.',
       steps: [
         ['Ideate', 'Plan video ideas and series for the month.', 'Idea list'],
@@ -487,7 +487,7 @@ const SOCIAL: Record<string, LandingContent> = {
       ],
     },
     measure: {
-      title: ['How we measure ', 'video performance'],
+      title: ['How We Measure ', 'Video Performance'],
       intro: 'We track how many people watch, how long they watch and what they do next.',
       points: ['Views and reach from non-followers', 'Average watch time and hold rate', 'Shares, saves and comments', 'Follows and profile visits from video'],
       dash: { up: ['Reel views', 'Rising'], down: ['Drop-off in first 3s', 'Falling'], ring: 'Average watch-through', donut: ['Views by platform', 'Instagram', 'YouTube', 'Facebook'] },
@@ -512,18 +512,18 @@ const SOCIAL: Record<string, LandingContent> = {
     section: 'Community Management',
     crumb: 'Community Management',
     kicker: 'Social Community Management',
-    h1: ['Community management', 'that turns followers', 'into loyal fans.'],
+    h1: ['Community Management', 'That Turns Followers', 'into Loyal Fans.'],
     lead: 'Prompt, friendly and on-brand community management across comments, messages and groups, so every conversation builds trust, protects your reputation and creates loyal customers.',
     cta: 'Build Your Community',
     visual: { variant: 'chat', title: 'Comments & DMs', items: ['Hi! Do you offer weekend classes?', 'Yes, we do! Shall I share the timings?', 'Please do, thank you', 'Sent to your inbox. Any other questions?'], chips: [[MessageCircle, 'Replies'], [Heart, 'Sentiment'], [Users, 'Members'], [Shield, 'Moderation']], mini: ['Response rate', 'Improving'] },
     why: {
-      title: ['Why ', 'community management', ' builds stronger brands'],
+      title: ['Why ', 'Community Management', ' Builds Stronger Brands'],
       intro: 'Social media is a two-way conversation. Fast, thoughtful replies show customers you care, turn questions into sales and stop small issues becoming public problems.',
       without: ['Comments and DMs left unanswered for days', 'Missed sales opportunities in the inbox', 'Negative comments handled badly or ignored', 'A quiet audience that rarely interacts'],
       with: ['Quick, friendly replies in your brand voice', 'Enquiries routed to your team as leads', 'Calm, professional handling of complaints', 'Active conversations that grow loyalty'],
     },
     pillars: {
-      title: ['What our ', 'community management', ' covers'],
+      title: ['What Our ', 'Community Management', ' Covers'],
       intro: 'Day-to-day conversation management with clear guidelines and reporting.',
       items: [
         [MessageCircle, 'Comment & DM Replies', 'We reply to comments and direct messages promptly, answering questions and guiding people to the next step.', ['Comments on posts and ads', 'Direct messages', 'FAQ replies'], 'Responsive inbox'],
@@ -535,7 +535,7 @@ const SOCIAL: Record<string, LandingContent> = {
       ],
     },
     journey: {
-      title: ['How conversations build ', 'customer loyalty'],
+      title: ['How Conversations Build ', 'Customer Loyalty'],
       intro: 'Every interaction is a chance to move someone closer to your brand.',
       stages: [
         ['Listen', 'Notice what people say', ['Comments', 'Mentions', 'Messages'], 'Conversations captured'],
@@ -545,7 +545,7 @@ const SOCIAL: Record<string, LandingContent> = {
       ],
     },
     deliverables: {
-      title: ['What you get with ', 'community management'],
+      title: ['What You Get with ', 'Community Management'],
       intro: 'A responsive, protected and growing community.',
       items: [
         ['Community Playbook', 'Tone, saved replies and escalation rules.'],
@@ -558,7 +558,7 @@ const SOCIAL: Record<string, LandingContent> = {
       note: 'Coverage hours and response times are agreed in your scope.',
     },
     process: {
-      title: ['Our community management ', 'process'],
+      title: ['Our Community Management ', 'Process'],
       intro: 'Clear guidelines first, then consistent daily care.',
       steps: [
         ['Learn', 'Understand your brand, products and FAQs.', 'Knowledge base'],
@@ -568,7 +568,7 @@ const SOCIAL: Record<string, LandingContent> = {
       ],
     },
     measure: {
-      title: ['How we measure ', 'community health'],
+      title: ['How We Measure ', 'Community Health'],
       intro: 'We track responsiveness, sentiment and the business value of conversations.',
       points: ['Average response time and response rate', 'Sentiment of comments and mentions', 'Enquiries and leads from messages', 'Reviews and user-generated content collected'],
       dash: { up: ['Positive sentiment', 'Rising'], down: ['Response time', 'Faster'], ring: 'Messages answered', donut: ['Conversations by type', 'Questions', 'Praise', 'Issues'] },
@@ -593,18 +593,18 @@ const SOCIAL: Record<string, LandingContent> = {
     section: 'Social Media Advertising',
     crumb: 'Social Media Advertising',
     kicker: 'Paid Social Advertising',
-    h1: ['Social media advertising', 'that reaches the right', 'people at scale.'],
+    h1: ['Social Media Advertising', 'That Reaches the Right', 'People at Scale.'],
     lead: 'Paid social campaigns across Instagram, Facebook, LinkedIn and YouTube, with precise targeting, creative testing and clear reporting, built to grow awareness, leads and sales.',
     cta: 'Launch Paid Social',
     visual: { variant: 'social', title: 'YourBrand · Sponsored', items: ['Reach', 'Clicks', 'Leads', 'ROAS'], chips: [[Target, 'Targeting'], [Image, 'Creative'], [Wallet, 'Budget'], [TrendingUp, 'Results']], mini: ['Cost per lead', 'Improving'] },
     why: {
-      title: ['Why invest in ', 'paid social advertising'],
+      title: ['Why Invest in ', 'Paid Social Advertising'],
       intro: 'Organic reach on social media is limited. Paid social puts your best content and offers in front of exactly the people you want to reach, with results you can measure.',
       without: ['Boosting random posts and hoping for results', 'Targeting that is too broad to convert', 'No tracking of leads or sales', 'Budget spread across platforms without a plan'],
       with: ['Campaigns built around clear objectives', 'Audiences tested and refined over time', 'Tracking for every lead and purchase', 'Budget focused on the best-performing platforms'],
     },
     pillars: {
-      title: ['Our ', 'social media advertising', ' services'],
+      title: ['Our ', 'Social Media Advertising', ' Services'],
       intro: 'Multi-platform paid social, from strategy and creative to optimisation.',
       items: [
         [Target, 'Platform & Audience Strategy', 'We choose the right platforms and audiences for your goals, from Instagram and Facebook to LinkedIn and YouTube.', ['Platform selection', 'Audience definitions', 'Budget split'], 'Paid social plan'],
@@ -617,7 +617,7 @@ const SOCIAL: Record<string, LandingContent> = {
     },
     journey: {
       eyebrow: 'Full-Funnel Paid Social',
-      title: ['How paid social builds ', 'demand and drives action'],
+      title: ['How Paid Social Builds ', 'Demand and Drives Action'],
       intro: 'Different campaigns for different stages, so your budget works harder.',
       stages: [
         ['Awareness', 'Introduce your brand to new audiences', ['Video ads', 'Reach campaigns', 'Broad targeting'], 'Reach and CPM'],
@@ -627,7 +627,7 @@ const SOCIAL: Record<string, LandingContent> = {
       ],
     },
     deliverables: {
-      title: ['What is included in ', 'social media advertising'],
+      title: ['What Is Included in ', 'Social Media Advertising'],
       intro: 'Campaign management with full transparency.',
       items: [
         ['Paid Social Strategy', 'Platforms, audiences, budgets and goals.'],
@@ -640,7 +640,7 @@ const SOCIAL: Record<string, LandingContent> = {
       note: 'Ad spend is paid directly to each platform. Management scope is agreed before launch.',
     },
     process: {
-      title: ['Our paid social ', 'process'],
+      title: ['Our Paid Social ', 'Process'],
       intro: 'Plan carefully, launch fast and improve continuously.',
       steps: [
         ['Plan', 'Set goals, audiences and budgets.', 'Campaign plan'],
@@ -650,7 +650,7 @@ const SOCIAL: Record<string, LandingContent> = {
       ],
     },
     measure: {
-      title: ['How we measure ', 'paid social results'],
+      title: ['How We Measure ', 'Paid Social Results'],
       intro: 'Clear numbers on what your ad spend delivers.',
       points: ['Leads, sales and cost per result', 'Return on ad spend', 'Click-through rate and cost per click', 'Creative and audience performance'],
       dash: { up: ['Conversions', 'Rising'], down: ['Cost per result', 'Falling'], ring: 'Budget efficiency', donut: ['Spend by platform', 'Meta', 'LinkedIn', 'YouTube'] },
@@ -675,18 +675,18 @@ const SOCIAL: Record<string, LandingContent> = {
     section: 'Influencer & Creator Campaigns',
     crumb: 'Influencer & Creator Campaigns',
     kicker: 'Influencer Marketing Services',
-    h1: ['Influencer campaigns', 'that build trust with', 'the right audiences.'],
+    h1: ['Influencer Campaigns', 'That Build Trust with', 'the Right Audiences.'],
     lead: 'Influencer and creator marketing campaigns, from finding the right creators to briefing, managing content and measuring results, so your brand reaches new audiences through trusted voices.',
     cta: 'Plan a Creator Campaign',
     visual: { variant: 'creators', title: 'YourBrand', items: ['Tech creator', 'Lifestyle creator', 'Local creator', 'Best fit'], chips: [[UserCheck, 'Creators'], [FileText, 'Briefs'], [Star, 'Content'], [LineChart, 'Results']], mini: ['Campaign reach', 'Expanding'] },
     why: {
-      title: ['Why ', 'influencer marketing', ' works'],
+      title: ['Why ', 'Influencer Marketing', ' Works'],
       intro: 'People trust recommendations from creators they follow. The right influencer partnerships introduce your brand to engaged audiences and create authentic content you can reuse.',
       without: ['Choosing influencers by follower count alone', 'Vague briefs that produce off-brand content', 'No contracts, usage rights or clear deliverables', 'No way to measure what the campaign achieved'],
       with: ['Creators chosen for audience fit and engagement', 'Clear briefs that keep content authentic and on-brand', 'Agreed deliverables, timelines and usage rights', 'Tracking links and codes that measure results'],
     },
     pillars: {
-      title: ['Our ', 'influencer and creator', ' campaign services'],
+      title: ['Our ', 'Influencer and Creator', ' Campaign Services'],
       intro: 'End-to-end campaign management, from strategy to reporting.',
       items: [
         [Target, 'Campaign Strategy', 'We define goals, audiences, budgets and the type of creators that fit your brand.', ['Campaign goals and KPIs', 'Creator tiers and budget', 'Platforms and formats'], 'Influencer campaign plan'],
@@ -698,7 +698,7 @@ const SOCIAL: Record<string, LandingContent> = {
       ],
     },
     journey: {
-      title: ['How creator campaigns ', 'turn trust into results'],
+      title: ['How Creator Campaigns ', 'Turn Trust into Results'],
       intro: 'A well-run influencer campaign moves audiences from discovery to purchase.',
       stages: [
         ['Introduce', 'Reach new, engaged audiences', ['Creator posts', 'Reels', 'Stories'], 'Reach and impressions'],
@@ -708,7 +708,7 @@ const SOCIAL: Record<string, LandingContent> = {
       ],
     },
     deliverables: {
-      title: ['What you get with ', 'influencer campaigns'],
+      title: ['What You Get with ', 'Influencer Campaigns'],
       intro: 'A professionally managed campaign with clear outcomes.',
       items: [
         ['Campaign Plan', 'Goals, creator types, budget and timeline.'],
@@ -721,7 +721,7 @@ const SOCIAL: Record<string, LandingContent> = {
       note: 'Creator fees are agreed per campaign and paid separately from management fees.',
     },
     process: {
-      title: ['Our influencer campaign ', 'process'],
+      title: ['Our Influencer Campaign ', 'Process'],
       intro: 'A structured process that keeps campaigns on time and on brand.',
       steps: [
         ['Plan', 'Define goals, budget and creator criteria.', 'Campaign plan'],
@@ -731,7 +731,7 @@ const SOCIAL: Record<string, LandingContent> = {
       ],
     },
     measure: {
-      title: ['How we measure ', 'influencer campaign ROI'],
+      title: ['How We Measure ', 'Influencer Campaign ROI'],
       intro: 'We look past follower counts to the results each creator delivers.',
       points: ['Reach and engagement rate by creator', 'Clicks, sign-ups and sales via links and codes', 'Cost per engagement and cost per acquisition', 'Content reused and its performance in ads'],
       dash: { up: ['Creator engagement', 'Strong'], down: ['Cost per acquisition', 'Falling'], ring: 'Deliverables completed', donut: ['Results by tier', 'Micro', 'Mid-tier', 'Macro'] },
@@ -756,18 +756,18 @@ const SOCIAL: Record<string, LandingContent> = {
     section: 'Social Analytics & Reporting',
     crumb: 'Social Analytics & Reporting',
     kicker: 'Social Media Analytics',
-    h1: ['Social media analytics', 'and reporting that turn', 'data into direction.'],
+    h1: ['Social Media Analytics', 'and Reporting That Turn', 'Data into Direction.'],
     lead: 'Clear social media reports and dashboards that track growth, engagement, content performance and leads across every platform, with insights that show exactly what to do next.',
     cta: 'Get Better Social Reports',
     visual: { variant: 'analytics', title: 'Social Insights', items: ['Reach', 'Engagement', 'Link clicks', 'Engagement this month'], chips: [[BarChart3, 'Dashboards'], [LineChart, 'Trends'], [Target, 'Goals'], [Sparkles, 'Insights']], mini: ['Monthly growth', 'Up'] },
     why: {
-      title: ['Why ', 'social media analytics', ' matter'],
+      title: ['Why ', 'Social Media Analytics', ' Matter'],
       intro: 'Native platform insights are scattered and hard to compare. Clear reporting shows which content, platforms and campaigns actually help your business grow.',
       without: ['Checking each platform’s insights separately', 'Reports full of vanity metrics', 'No link between social activity and leads', 'Repeating content that does not work'],
       with: ['One dashboard for all your platforms', 'Metrics tied to your business goals', 'Clear attribution of clicks and enquiries', 'Insights that guide next month’s content'],
     },
     pillars: {
-      title: ['What our ', 'social media reporting', ' covers'],
+      title: ['What Our ', 'Social Media Reporting', ' Covers'],
       intro: 'Measurement, dashboards and insight for organic and paid social.',
       items: [
         [Target, 'KPI & Goal Setup', 'We agree the metrics that matter for your goals, from reach and engagement to leads and sales.', ['Goals by platform', 'Benchmarks', 'Targets'], 'Social KPI framework'],
@@ -779,7 +779,7 @@ const SOCIAL: Record<string, LandingContent> = {
       ],
     },
     journey: {
-      title: ['How reporting improves ', 'your social media every month'],
+      title: ['How Reporting Improves ', 'Your Social Media Every Month'],
       intro: 'Data is only useful when it leads to better decisions. Our reporting follows a simple cycle.',
       stages: [
         ['Track', 'Collect data from every platform', ['Native insights', 'UTMs', 'Analytics'], 'Data completeness'],
@@ -789,7 +789,7 @@ const SOCIAL: Record<string, LandingContent> = {
       ],
     },
     deliverables: {
-      title: ['What you get with ', 'social analytics and reporting'],
+      title: ['What You Get with ', 'Social Analytics and Reporting'],
       intro: 'Clear numbers, clear insight and clear next steps.',
       items: [
         ['KPI Framework', 'The goals and metrics we track.'],
@@ -801,7 +801,7 @@ const SOCIAL: Record<string, LandingContent> = {
       ],
     },
     process: {
-      title: ['Our social reporting ', 'process'],
+      title: ['Our Social Reporting ', 'Process'],
       intro: 'Set up once, then a steady monthly rhythm.',
       steps: [
         ['Define', 'Agree goals, KPIs and reporting needs.', 'KPI framework'],
@@ -811,7 +811,7 @@ const SOCIAL: Record<string, LandingContent> = {
       ],
     },
     measure: {
-      title: ['The metrics we ', 'report on'],
+      title: ['The Metrics We ', 'Report On'],
       intro: 'A balanced view of growth, engagement and business results.',
       points: ['Reach, impressions and follower growth', 'Engagement rate, saves, shares and comments', 'Link clicks, profile visits and enquiries', 'Paid social spend, results and cost per result'],
       dash: { up: ['Engagement rate', 'Rising'], down: ['Cost per result', 'Falling'], ring: 'Goal progress', donut: ['Reach by platform', 'Instagram', 'Facebook', 'LinkedIn'] },

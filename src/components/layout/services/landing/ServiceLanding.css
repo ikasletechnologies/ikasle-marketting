@@ -112,8 +112,8 @@
 .sl-hero-grid { display: grid; grid-template-columns: 1.02fr 0.98fr; align-items: center; gap: 48px; padding: 56px 0 72px; }
 
 .sl-breadcrumb { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 34px; color: #59748f; font: 600 12.5px/1.2 var(--font-body); }
-.sl-breadcrumb button { padding: 0; border: 0; background: none; color: var(--sl-blue); cursor: pointer; font: inherit; }
-.sl-breadcrumb button:hover { text-decoration: underline; }
+.sl-breadcrumb a { text-decoration: none; padding: 0; border: 0; background: none; color: var(--sl-blue); cursor: pointer; font: inherit; }
+.sl-breadcrumb a:hover { text-decoration: underline; }
 
 .sl-kicker {
   display: inline-flex;
@@ -496,6 +496,7 @@
   color: var(--sl-ink);
   cursor: pointer;
   text-align: left;
+  text-decoration: none;
 }
 .sl-related-row::before { content: ''; position: absolute; inset: 0; z-index: 0; background: linear-gradient(100deg, #eef8fb, #e6f7f5); transform: scaleY(0); transform-origin: bottom; transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1); }
 .sl-related-row > * { position: relative; z-index: 1; }

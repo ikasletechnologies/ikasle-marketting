@@ -1,11 +1,12 @@
-import React, { useRef, useState } from 'react';
+import React, { useCallback, useRef, useState } from 'react';
 import { Compass, Palette, Search, Share2, Sparkles } from 'lucide-react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { SplitText } from 'gsap/SplitText';
 import { splitReveal } from '../../../lib/splitReveal';
 import { useGSAP } from '@gsap/react';
-import storyImage from '../../../assets/about-story-workspace.png';
+import { useInView } from '../../../hooks/motion';
+import { StorySketch } from './StorySketch';
 import './AboutStory.css';
 
 gsap.registerPlugin(ScrollTrigger, SplitText, useGSAP);
@@ -41,9 +42,23 @@ const STRENGTHS: Strength[] = [
 
 export const AboutStory: React.FC = () => {
   const root = useRef<HTMLElement>(null);
+  const stageRef = useRef<HTMLDivElement>(null);
+  const [inView] = useInView(stageRef);
   const [activeIndex, setActiveIndex] = useState(0);
+  // The strengths take turns until the visitor picks one.
+  const [chosen, setChosen] = useState(false);
 
-  // Image unveils with a clip-path wipe, drifts in parallax, and tilts subtly toward the pointer.
+  const choose = (index: number) => {
+    setActiveIndex(index);
+    setChosen(true);
+    chosenRef.current = true;
+  };
+  const chosenRef = useRef(false); // Read by showNext, which must stay the same so the drawing does not restart.
+  const showNext = useCallback(() => {
+    if (!chosenRef.current) setActiveIndex((i) => (i + 1) % STRENGTHS.length);
+  }, []);
+
+  // The drawing board unveils with a clip-path wipe and tilts subtly toward the pointer.
   useGSAP(() => {
     const mm = gsap.matchMedia();
     mm.add('(prefers-reduced-motion: no-preference)', () => {
@@ -51,11 +66,6 @@ export const AboutStory: React.FC = () => {
         clipPath: 'inset(0 0% 0 0 round 18px)', duration: 1.4, ease: 'expo.out',
         scrollTrigger: { trigger: '.about-story-inner', start: 'top 75%', once: true },
       });
-      gsap.fromTo('.about-story-image', { scale: 1.24, yPercent: -5 }, {
-        scale: 1.24, yPercent: 5, ease: 'none',
-        scrollTrigger: { trigger: '.about-story-image-wrap', start: 'top bottom', end: 'bottom top', scrub: true },
-      });
-
       const tl = gsap.timeline({
         defaults: { ease: 'power3.out' },
         scrollTrigger: { trigger: '.about-story-copy', start: 'top 80%', once: true },
@@ -96,15 +106,13 @@ export const AboutStory: React.FC = () => {
     });
   }, { scope: root });
 
-  const activeStrength = STRENGTHS[activeIndex];
-
   return (
     <section ref={root} className="about-story" aria-labelledby="about-story-title">
       <div className="about-story-inner">
-        <div className="about-story-stage">
+        <div className="about-story-stage" ref={stageRef}>
           <div className="about-story-dots" aria-hidden="true" />
           <figure className="about-story-image-wrap cursor-target" data-cursor-label="Our story">
-            <img className="about-story-image" src={storyImage} alt="A brand strategist developing campaign ideas at a desk" />
+            <StorySketch active={activeIndex} playing={inView} onDone={showNext} />
           </figure>
 
           <div className="about-story-float about-story-float--top" aria-hidden="true">
@@ -129,9 +137,9 @@ export const AboutStory: React.FC = () => {
             OUR STORY
           </span>
           <h2 id="about-story-title">
-            Built around your brand.
+            Built Around Your Brand.
             <br />
-            Focused on <span className="about-story-highlight">what comes next.</span>
+            Focused on <span className="about-story-highlight">What Comes Next.</span>
           </h2>
           <p>IKASLÉ Marketing brings together digital strategy, social media, SEO and branding. We connect your business goals with clear ideas and thoughtful execution.</p>
           <p>From defining your message to shaping your campaigns, our approach starts with understanding your business.</p>
@@ -144,8 +152,8 @@ export const AboutStory: React.FC = () => {
                   <button
                     type="button"
                     className={`about-story-tag-btn cursor-target${isActive ? ' is-active' : ''}`}
-                    onClick={() => setActiveIndex(idx)}
-                    onMouseEnter={() => setActiveIndex(idx)}
+                    onClick={() => choose(idx)}
+                    onMouseEnter={() => choose(idx)}
                     aria-pressed={isActive}
                   >
                     <Icon size={15} strokeWidth={2.1} />
@@ -156,9 +164,13 @@ export const AboutStory: React.FC = () => {
             })}
           </ul>
 
-          <div className="about-story-insight" role="status" aria-live="polite">
+          <div className="about-story-insight" role="status" aria-live={chosen ? 'polite' : 'off'}>
             <span className="about-story-insight-dot" aria-hidden="true" />
-            <span>{activeStrength.detail}</span>
+            <span className="about-story-details">
+              {STRENGTHS.map(({ label, detail }, idx) => (
+                <span key={label} className={idx === activeIndex ? 'is-active' : ''}>{detail}</span>
+              ))}
+            </span>
           </div>
         </div>
       </div>

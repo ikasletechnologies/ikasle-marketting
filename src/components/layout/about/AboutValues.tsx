@@ -71,7 +71,7 @@ export const AboutValues: React.FC = () => {
     <section ref={root} className="about-values" aria-labelledby="about-values-title">
       <div className="about-values-inner">
         <span className="about-values-eyebrow">OUR VALUES</span>
-        <h2 id="about-values-title">The principles behind the work.</h2>
+        <h2 id="about-values-title">The Principles Behind the Work.</h2>
 
         <div className="about-values-grid">
           {values.map(({ number, title, copy, icon: Icon }) => (

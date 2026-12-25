@@ -7,7 +7,9 @@ import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { MotionPathPlugin } from 'gsap/MotionPathPlugin';
 import { useGSAP } from '@gsap/react';
+import { siteOrigin } from '../../../../lib/siteOrigin';
 import { ROUTES } from '../../../../routes';
+import { SectionLink } from '../../shared/SectionLink';
 import * as HB from './HeroBoards';
 import type { Heading, HeroVariant, LandingContent } from './types';
 import './ServiceLanding.css';
@@ -19,7 +21,7 @@ const BENTO_SIZES = ['wide', '', 'tall', '', '', ''];
 const pad = (n: number) => String(n).padStart(2, '0');
 const H: React.FC<{ h: Heading }> = ({ h: [plain, em, tail] }) => <>{plain}<em>{em}</em>{tail ?? ''}</>;
 
-/** Service, breadcrumb and FAQ structured data for search engines. */
+/** Service and FAQ structured data. Breadcrumbs are in <head> (src/seo/schema.ts). */
 const buildJsonLd = (c: LandingContent, origin: string) => JSON.stringify({
   '@context': 'https://schema.org',
   '@graph': [
@@ -28,19 +30,10 @@ const buildJsonLd = (c: LandingContent, origin: string) => JSON.stringify({
       name: c.section,
       serviceType: c.section,
       category: c.category,
-      provider: { '@type': 'Organization', name: 'IKASLĒ Marketing', url: origin },
+      provider: { '@type': 'Organization', '@id': `${origin}/#organization`, name: 'IKASLĒ Marketing', url: origin },
       areaServed: 'India',
       url: origin + ROUTES[c.section],
       description: c.lead,
-    },
-    {
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: origin + '/' },
-        { '@type': 'ListItem', position: 2, name: 'Services', item: origin + '/services' },
-        { '@type': 'ListItem', position: 3, name: c.category, item: origin + ROUTES[c.category] },
-        { '@type': 'ListItem', position: 4, name: c.section, item: origin + ROUTES[c.section] },
-      ],
     },
     {
       '@type': 'FAQPage',
@@ -191,7 +184,7 @@ export const ServiceLandingPage: React.FC<{ content: LandingContent; onNavigate:
   const [pillar, setPillar] = useState(0);
   const [openFaq, setOpenFaq] = useState(0);
   const firstPillar = useRef(true);
-  const origin = typeof window === 'undefined' ? '' : window.location.origin;
+  const origin = siteOrigin();
   const ids = (name: string) => `sl-${name}-title`;
 
   useGSAP((_, contextSafe) => {
@@ -336,9 +329,9 @@ export const ServiceLandingPage: React.FC<{ content: LandingContent; onNavigate:
         <div className="sl-shell sl-hero-grid">
           <div className="sl-hero-copy">
             <nav className="sl-breadcrumb" aria-label="Breadcrumb">
-              <button type="button" onClick={() => onNavigate('Home')}>Home</button><span>/</span>
-              <button type="button" onClick={() => onNavigate('Services')}>Services</button><span>/</span>
-              <button type="button" onClick={() => onNavigate(c.category)}>{c.category}</button><span>/</span>
+              <SectionLink section="Home" onOpen={() => onNavigate('Home')}>Home</SectionLink><span>/</span>
+              <SectionLink section="Services" onOpen={() => onNavigate('Services')}>Services</SectionLink><span>/</span>
+              <SectionLink section={c.category} onOpen={() => onNavigate(c.category)}>{c.category}</SectionLink><span>/</span>
               <span aria-current="page">{c.crumb}</span>
             </nav>
             <p className="sl-kicker"><Sparkles aria-hidden="true" />{c.kicker}</p>
@@ -575,17 +568,17 @@ export const ServiceLandingPage: React.FC<{ content: LandingContent; onNavigate:
           <header className="sl-head sl-head--split">
             <div>
               <p className="sl-eyebrow">Related Services</p>
-              <h2 id={ids('related')}>Services that work well with <em>{c.crumb}</em></h2>
+              <h2 id={ids('related')}>Services That Work Well with <em>{c.crumb}</em></h2>
             </div>
             <p>Combine these {c.category.toLowerCase()} and growth services to get more from your investment.</p>
           </header>
           <div className="sl-related-list">
             {c.related.map(([section, text], i) => (
-              <button type="button" className="sl-related-row" key={section} onClick={() => onNavigate(section)}>
+              <SectionLink className="sl-related-row" key={section} section={section} onOpen={() => onNavigate(section)}>
                 <span className="sl-related-num">{pad(i + 1)}</span>
                 <span className="sl-related-text"><b>{section}</b><small>{text}</small></span>
                 <span className="sl-related-go" aria-hidden="true"><ArrowUpRight /></span>
-              </button>
+              </SectionLink>
             ))}
           </div>
         </div>

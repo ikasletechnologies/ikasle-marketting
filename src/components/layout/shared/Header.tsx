@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { ArrowRight, ChevronDown, ChevronRight, Menu, X } from 'lucide-react';
 import logoImg from '../../../assets/logo-clean.png';
 import { ROUTES, isServiceSection, sectionFromPath, normalise } from '../../../routes';
+import { SectionLink } from './SectionLink';
 import './Header.css';
 
 type ServiceGroup = { title: string; target: string; items: { label: string; target: string }[] };
@@ -133,19 +134,19 @@ export const Header: React.FC<HeaderProps> = ({ activeTab, onTabChange, onCtaCli
   return (
     <header className="header-wrapper">
       <div className="header-container">
-        <button type="button" className="header-logo-link" onClick={() => handleNavClick('Home')} title="Ikasle Marketing">
+        <SectionLink section="Home" className="header-logo-link" onOpen={() => handleNavClick('Home')} title="Ikasle Marketing">
           <img src={logoImg} alt="Ikasle Marketing" className="header-logo-img" />
-        </button>
+        </SectionLink>
 
         <nav className={`header-nav ${mobileMenuOpen ? 'mobile-open' : ''}`} aria-label="Primary navigation">
           {navLinks.map((link) => link !== 'Services' ? (
-            <button key={link} type="button" className={`nav-link ${isLinkActive(link) ? 'active' : ''}`} onClick={() => handleNavClick(link)}>{link}</button>
+            <SectionLink key={link} section={link} className={`nav-link ${isLinkActive(link) ? 'active' : ''}`} onOpen={() => handleNavClick(link)}>{link}</SectionLink>
           ) : (
             <div className={`services-nav-item ${mobileServicesOpen ? 'mobile-expanded' : ''} ${desktopServicesDismissed ? 'desktop-dismissed' : ''}`} key={link}>
               <div className="services-nav-trigger-row" onMouseEnter={() => setDesktopServicesDismissed(false)}>
-                <button type="button" className={`nav-link services-trigger ${isLinkActive('Services') ? 'active' : ''}`} onClick={() => handleNavClick('Services')} aria-haspopup="true">
+                <SectionLink section="Services" className={`nav-link services-trigger ${isLinkActive('Services') ? 'active' : ''}`} onOpen={() => handleNavClick('Services')} aria-haspopup="true">
                   Services <ChevronDown aria-hidden="true" />
-                </button>
+                </SectionLink>
                 <button type="button" className="mobile-services-toggle" onClick={() => setMobileServicesOpen((open) => !open)} aria-label="Toggle services menu" aria-expanded={mobileServicesOpen}><ChevronDown /></button>
               </div>
 
@@ -160,20 +161,20 @@ export const Header: React.FC<HeaderProps> = ({ activeTab, onTabChange, onCtaCli
                         onMouseEnter={() => hoverOn(group.title)}
                       >
                         <div className="category-row">
-                          <button type="button" className={`category-link ${categoryActive ? 'active' : ''}`} onClick={() => handleNavClick(group.target)}><span>{group.title}</span><ChevronRight /></button>
+                          <SectionLink section={group.target} className={`category-link ${categoryActive ? 'active' : ''}`} onOpen={() => handleNavClick(group.target)}><span>{group.title}</span><ChevronRight /></SectionLink>
                           <button type="button" className="mobile-category-toggle" onClick={() => setMobileCategoryOpen((open) => open === group.title ? null : group.title)} aria-label={`Toggle ${group.title} services`}><ChevronDown /></button>
                         </div>
                         <div className="services-submenu" onMouseEnter={clearSwitch}>
                           <p>{group.title}</p>
                           {group.items.map((item) => (
-                            <button
-                              type="button"
+                            <SectionLink
+                              section={item.target}
                               key={item.label}
                               className={isSubItemActive(item) ? 'active' : ''}
-                              onClick={() => handleNavClick(item.target)}
+                              onOpen={() => handleNavClick(item.target)}
                             >
                               {item.label}<ArrowRight />
-                            </button>
+                            </SectionLink>
                           ))}
                         </div>
                       </div>
@@ -186,7 +187,7 @@ export const Header: React.FC<HeaderProps> = ({ activeTab, onTabChange, onCtaCli
         </nav>
 
         <div className="header-actions">
-          <button type="button" className="header-cta-btn" onClick={onCtaClick}><span>Let's Talk</span><ArrowRight size={17} className="header-cta-arrow" /></button>
+          <SectionLink section="Contact" className="header-cta-btn" onOpen={onCtaClick}><span>Let's Talk</span><ArrowRight size={17} className="header-cta-arrow" /></SectionLink>
           <button type="button" className="mobile-menu-btn" onClick={() => setMobileMenuOpen((open) => !open)} aria-label="Toggle navigation" aria-expanded={mobileMenuOpen}>{mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}</button>
         </div>
       </div>

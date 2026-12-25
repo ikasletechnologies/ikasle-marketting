@@ -8,7 +8,7 @@ import { ServiceLandingPage } from '../ServiceLandingPage';
 import type { LandingContent, LandingPageProps } from '../types';
 
 const WHO: LandingContent['who'] = {
-  title: ['Brand work for ', 'every stage of your business'],
+  title: ['Brand Work for ', 'Every Stage of Your Business'],
   intro: 'Whether you are starting out, growing up or starting over, we shape your brand around where you are and where you want to go.',
   items: [
     [Rocket, 'New Businesses & Startups', 'Launch with a brand that looks established, feels credible and stands out from day one.'],
@@ -28,19 +28,19 @@ const BRAND: Record<string, LandingContent> = {
     section: 'Brand Discovery & Audit',
     crumb: 'Brand Discovery & Audit',
     kicker: 'Brand Discovery & Brand Audit',
-    h1: ['A brand audit that', 'shows how your brand is', 'really perceived.'],
+    h1: ['A Brand Audit That', 'Shows How Your Brand Is', 'Really Perceived.'],
     lead: 'A thorough brand discovery and audit that reviews your identity, messaging, customer perception and competitors, revealing what to keep, what to fix and where your brand can grow.',
     cta: 'Start Your Brand Audit',
     visual: { variant: 'notes', title: 'Customer Voice', items: ['They really listen', 'Great quality, hard to find online', 'Feels premium', 'Not sure what makes them different'], chips: [[Search, 'Research'], [Users, 'Perception'], [Eye, 'Competitors'], [Lightbulb, 'Insights']], mini: ['Brand clarity', 'Increasing'] },
     why: {
-      title: ['Why start with a ', 'brand discovery and audit'],
+      title: ['Why Start with a ', 'Brand Discovery and Audit'],
       intro: 'You cannot strengthen a brand you do not fully understand. A brand audit shows how your brand looks, sounds and feels to the people who matter most.',
       sides: ['Branding based on assumptions', 'Branding based on discovery'],
       without: ['Rebranding without knowing what is wrong', 'Inconsistent visuals and messages across channels', 'A brand that looks like its competitors', 'Internal teams describing the brand differently'],
       with: ['A clear picture of strengths and weaknesses', 'Every touchpoint reviewed for consistency', 'Opportunities to stand out in your market', 'Shared understanding across your team'],
     },
     pillars: {
-      title: ['What our ', 'brand audit', ' covers'],
+      title: ['What Our ', 'Brand Audit', ' Covers'],
       intro: 'Six lenses that together reveal the true state of your brand.',
       items: [
         [ClipboardList, 'Stakeholder Interviews', 'We speak with founders, leaders and team members to understand your vision, values and goals.', ['Vision and ambition', 'Values and culture', 'Internal perceptions'], 'Stakeholder insights summary'],
@@ -53,7 +53,7 @@ const BRAND: Record<string, LandingContent> = {
     },
     journey: {
       eyebrow: 'Discovery to Direction',
-      title: ['How brand discovery leads ', 'to clear direction'],
+      title: ['How Brand Discovery Leads ', 'to Clear Direction'],
       intro: 'Discovery turns opinions into insight, and insight into confident brand decisions.',
       stages: [
         ['Listen', 'Hear from your team and customers', ['Interviews', 'Reviews', 'Surveys'], 'Voices captured'],
@@ -63,7 +63,7 @@ const BRAND: Record<string, LandingContent> = {
       ],
     },
     deliverables: {
-      title: ['What your ', 'brand audit report', ' includes'],
+      title: ['What Your ', 'Brand Audit Report', ' Includes'],
       intro: 'Clear, visual findings and practical recommendations.',
       items: [
         ['Stakeholder Insights', 'What your team believes the brand should be.'],
@@ -75,7 +75,7 @@ const BRAND: Record<string, LandingContent> = {
       ],
     },
     process: {
-      title: ['Our brand discovery ', 'process'],
+      title: ['Our Brand Discovery ', 'Process'],
       intro: 'A collaborative process that brings everyone onto the same page.',
       steps: [
         ['Kick-Off', 'Agree goals, scope and stakeholders.', 'Discovery plan'],
@@ -85,7 +85,7 @@ const BRAND: Record<string, LandingContent> = {
       ],
     },
     measure: {
-      title: ['How we measure ', 'brand health'],
+      title: ['How We Measure ', 'Brand Health'],
       intro: 'The audit sets a baseline you can measure future brand work against.',
       points: ['Consistency score across key touchpoints', 'Clarity of value proposition in customer feedback', 'Brand perception compared with competitors', 'Alignment of internal teams on brand values'],
       dash: { up: ['Brand consistency', 'Improving'], down: ['Mixed messages', 'Reducing'], ring: 'Touchpoints reviewed', donut: ['Perception drivers', 'Quality', 'Trust', 'Value'] },
@@ -110,19 +110,19 @@ const BRAND: Record<string, LandingContent> = {
     section: 'Brand Strategy & Positioning',
     crumb: 'Brand Strategy & Positioning',
     kicker: 'Brand Strategy & Positioning',
-    h1: ['Brand strategy and', 'positioning that make', 'you the clear choice.'],
+    h1: ['Brand Strategy and', 'Positioning That Make', 'You the Clear Choice.'],
     lead: 'A brand strategy that defines your purpose, audience, positioning, value proposition and personality, giving every marketing and business decision a clear, consistent direction.',
     cta: 'Build Your Brand Strategy',
     visual: { variant: 'quadrant', title: 'Positioning Map', items: ['Premium', 'Affordable', 'Traditional', 'Modern'], chips: [[Compass, 'Purpose'], [Target, 'Positioning'], [Heart, 'Values'], [Star, 'Promise']], mini: ['Brand preference', 'Growing'] },
     why: {
-      title: ['Why your business needs a ', 'brand strategy'],
+      title: ['Why Your Business Needs a ', 'Brand Strategy'],
       intro: 'A strong brand strategy explains why you exist, who you serve and why people should choose you. Without it, branding becomes decoration instead of direction.',
       sides: ['A brand without a strategy', 'A brand with a clear strategy'],
       without: ['Competing mainly on price', 'Messages that sound like everyone else', 'Design decisions based on personal taste', 'Teams unsure how to represent the brand'],
       with: ['A clear, ownable position in your market', 'A value proposition customers understand', 'Creative decisions guided by strategy', 'A brand everyone can explain the same way'],
     },
     pillars: {
-      title: ['What goes into your ', 'brand strategy'],
+      title: ['What Goes into Your ', 'Brand Strategy'],
       intro: 'The foundations of a brand that is clear, distinct and built to last.',
       items: [
         [Compass, 'Purpose, Vision & Values', 'We define why your brand exists, where it is heading and the values that guide it.', ['Brand purpose', 'Vision and mission', 'Core values'], 'Brand foundation statements'],
@@ -134,7 +134,7 @@ const BRAND: Record<string, LandingContent> = {
       ],
     },
     journey: {
-      title: ['How brand strategy shapes ', 'every customer touchpoint'],
+      title: ['How Brand Strategy Shapes ', 'Every Customer Touchpoint'],
       intro: 'Strategy is invisible, but it guides everything customers see and experience.',
       stages: [
         ['Define', 'Set the brand foundations', ['Purpose', 'Values', 'Audience'], 'Strategy agreed'],
@@ -144,7 +144,7 @@ const BRAND: Record<string, LandingContent> = {
       ],
     },
     deliverables: {
-      title: ['What your ', 'brand strategy', ' includes'],
+      title: ['What Your ', 'Brand Strategy', ' Includes'],
       intro: 'A clear brand platform your whole business can use.',
       items: [
         ['Brand Foundations', 'Purpose, vision, mission and values.'],
@@ -156,7 +156,7 @@ const BRAND: Record<string, LandingContent> = {
       ],
     },
     process: {
-      title: ['Our brand strategy ', 'process'],
+      title: ['Our Brand Strategy ', 'Process'],
       intro: 'Collaborative workshops and research that lead to clear decisions.',
       steps: [
         ['Discover', 'Research your business, customers and market.', 'Insights'],
@@ -166,7 +166,7 @@ const BRAND: Record<string, LandingContent> = {
       ],
     },
     measure: {
-      title: ['How we measure ', 'brand strategy impact'],
+      title: ['How We Measure ', 'Brand Strategy Impact'],
       intro: 'A strong strategy shows up in recognition, preference and pricing power.',
       points: ['Brand awareness and branded search growth', 'Customer understanding of your value proposition', 'Win rates against competitors', 'Consistency of brand use across teams'],
       dash: { up: ['Branded searches', 'Rising'], down: ['Price objections', 'Falling'], ring: 'Team alignment', donut: ['Why customers choose you', 'Quality', 'Trust', 'Expertise'] },
@@ -191,18 +191,18 @@ const BRAND: Record<string, LandingContent> = {
     section: 'Brand Messaging & Voice',
     crumb: 'Brand Messaging & Voice',
     kicker: 'Brand Messaging & Tone of Voice',
-    h1: ['Brand messaging and', 'a tone of voice that', 'people remember.'],
+    h1: ['Brand Messaging and', 'a Tone of Voice That', 'People Remember.'],
     lead: 'Clear brand messaging, taglines and a distinctive tone of voice that explain what you do, why it matters and how you are different, consistently across every channel.',
     cta: 'Define Your Brand Voice',
     visual: { variant: 'house', title: 'Grow with clarity', items: ['Expert', 'Approachable', 'Results-led', 'Warm, clear and confident'], chips: [[MessageSquareText, 'Messaging'], [Type, 'Tagline'], [PenTool, 'Copy'], [Megaphone, 'Voice']], mini: ['Message clarity', 'Improving'] },
     why: {
-      title: ['Why ', 'brand messaging and voice', ' matter'],
+      title: ['Why ', 'Brand Messaging and Voice', ' Matter'],
       intro: 'People remember how you make them feel and how clearly you explain your value. Strong messaging turns a good product into a brand people understand and trust.',
       without: ['Websites that describe features, not value', 'A different tone on every channel', 'Team members explaining the brand differently', 'Taglines that say nothing distinctive'],
       with: ['A clear value proposition in simple words', 'A recognisable tone across every touchpoint', 'Key messages everyone can use', 'A tagline that captures your promise'],
     },
     pillars: {
-      title: ['What our ', 'brand messaging', ' service covers'],
+      title: ['What Our ', 'Brand Messaging', ' Service Covers'],
       intro: 'The words that bring your brand strategy to life.',
       items: [
         [Layers, 'Messaging Framework', 'A message house that organises your core message, pillars and proof points.', ['Core brand message', 'Message pillars', 'Proof points'], 'Messaging framework'],
@@ -214,7 +214,7 @@ const BRAND: Record<string, LandingContent> = {
       ],
     },
     journey: {
-      title: ['How consistent messaging ', 'builds trust'],
+      title: ['How Consistent Messaging ', 'Builds Trust'],
       intro: 'Every time someone hears the same clear message, trust grows.',
       stages: [
         ['Notice', 'Grab attention with a clear idea', ['Tagline', 'Headlines', 'Ads'], 'Recall'],
@@ -224,7 +224,7 @@ const BRAND: Record<string, LandingContent> = {
       ],
     },
     deliverables: {
-      title: ['What your ', 'messaging toolkit', ' includes'],
+      title: ['What Your ', 'Messaging Toolkit', ' Includes'],
       intro: 'Words your whole team can use with confidence.',
       items: [
         ['Message House', 'Core message, pillars and proof points.'],
@@ -236,7 +236,7 @@ const BRAND: Record<string, LandingContent> = {
       ],
     },
     process: {
-      title: ['Our brand messaging ', 'process'],
+      title: ['Our Brand Messaging ', 'Process'],
       intro: 'From insight to words that work.',
       steps: [
         ['Listen', 'Review your strategy, customers and competitors.', 'Messaging brief'],
@@ -246,7 +246,7 @@ const BRAND: Record<string, LandingContent> = {
       ],
     },
     measure: {
-      title: ['How we measure ', 'messaging impact'],
+      title: ['How We Measure ', 'Messaging Impact'],
       intro: 'Better messaging shows up in clearer conversations and stronger results.',
       points: ['Website engagement and conversion on key pages', 'Customer understanding in feedback and sales calls', 'Ad and email performance with new messaging', 'Consistency of messaging across channels'],
       dash: { up: ['Page conversions', 'Rising'], down: ['Bounce on key pages', 'Falling'], ring: 'Channels aligned', donut: ['Message pillars used', 'Quality', 'Expertise', 'Care'] },
@@ -271,18 +271,18 @@ const BRAND: Record<string, LandingContent> = {
     section: 'Logo & Visual Identity',
     crumb: 'Logo & Visual Identity',
     kicker: 'Logo Design & Visual Identity',
-    h1: ['Logo and visual identity', 'design that makes your', 'brand unforgettable.'],
+    h1: ['Logo and Visual Identity', 'Design That Makes Your', 'Brand Unforgettable.'],
     lead: 'Professional logo design and complete visual identity systems, including colour palettes, typography, icons and imagery style, that make your brand distinctive and consistent everywhere.',
     cta: 'Design Your Identity',
     visual: { variant: 'brand', title: 'Visual Identity', items: ['Logo', 'Colour', 'Type', 'Imagery'], chips: [[Sparkles, 'Logo'], [Palette, 'Colours'], [Type, 'Typography'], [Image, 'Imagery']], mini: ['Brand recognition', 'Growing'] },
     why: {
-      title: ['Why a professional ', 'visual identity', ' matters'],
+      title: ['Why a Professional ', 'Visual Identity', ' Matters'],
       intro: 'Your visual identity is often the first impression people have of your business. A strong, consistent identity builds recognition and trust.',
       without: ['A logo that looks dated or generic', 'Different colours and fonts everywhere', 'A logo that does not work at small sizes', 'Visuals that do not reflect your quality'],
       with: ['A distinctive, memorable logo', 'A consistent palette and typography', 'Logo versions for every size and use', 'An identity that matches your ambition'],
     },
     pillars: {
-      title: ['What our ', 'visual identity design', ' includes'],
+      title: ['What Our ', 'Visual Identity Design', ' Includes'],
       intro: 'A complete visual system, not just a logo.',
       items: [
         [Sparkles, 'Logo Design', 'Original logo concepts based on your brand strategy, refined into a timeless mark.', ['Concept exploration', 'Refinement rounds', 'Final logo'], 'Primary logo'],
@@ -294,7 +294,7 @@ const BRAND: Record<string, LandingContent> = {
       ],
     },
     journey: {
-      title: ['How your identity comes ', 'to life'],
+      title: ['How Your Identity Comes ', 'to Life'],
       intro: 'From the first sketch to everyday use, your identity is built for consistency.',
       stages: [
         ['Explore', 'Develop ideas from strategy', ['Moodboards', 'Sketches', 'Concepts'], 'Concepts presented'],
@@ -304,7 +304,7 @@ const BRAND: Record<string, LandingContent> = {
       ],
     },
     deliverables: {
-      title: ['What your ', 'identity package', ' includes'],
+      title: ['What Your ', 'Identity Package', ' Includes'],
       intro: 'Everything needed to use your new identity with confidence.',
       items: [
         ['Logo Files', 'All versions in print and digital formats.'],
@@ -316,7 +316,7 @@ const BRAND: Record<string, LandingContent> = {
       ],
     },
     process: {
-      title: ['Our logo and identity ', 'process'],
+      title: ['Our Logo and Identity ', 'Process'],
       intro: 'A clear creative process with your input at every step.',
       steps: [
         ['Brief', 'Understand your brand, audience and preferences.', 'Design brief'],
@@ -326,7 +326,7 @@ const BRAND: Record<string, LandingContent> = {
       ],
     },
     measure: {
-      title: ['How we measure ', 'identity success'],
+      title: ['How We Measure ', 'Identity Success'],
       intro: 'A strong identity becomes recognisable and easy to use consistently.',
       points: ['Recognition and recall in customer feedback', 'Consistency across digital and print', 'Ease of use for internal teams and partners', 'Perceived quality and trust'],
       dash: { up: ['Brand recall', 'Rising'], down: ['Off-brand assets', 'Falling'], ring: 'Assets updated', donut: ['Identity use', 'Digital', 'Print', 'Signage'] },
@@ -351,18 +351,18 @@ const BRAND: Record<string, LandingContent> = {
     section: 'Brand Guidelines & Templates',
     crumb: 'Brand Guidelines & Templates',
     kicker: 'Brand Guidelines & Templates',
-    h1: ['Brand guidelines and', 'templates that keep', 'every asset on-brand.'],
+    h1: ['Brand Guidelines and', 'Templates That Keep', 'Every Asset On-Brand.'],
     lead: 'Clear brand guidelines and ready-to-use templates for social media, presentations and documents, so your team and partners can create consistent, professional materials quickly.',
     cta: 'Create Your Brand Guide',
     visual: { variant: 'book', title: 'Brand Guidelines', items: ['Logo', 'Colour', 'Typography', 'Templates'], chips: [[BookOpen, 'Guidelines'], [LayoutTemplate, 'Templates'], [Palette, 'Colours'], [Type, 'Fonts']], mini: ['Brand consistency', 'Rising'] },
     why: {
-      title: ['Why your brand needs ', 'guidelines and templates'],
+      title: ['Why Your Brand Needs ', 'Guidelines and Templates'],
       intro: 'As more people create content for your brand, consistency slips. Guidelines and templates make it easy for everyone to get it right.',
       without: ['Stretched, recoloured or misused logos', 'Every presentation looking different', 'Hours spent recreating basic designs', 'Partners guessing how to use your brand'],
       with: ['Clear rules for logo, colour and type', 'Templates that look professional every time', 'Faster content creation for your team', 'Partners and agencies aligned with your brand'],
     },
     pillars: {
-      title: ['What our ', 'brand guidelines', ' include'],
+      title: ['What Our ', 'Brand Guidelines', ' Include'],
       intro: 'A practical guide and a toolkit your team will actually use.',
       items: [
         [BookOpen, 'Brand Guidelines Document', 'A clear guide covering your brand story, identity and how to use every element.', ['Brand story and values', 'Identity elements', 'Usage examples'], 'Brand guidelines PDF'],
@@ -374,7 +374,7 @@ const BRAND: Record<string, LandingContent> = {
       ],
     },
     journey: {
-      title: ['How guidelines make ', 'consistency easy'],
+      title: ['How Guidelines Make ', 'Consistency Easy'],
       intro: 'Guidelines and templates remove guesswork at every step of content creation.',
       stages: [
         ['Learn', 'Understand the brand quickly', ['Brand story', 'Values', 'Examples'], 'Onboarding time'],
@@ -384,7 +384,7 @@ const BRAND: Record<string, LandingContent> = {
       ],
     },
     deliverables: {
-      title: ['What your ', 'brand toolkit', ' includes'],
+      title: ['What Your ', 'Brand Toolkit', ' Includes'],
       intro: 'Guidelines and templates ready for your whole team.',
       items: [
         ['Brand Guidelines', 'A complete, easy-to-read brand guide.'],
@@ -396,7 +396,7 @@ const BRAND: Record<string, LandingContent> = {
       ],
     },
     process: {
-      title: ['Our brand guidelines ', 'process'],
+      title: ['Our Brand Guidelines ', 'Process'],
       intro: 'Built around how your team creates content.',
       steps: [
         ['Review', 'Gather your identity and current materials.', 'Asset audit'],
@@ -406,7 +406,7 @@ const BRAND: Record<string, LandingContent> = {
       ],
     },
     measure: {
-      title: ['How we measure ', 'brand consistency'],
+      title: ['How We Measure ', 'Brand Consistency'],
       intro: 'Good guidelines show up as faster, more consistent work.',
       points: ['Consistency of new materials with the guide', 'Time saved creating common assets', 'Template use across teams', 'Fewer brand corrections and revisions'],
       dash: { up: ['On-brand assets', 'Rising'], down: ['Revision rounds', 'Falling'], ring: 'Template adoption', donut: ['Templates used', 'Social', 'Slides', 'Documents'] },
@@ -431,18 +431,18 @@ const BRAND: Record<string, LandingContent> = {
     section: 'Marketing Collateral Design',
     crumb: 'Marketing Collateral Design',
     kicker: 'Marketing Collateral & Print Design',
-    h1: ['Marketing collateral', 'design that sells your', 'brand on every page.'],
+    h1: ['Marketing Collateral', 'Design That Sells Your', 'Brand on Every Page.'],
     lead: 'Professional brochures, flyers, sales decks, banners and print materials designed to explain your offer clearly, reflect your brand and support your sales and events.',
     cta: 'Design Your Collateral',
     visual: { variant: 'print', title: 'Admissions Open', items: ['Brochure', 'Flyer', 'Business card', 'Sales deck'], chips: [[FileText, 'Brochures'], [Presentation, 'Sales decks'], [Printer, 'Print'], [Image, 'Banners']], mini: ['Sales support', 'Stronger'] },
     why: {
-      title: ['Why professional ', 'marketing collateral', ' matters'],
+      title: ['Why Professional ', 'Marketing Collateral', ' Matters'],
       intro: 'Brochures, decks and flyers are often left with prospects when you are not in the room. They need to explain your value clearly and look as good as your service.',
       without: ['Text-heavy brochures nobody reads', 'Sales decks that differ for every salesperson', 'Print materials that look off-brand', 'Event banners that get lost in the crowd'],
       with: ['Clear, visual materials that tell your story', 'One consistent sales deck for the whole team', 'Print-ready designs in your brand style', 'Event materials that attract attention'],
     },
     pillars: {
-      title: ['Our ', 'marketing collateral', ' services'],
+      title: ['Our ', 'Marketing Collateral', ' Services'],
       intro: 'Print and digital materials that support your marketing and sales.',
       items: [
         [BookOpen, 'Brochures & Catalogues', 'Brochures and catalogues that present your services or products clearly and attractively.', ['Company brochures', 'Product catalogues', 'Course prospectuses'], 'Print-ready brochures'],
@@ -454,7 +454,7 @@ const BRAND: Record<string, LandingContent> = {
       ],
     },
     journey: {
-      title: ['How collateral supports ', 'the sales journey'],
+      title: ['How Collateral Supports ', 'the Sales Journey'],
       intro: 'Different materials help at different moments, from first contact to closing the deal.',
       stages: [
         ['Introduce', 'Make a strong first impression', ['Flyers', 'Banners', 'Business cards'], 'Enquiries from events'],
@@ -464,7 +464,7 @@ const BRAND: Record<string, LandingContent> = {
       ],
     },
     deliverables: {
-      title: ['What you get with ', 'collateral design'],
+      title: ['What You Get with ', 'Collateral Design'],
       intro: 'Polished, on-brand files ready to print or share.',
       items: [
         ['Content Structure', 'A clear outline of what each piece should say.'],
@@ -477,7 +477,7 @@ const BRAND: Record<string, LandingContent> = {
       note: 'Printing costs are separate. We can coordinate with your printer or recommend one.',
     },
     process: {
-      title: ['Our collateral design ', 'process'],
+      title: ['Our Collateral Design ', 'Process'],
       intro: 'From brief to print-ready files.',
       steps: [
         ['Brief', 'Agree the purpose, audience and content.', 'Design brief'],
@@ -487,7 +487,7 @@ const BRAND: Record<string, LandingContent> = {
       ],
     },
     measure: {
-      title: ['How we measure ', 'collateral impact'],
+      title: ['How We Measure ', 'Collateral Impact'],
       intro: 'Great collateral helps your team sell and your brand look its best.',
       points: ['Sales team feedback and use of materials', 'Enquiries from events and print campaigns', 'Downloads and views of digital collateral', 'Brand consistency across materials'],
       dash: { up: ['Event enquiries', 'Rising'], down: ['Off-brand materials', 'Falling'], ring: 'Kit completed', donut: ['Materials by use', 'Sales', 'Events', 'Digital'] },
@@ -512,18 +512,18 @@ const BRAND: Record<string, LandingContent> = {
     section: 'Website & Landing Page Design',
     crumb: 'Website & Landing Page Design',
     kicker: 'Website & Landing Page Design',
-    h1: ['Website design that', 'looks great, loads fast', 'and converts visitors.'],
+    h1: ['Website Design That', 'Looks Great, Loads Fast', 'and Converts Visitors.'],
     lead: 'Custom website and landing page design with clear structure, mobile-first layouts, persuasive copy and SEO-friendly foundations, built to represent your brand and generate enquiries.',
     cta: 'Plan Your Website',
     visual: { variant: 'browser', title: 'yourbrand.com', items: ['Home', 'Services', 'About', 'Contact'], chips: [[MonitorSmartphone, 'Responsive'], [LayoutTemplate, 'Layouts'], [Gauge, 'Speed'], [MousePointerClick, 'Conversion']], mini: ['Website enquiries', 'Increasing'] },
     why: {
-      title: ['Why your ', 'website design', ' matters'],
+      title: ['Why Your ', 'Website Design', ' Matters'],
       intro: 'Your website works for your business every hour of the day. A clear, fast and trustworthy website turns visitors into customers.',
       without: ['An outdated design that undermines trust', 'Confusing navigation and unclear messages', 'Slow pages and poor mobile experience', 'Few enquiries despite steady traffic'],
       with: ['A modern design that reflects your brand', 'Clear journeys to the information people need', 'Fast, mobile-first pages', 'Calls to action designed to convert'],
     },
     pillars: {
-      title: ['Our ', 'website design', ' services'],
+      title: ['Our ', 'Website Design', ' Services'],
       intro: 'Strategy, UX, design and build for websites that work.',
       items: [
         [Compass, 'Website Strategy & Sitemap', 'We plan your website around your goals, audiences and the journeys they take.', ['Goals and audiences', 'Sitemap and page plan', 'User journeys'], 'Website plan and sitemap'],
@@ -535,7 +535,7 @@ const BRAND: Record<string, LandingContent> = {
       ],
     },
     journey: {
-      title: ['How a well-designed website ', 'guides visitors'],
+      title: ['How a Well-Designed Website ', 'Guides Visitors'],
       intro: 'Good websites answer questions in the right order and make the next step obvious.',
       stages: [
         ['Arrive', 'Make a strong first impression', ['Hero message', 'Visual design', 'Speed'], 'Bounce rate'],
@@ -545,7 +545,7 @@ const BRAND: Record<string, LandingContent> = {
       ],
     },
     deliverables: {
-      title: ['What your ', 'website project', ' includes'],
+      title: ['What Your ', 'Website Project', ' Includes'],
       intro: 'A complete website, ready to grow your business.',
       items: [
         ['Sitemap & Plan', 'Page structure and user journeys.'],
@@ -558,7 +558,7 @@ const BRAND: Record<string, LandingContent> = {
       note: 'Platform, number of pages and integrations are agreed in your project scope.',
     },
     process: {
-      title: ['Our website design ', 'process'],
+      title: ['Our Website Design ', 'Process'],
       intro: 'A collaborative process with clear milestones.',
       steps: [
         ['Plan', 'Define goals, sitemap and content.', 'Website plan'],
@@ -568,7 +568,7 @@ const BRAND: Record<string, LandingContent> = {
       ],
     },
     measure: {
-      title: ['How we measure ', 'website success'],
+      title: ['How We Measure ', 'Website Success'],
       intro: 'We track how your new website performs for visitors and for your business.',
       points: ['Enquiries and conversion rate', 'Page speed and Core Web Vitals', 'Engagement and pages per visit', 'Organic search visibility after launch'],
       dash: { up: ['Website enquiries', 'Rising'], down: ['Page load time', 'Faster'], ring: 'Core Web Vitals pass', donut: ['Traffic by device', 'Mobile', 'Desktop', 'Tablet'] },
@@ -593,18 +593,18 @@ const BRAND: Record<string, LandingContent> = {
     section: 'Creative Campaigns & Storytelling',
     crumb: 'Creative Campaigns & Storytelling',
     kicker: 'Creative Campaigns & Brand Storytelling',
-    h1: ['Creative campaigns and', 'brand stories people', 'talk about and share.'],
+    h1: ['Creative Campaigns and', 'Brand Stories People', 'Talk About and Share.'],
     lead: 'Big creative ideas and brand storytelling turned into integrated campaigns across social media, video, digital ads and print, designed to capture attention and move people to act.',
     cta: 'Plan a Campaign',
     visual: { variant: 'storyboard', title: 'Campaign Storyboard', items: ['The problem', 'The turning point', 'The solution', 'The call to action'], chips: [[Lightbulb, 'Big idea'], [PenTool, 'Story'], [Megaphone, 'Channels'], [Heart, 'Emotion']], mini: ['Campaign reach', 'Expanding'] },
     why: {
-      title: ['Why ', 'creative campaigns and storytelling', ' work'],
+      title: ['Why ', 'Creative Campaigns and Storytelling', ' Work'],
       intro: 'People forget facts but remember stories. A strong creative idea makes your brand memorable and gives every channel a reason to work together.',
       without: ['Ads that look and sound like competitors', 'Disconnected posts and promotions', 'Messages people scroll straight past', 'Campaigns that end without a lasting impression'],
       with: ['A distinctive idea rooted in real insight', 'One story told consistently across channels', 'Content that earns attention and shares', 'Campaigns that build long-term brand memory'],
     },
     pillars: {
-      title: ['Our ', 'creative campaign', ' services'],
+      title: ['Our ', 'Creative Campaign', ' Services'],
       intro: 'From insight and idea to integrated execution.',
       items: [
         [Lightbulb, 'Insight & Big Idea', 'We find a human insight and turn it into a campaign idea that fits your brand.', ['Audience insight', 'Creative concepts', 'Campaign idea'], 'Campaign concept'],
@@ -616,7 +616,7 @@ const BRAND: Record<string, LandingContent> = {
       ],
     },
     journey: {
-      title: ['How a campaign idea ', 'reaches your audience'],
+      title: ['How a Campaign Idea ', 'Reaches Your Audience'],
       intro: 'A great idea travels across channels, building attention and action along the way.',
       stages: [
         ['Spark', 'Find the insight and idea', ['Research', 'Concepts', 'Testing'], 'Concept strength'],
@@ -626,7 +626,7 @@ const BRAND: Record<string, LandingContent> = {
       ],
     },
     deliverables: {
-      title: ['What your ', 'creative campaign', ' includes'],
+      title: ['What Your ', 'Creative Campaign', ' Includes'],
       intro: 'Everything needed to launch an idea that lasts.',
       items: [
         ['Campaign Concept', 'The insight, idea and story behind the campaign.'],
@@ -639,7 +639,7 @@ const BRAND: Record<string, LandingContent> = {
       note: 'Production and media budgets are agreed separately for each campaign.',
     },
     process: {
-      title: ['Our creative campaign ', 'process'],
+      title: ['Our Creative Campaign ', 'Process'],
       intro: 'A structured creative process that keeps ideas strategic.',
       steps: [
         ['Brief', 'Define goals, audience and message.', 'Creative brief'],
@@ -649,7 +649,7 @@ const BRAND: Record<string, LandingContent> = {
       ],
     },
     measure: {
-      title: ['How we measure ', 'campaign impact'],
+      title: ['How We Measure ', 'Campaign Impact'],
       intro: 'We measure both attention and action, short-term and long-term.',
       points: ['Reach, views and engagement', 'Shares, mentions and earned media', 'Website visits, enquiries and sales', 'Brand awareness and branded search lift'],
       dash: { up: ['Campaign reach', 'Rising'], down: ['Cost per engagement', 'Falling'], ring: 'Campaign goal', donut: ['Reach by channel', 'Social', 'Video', 'Paid'] },
@@ -674,18 +674,18 @@ const BRAND: Record<string, LandingContent> = {
     section: 'Brand Experience & Consistency',
     crumb: 'Brand Experience & Consistency',
     kicker: 'Brand Experience Management',
-    h1: ['A consistent brand', 'experience at every', 'customer touchpoint.'],
+    h1: ['A Consistent Brand', 'Experience at Every', 'Customer Touchpoint.'],
     lead: 'Brand experience and consistency services that align your website, social media, sales, service, spaces and communications, so customers feel the same brand wherever they meet you.',
     cta: 'Improve Brand Consistency',
     visual: { variant: 'touchpoints', title: 'Your Brand', items: ['Website', 'Store', 'Social', 'Support'], chips: [[Layers, 'Touchpoints'], [Users, 'Team'], [Heart, 'Experience'], [Star, 'Loyalty']], mini: ['Customer loyalty', 'Growing'] },
     why: {
-      title: ['Why ', 'brand consistency', ' builds trust'],
+      title: ['Why ', 'Brand Consistency', ' Builds Trust'],
       intro: 'Every interaction shapes how people feel about your brand. Consistent experiences build trust; inconsistent ones create doubt.',
       without: ['A polished website but outdated materials', 'Different service experiences in each location', 'Team members unsure how to represent the brand', 'Brand promises that are not kept in practice'],
       with: ['A consistent look and feel everywhere', 'Shared standards across teams and locations', 'Staff who understand and live the brand', 'Experiences that deliver on your promise'],
     },
     pillars: {
-      title: ['What our ', 'brand experience', ' service covers'],
+      title: ['What Our ', 'Brand Experience', ' Service Covers'],
       intro: 'Aligning every touchpoint with your brand strategy.',
       items: [
         [Layers, 'Touchpoint Mapping', 'We map every place customers meet your brand, before, during and after purchase.', ['Online touchpoints', 'Offline touchpoints', 'Customer communications'], 'Touchpoint map'],
@@ -697,7 +697,7 @@ const BRAND: Record<string, LandingContent> = {
       ],
     },
     journey: {
-      title: ['How brand experience shapes ', 'customer loyalty'],
+      title: ['How Brand Experience Shapes ', 'Customer Loyalty'],
       intro: 'Loyalty is built one consistent experience at a time.',
       stages: [
         ['Before', 'Set clear expectations', ['Website', 'Ads', 'Social'], 'Brand perception'],
@@ -707,7 +707,7 @@ const BRAND: Record<string, LandingContent> = {
       ],
     },
     deliverables: {
-      title: ['What you get with ', 'brand experience work'],
+      title: ['What You Get with ', 'Brand Experience Work'],
       intro: 'A clear plan to align every touchpoint with your brand.',
       items: [
         ['Touchpoint Map', 'Every place customers meet your brand.'],
@@ -719,7 +719,7 @@ const BRAND: Record<string, LandingContent> = {
       ],
     },
     process: {
-      title: ['Our brand experience ', 'process'],
+      title: ['Our Brand Experience ', 'Process'],
       intro: 'From mapping to lasting consistency.',
       steps: [
         ['Map', 'Identify all brand touchpoints.', 'Touchpoint map'],
@@ -729,7 +729,7 @@ const BRAND: Record<string, LandingContent> = {
       ],
     },
     measure: {
-      title: ['How we measure ', 'brand experience'],
+      title: ['How We Measure ', 'Brand Experience'],
       intro: 'We track how consistently your brand is delivered and how customers respond.',
       points: ['Customer satisfaction and Net Promoter Score', 'Review ratings and sentiment', 'Consistency score across touchpoints', 'Repeat business and referrals'],
       dash: { up: ['Customer satisfaction', 'Rising'], down: ['Inconsistent touchpoints', 'Falling'], ring: 'Touchpoints aligned', donut: ['Feedback themes', 'Service', 'Quality', 'Value'] },
@@ -754,19 +754,19 @@ const BRAND: Record<string, LandingContent> = {
     section: 'Brand Launch & Refresh',
     crumb: 'Brand Launch & Refresh',
     kicker: 'Brand Launch & Rebranding',
-    h1: ['Brand launch and refresh', 'that make a confident', 'first impression.'],
+    h1: ['Brand Launch and Refresh', 'That Make a Confident', 'First Impression.'],
     lead: 'End-to-end support to launch a new brand or refresh an existing one, from strategy and identity to rollout planning, launch campaigns and internal communication.',
     cta: 'Plan Your Brand Launch',
     visual: { variant: 'launch', title: 'Launch Day', items: ['Brief the team', 'Reveal the brand', 'Roll out everywhere', 'Launch campaign'], chips: [[Rocket, 'Launch'], [RefreshCw, 'Refresh'], [Megaphone, 'Announce'], [Users, 'Teams']], mini: ['Brand awareness', 'Climbing'] },
     why: {
-      title: ['Why a planned ', 'brand launch', ' matters'],
+      title: ['Why a Planned ', 'Brand Launch', ' Matters'],
       intro: 'A new or refreshed brand is a big moment. A planned launch builds excitement, keeps customers on side and makes sure the new brand appears everywhere at once.',
       sides: ['An unplanned launch', 'A planned brand launch'],
       without: ['Old and new branding mixed for months', 'Customers confused by sudden changes', 'Teams finding out at the same time as customers', 'A launch that passes without attention'],
       with: ['A coordinated rollout across every touchpoint', 'Clear communication that explains the change', 'Teams briefed and excited before launch', 'A launch campaign that builds awareness'],
     },
     pillars: {
-      title: ['What our ', 'brand launch', ' support covers'],
+      title: ['What Our ', 'Brand Launch', ' Support Covers'],
       intro: 'Everything needed to launch or relaunch your brand successfully.',
       items: [
         [Compass, 'Launch Strategy', 'We plan the goals, audiences, messages and timing of your launch.', ['Launch goals', 'Key messages', 'Timeline'], 'Launch strategy'],
@@ -779,7 +779,7 @@ const BRAND: Record<string, LandingContent> = {
     },
     journey: {
       eyebrow: 'Launch Timeline',
-      title: ['How a brand launch ', 'unfolds'],
+      title: ['How a Brand Launch ', 'Unfolds'],
       intro: 'A successful launch moves through clear stages, inside and outside your business.',
       stages: [
         ['Prepare', 'Get assets and teams ready', ['Assets', 'Checklist', 'Briefings'], 'Readiness'],
@@ -789,7 +789,7 @@ const BRAND: Record<string, LandingContent> = {
       ],
     },
     deliverables: {
-      title: ['What your ', 'brand launch', ' includes'],
+      title: ['What Your ', 'Brand Launch', ' Includes'],
       intro: 'A smooth, coordinated launch from start to finish.',
       items: [
         ['Launch Strategy', 'Goals, messages, audiences and timing.'],
@@ -801,7 +801,7 @@ const BRAND: Record<string, LandingContent> = {
       ],
     },
     process: {
-      title: ['Our brand launch ', 'process'],
+      title: ['Our Brand Launch ', 'Process'],
       intro: 'Careful preparation for a confident launch.',
       steps: [
         ['Plan', 'Set the launch strategy and timeline.', 'Launch plan'],
@@ -811,7 +811,7 @@ const BRAND: Record<string, LandingContent> = {
       ],
     },
     measure: {
-      title: ['How we measure ', 'launch success'],
+      title: ['How We Measure ', 'Launch Success'],
       intro: 'We track awareness, sentiment and business impact after launch.',
       points: ['Launch reach and engagement', 'Branded search and website traffic', 'Customer and team sentiment', 'Touchpoints updated on schedule'],
       dash: { up: ['Branded searches', 'Rising'], down: ['Old brand assets', 'Phased out'], ring: 'Rollout complete', donut: ['Launch reach', 'Social', 'Email', 'PR'] },

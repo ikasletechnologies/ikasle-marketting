@@ -36,9 +36,9 @@ test('service detail pages expose a single H1, nine section headings and FAQ str
   await expect(page.locator('main h2')).toHaveCount(9);
 
   const graph = await page.locator('main script[type="application/ld+json"]').evaluate((el) => JSON.parse(el.textContent!)['@graph']);
-  expect(graph.map((node: { '@type': string }) => node['@type'])).toEqual(['Service', 'BreadcrumbList', 'FAQPage']);
+  expect(graph.map((node: { '@type': string }) => node['@type'])).toEqual(['Service', 'FAQPage']);
   const faqCount = await page.locator('.sl-faq-item').count();
-  expect(graph[2].mainEntity).toHaveLength(faqCount);
+  expect(graph[1].mainEntity).toHaveLength(faqCount);
 });
 
 test('scope pillars switch with the tabs', async ({ page }) => {

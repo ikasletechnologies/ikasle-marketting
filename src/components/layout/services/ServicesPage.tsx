@@ -1,6 +1,7 @@
 import React from 'react';
 import { ServicesHero } from './ServicesHero';
 import { ServicesListing } from './ServicesListing';
+import { HubGuide } from './HubGuide';
 import { ServicesCta } from './ServicesCta';
 
 const HUB_BY_ID: Record<string, string> = {
@@ -18,6 +19,7 @@ export const ServicesPage: React.FC<{ onNavigate: (section: string) => void }> =
       onServiceClick={(id) => onNavigate(HUB_BY_ID[id] ?? 'Services')}
     />
     <ServicesListing onServiceClick={(id) => onNavigate(HUB_BY_ID[id] ?? 'Contact')} />
+    <HubGuide section="Services" onNavigate={onNavigate} />
     <ServicesCta onCtaClick={() => onNavigate('Contact')} />
   </main>
 );

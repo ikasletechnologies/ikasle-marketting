@@ -20,7 +20,7 @@ export const ServicesCta: React.FC<ServicesCtaProps> = ({
   tone = 'teal',
   variant = 'bubbles',
   buttonLabel = 'Book a Strategy Call',
-  title = 'Not sure where to start?',
+  title = 'Not Sure Where to Start?',
   subtitle = 'Tell us about your goals. We’ll help you choose a suitable approach.',
   onCtaClick,
 }) => {

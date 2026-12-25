@@ -114,7 +114,7 @@
   font-size: 13px;
 }
 
-.legal-breadcrumb button {
+.legal-breadcrumb a {
   padding: 0;
   border: 0;
   background: transparent;
@@ -123,7 +123,7 @@
   font: inherit;
 }
 
-.legal-breadcrumb button:hover { color: var(--color-primary); }
+.legal-breadcrumb a:hover { color: var(--color-primary); }
 .legal-breadcrumb > span:first-of-type { color: #9db0bf; }
 
 .legal-body {
@@ -136,7 +136,7 @@
   padding: clamp(40px, 5vw, 72px) 24px clamp(64px, 7vw, 104px);
 }
 
-.legal-body--single { grid-template-columns: minmax(0, 860px); justify-content: center; }
+.legal-body--single { grid-template-columns: minmax(0, 1120px); justify-content: center; }
 
 .legal-toc {
   position: sticky;
@@ -243,53 +243,7 @@
 .legal-help button:hover { background: #0a6a95; transform: translateY(-2px); }
 .legal-help button:focus-visible { outline: 3px solid rgba(8, 124, 175, 0.35); outline-offset: 3px; }
 
-.faq-group { margin-bottom: 40px; }
-
-.faq-group h2 {
-  margin: 0 0 14px;
-  color: #117cab;
-  font-family: var(--font-heading);
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-}
-
-.faq-item {
-  border: 1px solid #dce8ec;
-  border-radius: 12px;
-  background: #fff;
-  transition: border-color 200ms ease, box-shadow 200ms ease;
-}
-
-.faq-item + .faq-item { margin-top: 12px; }
-.faq-item[open] { border-color: #8fd3dc; box-shadow: 0 8px 22px rgba(7, 29, 53, 0.06); }
-
-.faq-item summary {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  padding: 18px 22px;
-  color: var(--color-dark-navy);
-  cursor: pointer;
-  font-family: var(--font-heading);
-  font-size: 1.05rem;
-  font-weight: 700;
-  list-style: none;
-}
-
-.faq-item summary::-webkit-details-marker { display: none; }
-.faq-item summary:focus-visible { outline: 3px solid rgba(8, 124, 175, 0.35); outline-offset: 2px; border-radius: 12px; }
-.faq-item summary svg { flex: 0 0 auto; color: #117cab; transition: transform 250ms ease; }
-.faq-item[open] summary svg { transform: rotate(180deg); }
-
-.faq-item p {
-  margin: 0;
-  padding: 0 22px 20px;
-  color: #51657b;
-  line-height: 1.6;
-}
+.legal-content.faq-content { display: grid; gap: clamp(56px, 6vw, 88px); max-width: none; }
 
 @media (max-width: 900px) {
   .legal-body { grid-template-columns: 1fr; gap: 28px; }
@@ -306,7 +260,5 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .legal-help button,
-  .faq-item,
-  .faq-item summary svg { transition: none; }
+  .legal-help button { transition: none; }
 }

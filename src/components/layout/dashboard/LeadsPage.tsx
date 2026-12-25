@@ -108,7 +108,7 @@ export const LeadsPage: React.FC<LeadsPageProps> = ({ onNavigate }) => {
   return (
     <DashboardShell
       active="Leads Dashboard"
-      title="Student lead pipeline"
+      title="Student Lead Pipeline"
       subtitle="Review incoming enquiries from every campaign and move them toward enrolment."
       onNavigate={onNavigate}
       actions={

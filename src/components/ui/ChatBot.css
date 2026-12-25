@@ -89,7 +89,14 @@
   .chatbot-panel { width: min(360px, calc(100vw - 32px)); height: min(520px, calc(100vh - 100px)); }
 }
 
+/* At the end of the page, sit above the footer's last lines (class set by Footer.tsx). */
+@media (max-width: 560px) {
+  .chatbot { transition: transform 300ms ease; }
+  .is-footer-end .chatbot:not(:has(.chatbot-panel)) { transform: translateY(-84px); }
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .chatbot,
   .chatbot-panel,
   .chatbot-launcher,
   .chatbot-form button,

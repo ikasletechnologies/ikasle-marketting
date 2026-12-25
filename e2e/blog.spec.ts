@@ -6,7 +6,8 @@ test('category filters and search narrow the article list without a reload', asy
   await page.goto('/blogs');
   const filters = page.getByRole('group', { name: 'Filter by category' });
   const cards = page.locator('.blog-card');
-  await expect(cards).toHaveCount(BLOG_POSTS.length);
+  // The newest article is featured in the hero instead of the list.
+  await expect(cards).toHaveCount(BLOG_POSTS.length - 1);
 
   // Mark the document so a full reload would be detected.
   await page.evaluate(() => ((window as unknown as { __noReload: boolean }).__noReload = true));
@@ -16,7 +17,7 @@ test('category filters and search narrow the article list without a reload', asy
   await expect(page).toHaveURL(/category=Social\+Media/);
 
   await filters.getByRole('button', { name: /^Case Studies/ }).click();
-  await expect(page.getByRole('heading', { name: 'No Case Studies articles yet.' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'No Case Studies Articles Yet.' })).toBeVisible();
   await page.getByRole('button', { name: 'Show all articles' }).click();
 
   await page.getByRole('searchbox', { name: 'Search articles' }).fill('utm');
@@ -24,7 +25,7 @@ test('category filters and search narrow the article list without a reload', asy
   await expect(cards.first()).toContainText('UTM Tagging');
 
   await page.getByRole('searchbox', { name: 'Search articles' }).fill('zzzz-nothing');
-  await expect(page.getByRole('heading', { name: /No articles match/ })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /No Articles Match/ })).toBeVisible();
 
   expect(await page.evaluate(() => (window as unknown as { __noReload?: boolean }).__noReload)).toBe(true);
 });
@@ -45,7 +46,7 @@ test('article page renders markdown, code, callouts, share links and meta', asyn
   await expect(page.locator('.md-code code.language-json .tok-key').first()).toHaveText('"@context"');
   await expect(page.locator('.md-callout-tip')).toContainText('Reviews are part of local SEO');
 
-  await expect(page).toHaveTitle('Local SEO for Coaching Centres and Training Institutes | IKASLĒ Marketing');
+  await expect(page).toHaveTitle('Local SEO for Coaching Centres | IKASLĒ Marketing');
   await expect(page.locator('meta[property="og:type"]')).toHaveAttribute('content', 'article');
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', /\/blogs\/local-seo-for-coaching-centres$/);
 

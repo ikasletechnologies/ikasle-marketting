@@ -5,6 +5,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { SplitText } from 'gsap/SplitText';
 import { splitReveal } from '../../../lib/splitReveal';
 import { useGSAP } from '@gsap/react';
+import { SectionLink } from '../shared/SectionLink';
 import { CORE_SERVICES as SERVICES } from './coreServices';
 import './ServicesListing.css';
 
@@ -125,14 +126,14 @@ export const ServicesListing: React.FC<ServicesListingProps> = ({ onServiceClick
     <section ref={root} className="services-listing" id="services-listing" aria-labelledby="listing-title">
       <div className="listing-inner">
         <header className="listing-header">
-          <span className="listing-eyebrow">SERVICES LISTING</span>
-          <h2 id="listing-title" className="listing-title">Find the right direction for your brand.</h2>
-          <p className="listing-subtitle">Explore our core services and see how each can support your next step.</p>
+          <span className="listing-eyebrow">OUR SERVICES</span>
+          <h2 id="listing-title" className="listing-title">Four Services, One Connected Plan.</h2>
+          <p className="listing-subtitle">Choose the area you need help with, or combine them as your business grows.</p>
         </header>
 
         <div className="listing-grid">
           {SERVICES.map((service) => (
-            <article className={`listing-card listing-card--${service.kind}`} key={service.id} role="link" tabIndex={0} onClick={() => onServiceClick?.(service.id)} onKeyDown={(event) => { if (event.key === 'Enter' || event.key === ' ') onServiceClick?.(service.id); }}>
+            <article className={`listing-card listing-card--${service.kind}`} key={service.id} onClick={() => onServiceClick?.(service.id)}>
               <div className="listing-visual">
                 <span className="listing-number" aria-hidden="true">{service.number}</span>
                 <div className="listing-art">
@@ -172,10 +173,10 @@ export const ServicesListing: React.FC<ServicesListingProps> = ({ onServiceClick
                   ))}
                 </ul>
 
-                <button type="button" className="listing-button" onClick={(event) => { event.stopPropagation(); onServiceClick?.(service.id); }}>
+                <SectionLink className="listing-button" section={service.section} onOpen={onServiceClick && (() => onServiceClick(service.id))}>
                   <span>{service.linkText}</span>
                   <ArrowRight size={18} strokeWidth={2} aria-hidden="true" />
-                </button>
+                </SectionLink>
               </div>
             </article>
           ))}

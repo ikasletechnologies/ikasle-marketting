@@ -64,14 +64,14 @@ export const ClientMapSection: React.FC<ClientMapSectionProps> = ({ onNavigate }
           <div>
             <span className="cm-eyebrow">
               <span className="cm-eyebrow-line" aria-hidden="true" />
-              WHERE WE WORK
+              OUR CLIENTS
             </span>
             <h1 className="cm-title" id="cm-title">
-              From Coimbatore <span>to the world.</span>
+              Our Clients, from Coimbatore <span>to the World.</span>
             </h1>
           </div>
           <p className="cm-sub">
-            Pick a country on the map to see the brands we work with there, or let the map tour on its own.
+            We provide digital marketing, social media, SEO and branding to businesses in different industries. Pick a country on the map to see the brands we work with there.
           </p>
         </header>
 

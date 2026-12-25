@@ -1,5 +1,6 @@
 import type { PageMeta } from './meta.ts';
 import { SITE_NAME } from './meta.ts';
+import { ROUTES } from '../routes.ts';
 
 /** Builds Schema.org JSON-LD graph for Organization/LocalBusiness, WebSite, BreadcrumbList, and BlogPosting. */
 export function buildPageJsonLd(origin: string, meta: PageMeta): string {
@@ -47,14 +48,14 @@ export function buildPageJsonLd(origin: string, meta: PageMeta): string {
       },
       ...segments.map((seg, idx) => {
         const itemPath = '/' + segments.slice(0, idx + 1).join('/');
-        const label = seg
+        const label = Object.keys(ROUTES).find((section) => ROUTES[section] === itemPath) ?? seg
           .split('-')
           .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
           .join(' ');
         return {
           '@type': 'ListItem',
           position: idx + 2,
-          name: idx === segments.length - 1 ? meta.title.replace(` | ${SITE_NAME}`, '') : label,
+          name: idx === segments.length - 1 ? (meta.name ?? meta.title.replace(` | ${SITE_NAME}`, '')) : label,
           item: `${origin}${itemPath}`,
         };
       }),
@@ -69,7 +70,10 @@ export function buildPageJsonLd(origin: string, meta: PageMeta): string {
   if (meta.type === 'article' && !meta.noindex) {
     graph.push({
       '@type': 'BlogPosting',
-      headline: meta.title.replace(` | ${SITE_NAME}`, ''),
+      headline: meta.name ?? meta.title.replace(` | ${SITE_NAME}`, ''),
+      articleSection: meta.category,
+      keywords: meta.tags?.join(', '),
+      inLanguage: 'en-IN',
       description: meta.description,
       image,
       url,

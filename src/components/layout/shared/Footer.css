@@ -7,11 +7,11 @@
 
 .footer-main {
   display: grid;
-  grid-template-columns: 1.15fr 0.72fr 0.92fr 1.15fr 1.05fr;
+  grid-template-columns: 1.1fr 0.95fr 0.95fr 1.1fr 0.95fr;
   gap: clamp(28px, 3.2vw, 52px);
   width: min(100% - 96px, 1480px);
   margin: 0 auto;
-  padding: 44px 0 40px;
+  padding: 28px 0 22px;
 }
 
 .footer-brand {
@@ -28,15 +28,15 @@
 
 .footer-logo-button img {
   display: block;
-  width: clamp(205px, 18vw, 278px);
+  width: clamp(160px, 12vw, 190px);
   height: auto;
 }
 
 .footer-brand > p {
   max-width: 335px;
-  margin-top: 14px;
+  margin-top: 10px;
   color: #405972;
-  font-size: 16px;
+  font-size: 15px;
   line-height: 1.5;
 }
 
@@ -45,7 +45,7 @@
   align-items: center;
   gap: 13px;
   margin-top: 2px;
-  padding: 11px 16px;
+  padding: 8px 14px;
   border-radius: 14px;
   background: #f5fafc;
   border: 1px solid #d5e4ee;
@@ -112,12 +112,12 @@
 }
 
 .footer-countries {
-  margin-top: 20px;
+  margin-top: 14px;
 }
 
 .footer-countries-label {
   display: block;
-  margin-bottom: 10px;
+  margin-bottom: 7px;
   font-family: var(--font-heading);
   font-size: 11px;
   font-weight: 800;
@@ -164,7 +164,7 @@
 }
 
 .footer-column h2 {
-  margin: 0 0 16px;
+  margin: 0 0 12px;
   color: var(--color-dark-navy);
   font-family: var(--font-heading);
   font-size: 18px;
@@ -182,10 +182,14 @@
 .footer-column nav {
   display: grid;
   justify-items: start;
-  gap: 12px;
+  gap: 9px;
 }
 
-.footer-column nav button,
+/* Seven links in two columns, so this list is no taller than the others. */
+@media (min-width: 761px) {
+  .footer-quick nav { grid-template-columns: repeat(2, auto); justify-content: start; column-gap: 26px; }
+}
+
 .footer-column nav a {
   padding: 0;
   border: 0;
@@ -193,8 +197,8 @@
   color: #405973;
   cursor: pointer;
   font-family: var(--font-body);
-  font-size: 16px;
-  line-height: 1.35;
+  font-size: 15px;
+  line-height: 1.4;
   text-align: left;
   text-decoration: none;
   display: inline-flex;
@@ -203,17 +207,11 @@
   transition: color 180ms ease, transform 180ms ease;
 }
 
-.footer-column nav button:hover,
-.footer-column nav button:focus-visible,
 .footer-column nav a:hover,
 .footer-column nav a:focus-visible {
   color: var(--color-growth-teal);
   transform: translateX(3px);
   outline: none;
-}
-
-.footer-services nav {
-  gap: 14px;
 }
 
 .footer-bottom-legal {
@@ -223,7 +221,7 @@
   gap: 8px 20px;
 }
 
-.footer-bottom-legal button {
+.footer-bottom-legal a {
   padding: 0;
   border: 0;
   background: transparent;
@@ -235,20 +233,20 @@
   transition: color 180ms ease;
 }
 
-.footer-bottom-legal button:hover,
-.footer-bottom-legal button:focus-visible {
+.footer-bottom-legal a:hover,
+.footer-bottom-legal a:focus-visible {
   color: var(--color-growth-teal);
   text-decoration: underline;
   outline: none;
 }
 
-.footer-contact-details { display: grid; gap: 13px; }
+.footer-contact-details { display: grid; gap: 9px; }
 .footer-contact-details a,
 .footer-contact-details address { display: flex; align-items: flex-start; gap: 11px; color: #405973; font-size: 15px; line-height: 1.55; text-decoration: none; }
 .footer-contact-details a:hover { color: var(--color-growth-teal); }
 .footer-contact-details svg { flex: 0 0 auto; margin-top: 2px; color: #078cf0; stroke-width: 1.8; }
 .footer-contact-details address { font-style: normal; }
-.footer-socials { display: flex; gap: 10px; margin-top: 15px; }
+.footer-socials { display: flex; gap: 10px; margin-top: 12px; }
 .footer-socials a,
 .footer-socials .footer-social-placeholder { display: grid; width: 36px; height: 36px; place-items: center; border: 1px solid #78bfff; border-radius: 50%; color: #123b59; transition: background 180ms ease, color 180ms ease, transform 180ms ease; }
 .footer-socials a:hover { background: #eaf6ff; color: #087caf; transform: translateY(-2px); }
@@ -257,7 +255,7 @@
   display: flex;
   position: relative;
   width: min(100% - 56px, 1535px);
-  min-height: 67px;
+  min-height: 48px;
   align-items: center;
   justify-content: space-between;
   margin: 0 auto;
@@ -290,7 +288,7 @@
 
 @media (max-width: 1080px) {
   .footer-main {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     width: min(100% - 64px, 1480px);
   }
 
@@ -301,7 +299,7 @@
   .footer-bottom {
     flex-wrap: wrap;
     gap: 10px 24px;
-    padding: 16px 0;
+    padding: 12px 0;
   }
 
   .footer-crafted {
@@ -313,9 +311,9 @@
 @media (max-width: 760px) {
   .footer-main {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 38px 28px;
+    gap: 24px 28px;
     width: min(100% - 40px, 1480px);
-    padding: 38px 0;
+    padding: 26px 0 20px;
   }
 
   .footer-brand {
@@ -323,7 +321,7 @@
   }
 
   .footer-logo-button img {
-    width: 210px;
+    width: 170px;
   }
 
   .footer-brand > p {
@@ -343,7 +341,7 @@
   .footer-bottom {
     position: relative;
     width: min(100% - 40px, 1535px);
-    min-height: 88px;
+    min-height: 0;
     flex-direction: column;
     align-items: flex-start;
     justify-content: center;
@@ -359,7 +357,7 @@
 @media (max-width: 500px) {
   .footer-main {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 32px 16px;
+    gap: 22px 16px;
   }
 
   .footer-brand,
@@ -368,8 +366,7 @@
     grid-column: 1 / -1;
   }
 
-  .footer-column nav button,
-  .footer-column nav a {
+    .footer-column nav a {
     font-size: 14.5px;
     gap: 7px;
   }
@@ -379,13 +376,35 @@
   }
 
   .footer-column nav {
-    gap: 10px;
+    gap: 8px;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .footer-column nav button,
-  .footer-column nav a {
+    .footer-column nav a {
     transition-duration: 0.01ms;
   }
+}
+
+/* Stacked footer: legal links first, then copyright, with the "Crafted by" line last. */
+@media (max-width: 1240px) {
+  .footer-bottom { flex-direction: column; align-items: center; justify-content: center; gap: 6px; padding: 12px 64px 14px; text-align: center; }
+  .footer-crafted { position: static; transform: none; }
+  .footer-bottom-legal { order: -1; justify-content: center; gap: 4px 18px; }
+}
+/* Phones: the links take one line and the copyright one line; text scales with the screen to fit.
+   The left padding on the last two lines clears the back-to-top button. */
+@media (max-width: 700px) {
+  .footer-bottom { width: 100%; padding: 12px 10px 16px; font-size: clamp(11px, 3.1vw, 14px); }
+  .footer-bottom-legal { width: 100%; padding-bottom: 4px; gap: 4px clamp(6px, 2vw, 18px); }
+  .footer-bottom-legal a { font-size: clamp(10.5px, 3vw, 14px); white-space: nowrap; }
+  .footer-bottom p { padding: 0 58px; }
+}
+@media (max-width: 420px) {
+  .footer-bottom p { padding: 0 0 0 58px; }
+}
+/* One row on laptops: keep its ends clear of the floating buttons. */
+@media (min-width: 1241px) and (max-width: 1700px) {
+  .footer-bottom { padding: 0 58px; }
+  .footer-crafted { position: static; transform: none; }
 }

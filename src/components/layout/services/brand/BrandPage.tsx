@@ -7,7 +7,9 @@ import { splitReveal } from '../../../../lib/splitReveal';
 import { useGSAP } from '@gsap/react';
 import { BRAND_ICONS } from './BrandIcons';
 import './BrandPage.css';
+import { HubGuide } from '../HubGuide';
 import { HubHeroArt } from '../HubHeroArt';
+import { SectionLink } from '../../shared/SectionLink';
 
 gsap.registerPlugin(ScrollTrigger, SplitText, useGSAP);
 
@@ -19,27 +21,24 @@ interface BrandService {
 }
 
 const SERVICES: BrandService[] = [
-  { id: 'discovery', title: 'Brand Discovery & Audit', description: 'Understand where your brand stands and what comes next.', tags: ['Brand workshops', 'Touchpoint review'] },
-  { id: 'strategy', title: 'Brand Strategy & Positioning', description: 'Define your place in the market and the value you offer.', tags: ['Audience definition', 'Value proposition'] },
-  { id: 'messaging', title: 'Brand Messaging & Voice', description: 'Give your business a clear and consistent way to speak.', tags: ['Core messaging', 'Tone of voice'] },
-  { id: 'logo', title: 'Logo & Visual Identity', description: 'Create a recognisable look that reflects your brand.', tags: ['Logo design', 'Colours & typography'] },
-  { id: 'guidelines', title: 'Brand Guidelines & Templates', description: 'Keep your identity consistent across everyday work.', tags: ['Brand guidelines', 'Design templates'] },
-  { id: 'collateral', title: 'Marketing Collateral Design', description: 'Bring your brand to the materials customers see.', tags: ['Brochures', 'Presentations'] },
-  { id: 'website', title: 'Website & Landing Page Design', description: 'Shape your digital experiences around your brand.', tags: ['UI & UX design', 'Landing pages'] },
-  { id: 'creative', title: 'Creative Campaigns & Storytelling', description: 'Turn your message into a connected creative idea.', tags: ['Campaign concepts', 'Brand stories'] },
-  { id: 'experience', title: 'Brand Experience & Consistency', description: 'Connect the details across your customer touchpoints.', tags: ['Consistency audits', 'Journey review'] },
-  { id: 'launch', title: 'Brand Launch & Refresh', description: 'Introduce a new direction with a coordinated plan.', tags: ['Launch planning', 'Brand refresh'] },
+  { id: 'discovery', title: 'Brand Discovery & Audit', description: 'Review how customers see your brand and what needs to change.', tags: ['Brand workshops', 'Touchpoint review'] },
+  { id: 'strategy', title: 'Brand Strategy & Positioning', description: 'Define your audience, market position and reason to choose you.', tags: ['Audience definition', 'Value proposition'] },
+  { id: 'messaging', title: 'Brand Messaging & Voice', description: 'Create clear key messages, a tagline and a tone of voice guide.', tags: ['Core messaging', 'Tone of voice'] },
+  { id: 'logo', title: 'Logo & Visual Identity', description: 'Design a logo, colour palette, typography and imagery that fit together.', tags: ['Logo design', 'Colours & typography'] },
+  { id: 'guidelines', title: 'Brand Guidelines & Templates', description: 'Give your team clear rules and ready-to-use design files.', tags: ['Brand guidelines', 'Design templates'] },
+  { id: 'collateral', title: 'Marketing Collateral Design', description: 'Design brochures, flyers, sales decks, banners and print materials.', tags: ['Brochures', 'Presentations'] },
+  { id: 'website', title: 'Website & Landing Page Design', description: 'Design clear, mobile-first websites and landing pages.', tags: ['UI & UX design', 'Landing pages'] },
+  { id: 'creative', title: 'Creative Campaigns & Storytelling', description: 'Develop one campaign idea across social, video, ads and print.', tags: ['Campaign concepts', 'Brand stories'] },
+  { id: 'experience', title: 'Brand Experience & Consistency', description: 'Check every customer touchpoint and make the experience consistent.', tags: ['Consistency audits', 'Journey review'] },
+  { id: 'launch', title: 'Brand Launch & Refresh', description: 'Plan a new brand launch or introduce a refreshed identity.', tags: ['Launch planning', 'Brand refresh'] },
 ];
 
 export interface BrandPageProps {
-  onHomeClick?: () => void;
-  onServicesClick?: () => void;
-  onContactClick?: () => void;
-  /** Opens the detail page for a service card id; return false to fall back to contact. */
-  onServiceClick?: (id: string) => boolean;
+  /** Opens any app section by name. */
+  onNavigate: (section: string) => void;
 }
 
-export const BrandPage: React.FC<BrandPageProps> = ({ onHomeClick, onServicesClick, onContactClick, onServiceClick }) => {
+export const BrandPage: React.FC<BrandPageProps> = ({ onNavigate }) => {
   const root = useRef<HTMLElement>(null);
 
   useGSAP(() => {
@@ -145,9 +144,9 @@ export const BrandPage: React.FC<BrandPageProps> = ({ onHomeClick, onServicesCli
       <section className="br-hero" aria-labelledby="br-hero-title">
         <div className="br-hero-inner">
           <nav className="br-breadcrumb" aria-label="Breadcrumb">
-            <button type="button" onClick={onHomeClick}>Home</button>
+            <SectionLink section="Home" onOpen={() => onNavigate('Home')}>Home</SectionLink>
             <span aria-hidden="true">/</span>
-            <button type="button" onClick={onServicesClick}>Services</button>
+            <SectionLink section="Services" onOpen={() => onNavigate('Services')}>Services</SectionLink>
             <span aria-hidden="true">/</span>
             <span aria-current="page">Brand Growth &amp; Creative</span>
           </nav>
@@ -155,10 +154,10 @@ export const BrandPage: React.FC<BrandPageProps> = ({ onHomeClick, onServicesCli
           <div className="br-hero-copy">
             <span className="br-overline">BRAND GROWTH &amp; CREATIVE</span>
             <h1 id="br-hero-title" className="br-hero-title">
-              <span>A clearer identity.</span>
-              <strong>A stronger connection.</strong>
+              <span>Branding Services That</span>
+              <strong>Make You Memorable.</strong>
             </h1>
-            <p>Bring your positioning, visual identity and brand experience together with purpose.</p>
+            <p>Brand strategy, messaging, logo design, visual identity and websites that make your business clear and recognisable.</p>
           </div>
         </div>
         <div className="br-hero-art" aria-hidden="true">
@@ -182,7 +181,7 @@ export const BrandPage: React.FC<BrandPageProps> = ({ onHomeClick, onServicesCli
       <section className="br-list" aria-labelledby="br-list-title">
         <div className="br-list-inner">
           <header className="br-list-header">
-            <h2 id="br-list-title">Explore our brand growth services.</h2>
+            <h2 id="br-list-title">Explore Our Brand Growth Services.</h2>
             <p>Build a brand people can understand, recognise and remember.</p>
           </header>
 
@@ -197,10 +196,10 @@ export const BrandPage: React.FC<BrandPageProps> = ({ onHomeClick, onServicesCli
                     <ul className="br-tags" aria-label={`${title} includes`}>
                       {tags.map((tag) => <li className="br-tag" key={tag}>{tag}</li>)}
                     </ul>
-                    <button type="button" className="br-card-link" onClick={() => { if (!onServiceClick?.(id)) onContactClick?.(); }}>
+                    <SectionLink className="br-card-link" section={title} aria-label={`View Service: ${title}`} onOpen={() => onNavigate(title)}>
                       <span>View Service</span>
                       <ArrowRight size={16} strokeWidth={2} aria-hidden="true" />
-                    </button>
+                    </SectionLink>
                   </div>
                 </div>
               </article>
@@ -209,15 +208,17 @@ export const BrandPage: React.FC<BrandPageProps> = ({ onHomeClick, onServicesCli
         </div>
       </section>
 
+      <HubGuide section="Brand Growth & Creative" onNavigate={onNavigate} />
+
       <section className="br-cta" aria-labelledby="br-cta-title">
         <div className="br-cta-card">
           <div className="br-cta-copy">
-            <h2 id="br-cta-title">Ready to give your brand a clearer direction?</h2>
+            <h2 id="br-cta-title">Ready to Give Your Brand a Clearer Direction?</h2>
             <p>Let’s explore your goals and shape the next step.</p>
           </div>
           <div className="br-cta-actions">
-            <button type="button" className="br-cta-button" onClick={onContactClick}>Book a Brand Consultation</button>
-            <button type="button" className="br-cta-back" onClick={onServicesClick}>
+            <button type="button" className="br-cta-button" onClick={() => onNavigate('Contact')}>Book a Brand Consultation</button>
+            <button type="button" className="br-cta-back" onClick={() => onNavigate('Services')}>
               <ArrowLeft size={17} aria-hidden="true" />
               <span>Back to All Services</span>
             </button>

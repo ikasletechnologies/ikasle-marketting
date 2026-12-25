@@ -14,6 +14,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { SplitText } from 'gsap/SplitText';
 import { useGSAP } from '@gsap/react';
 import { splitReveal } from '../../../lib/splitReveal';
+import { yearsInWords } from '../../../lib/company';
 import './AboutProcess.css';
 
 gsap.registerPlugin(ScrollTrigger, SplitText, useGSAP);
@@ -130,7 +131,7 @@ export const AboutProcess: React.FC = () => {
     <section ref={root} className="about-process" aria-labelledby="about-process-title">
       <div className="about-process-inner">
         <span className="about-process-eyebrow">OUR JOURNEY</span>
-        <h2 id="about-process-title">Seven years of moving brands forward.</h2>
+        <h2 id="about-process-title">{`${yearsInWords()} Years of Moving Brands Forward.`}</h2>
         <p className="about-process-intro">
           Every milestone has shaped how we think, create and grow alongside the brands we work with.
         </p>

@@ -155,8 +155,8 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onHomeClick }) => {
             <aside className="contact-details">
               <div>
                 <h2>
-                  Good conversations.
-                  <span>Great beginnings.</span>
+                  Good Conversations.
+                  <span>Great Beginnings.</span>
                 </h2>
                 <p className="contact-details-copy">
                   Whether you need a stronger brand, better visibility or your next campaign,
@@ -201,7 +201,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onHomeClick }) => {
               className="contact-form-card"
               onSubmit={handleSubmit}
             >
-              <h2>Tell us what you have in mind.</h2>
+              <h2>Tell Us What You Have in Mind.</h2>
 
               <div className="contact-form-grid">
                 <label className="contact-field">

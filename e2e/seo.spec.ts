@@ -6,8 +6,8 @@ test('service pages ship their own title and Open Graph tags in the HTML', async
   const response = await request.get('/services/social-media-marketing/content-planning');
   expect(response.status()).toBe(200);
   const html = await response.text();
-  expect(html).toContain('<title>Content Planning | IKASLĒ Marketing</title>');
-  expect(html).toMatch(/<meta property="og:title" content="Content Planning \| IKASLĒ Marketing" \/>/);
+  expect(html).toContain('<title>Social Media Content Planning | IKASLĒ Marketing</title>');
+  expect(html).toMatch(/<meta property="og:title" content="Social Media Content Planning \| IKASLĒ Marketing" \/>/);
   expect(html).toMatch(/<link rel="canonical" href="https?:\/\/[^"]+\/services\/social-media-marketing\/content-planning" \/>/);
   expect(html.match(/<title>/g)).toHaveLength(1);
 });
@@ -40,8 +40,8 @@ test('robots.txt blocks dashboards and points to the sitemap', async ({ request 
 
 test('in-app navigation keeps the description in sync', async ({ page }) => {
   await page.goto('/');
-  await page.getByRole('navigation', { name: 'Primary navigation' }).getByRole('button', { name: 'Contact', exact: true }).click();
-  await expect(page).toHaveTitle('Contact | IKASLĒ Marketing');
+  await page.getByRole('navigation', { name: 'Primary navigation' }).getByRole('link', { name: 'Contact', exact: true }).click();
+  await expect(page).toHaveTitle('Contact Our Coimbatore Marketing Team | IKASLĒ Marketing');
   await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', /Contact IKASLĒ Marketing/);
   await expect(page.locator('meta[name="description"]')).toHaveCount(1);
 });

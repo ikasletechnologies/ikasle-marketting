@@ -101,7 +101,7 @@
   font-weight: 500;
 }
 
-.ph-breadcrumb button {
+.ph-breadcrumb a {
   padding: 0;
   border: 0;
   background: none;
@@ -111,7 +111,7 @@
   transition: color 200ms ease;
 }
 
-.ph-breadcrumb button:hover { color: var(--color-growth-teal); }
+.ph-breadcrumb a:hover { color: var(--color-growth-teal); }
 .ph-breadcrumb [aria-current] { color: var(--color-growth-teal); font-weight: 650; }
 
 /* ---------- Badge ---------- */
@@ -316,7 +316,7 @@
 .ph-btn--primary:hover svg { transform: translateX(4px); }
 
 .ph-btn:focus-visible,
-.ph-breadcrumb button:focus-visible {
+.ph-breadcrumb a:focus-visible {
   outline: 3px solid rgba(0, 169, 157, 0.45);
   outline-offset: 3px;
 }

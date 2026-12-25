@@ -1,0 +1,16 @@
+.sk { display: block; width: 100%; height: 100%; }
+.sk-scene { opacity: 0; transition: opacity 350ms ease; }
+.sk-scene.is-active { opacity: 1; }
+.sk-line { fill: none; stroke: var(--color-dark-navy); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Small movements that continue after a drawing is finished. */
+.sk-needle { transform-origin: 226px 248px; animation: skNeedle 3.4s ease-in-out infinite; }
+.sk-beat { transform-origin: 488px 152px; animation: skBeat 1.1s ease-in-out infinite; }
+.sk-pencil { filter: drop-shadow(0 6px 6px rgb(7 29 53 / 18%)); }
+@keyframes skBeat { 0%, 60%, 100% { transform: scale(1); } 30% { transform: scale(1.35); } }
+@keyframes skNeedle { 0%, 100% { transform: rotate(-2.5deg); } 50% { transform: rotate(2.5deg); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .sk-scene { transition: none; }
+  .sk-needle, .sk-beat { animation: none; }
+}

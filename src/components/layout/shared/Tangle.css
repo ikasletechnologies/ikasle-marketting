@@ -1,0 +1,8 @@
+.tangle { display: block; width: 100%; height: auto; overflow: visible; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+.tangle-line { stroke: var(--tangle, var(--color-growth-teal)); stroke-dasharray: 1; stroke-dashoffset: 0; transition: stroke-dashoffset 1300ms cubic-bezier(0.6, 0, 0.2, 1) 150ms; }
+.tangle-head { stroke: var(--tangle, var(--color-growth-teal)); transition: opacity 200ms ease 1250ms, translate 350ms cubic-bezier(0.2, 1.6, 0.4, 1) 1250ms; }
+.tangle-spark { stroke: #ffe021; stroke-width: 6; stroke-dasharray: 0.09 2; stroke-dashoffset: 0.1; opacity: 0; }
+.is-waiting .tangle-line { stroke-dashoffset: 1; transition: none; }
+.is-waiting .tangle-head { opacity: 0; translate: -14px 0; transition: none; }
+
+@media (prefers-reduced-motion: reduce) { .tangle-line, .tangle-head { transition: none; } }

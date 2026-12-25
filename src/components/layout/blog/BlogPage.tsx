@@ -17,6 +17,7 @@ type Filter = 'All' | BlogCategory;
 const isCategory = (value: string | null): value is BlogCategory => BLOG_CATEGORIES.includes(value as BlogCategory);
 
 function readQuery(): { category: Filter; q: string } {
+  if (typeof window === 'undefined') return { category: 'All', q: '' };
   const params = new URLSearchParams(window.location.search);
   const category = params.get('category');
   return { category: isCategory(category) ? category : 'All', q: (params.get('q') || '').slice(0, 100) };
@@ -77,7 +78,7 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, onContactClick }
               <Sparkles size={14} aria-hidden="true" /> IKASLĒ Editorial Journal
             </p>
             <h1>
-              Ideas that help brands <em>grow.</em>
+              Digital Marketing Ideas That Help Brands <em>Grow.</em>
             </h1>
             <p className="blog-hero-copy">
               Practical playbooks on digital marketing, social media, SEO and student acquisition — written by the team that builds and scales campaigns every day.
@@ -195,12 +196,12 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, onContactClick }
                 <SearchX size={40} aria-hidden="true" />
                 {debouncedQuery ? (
                   <>
-                    <h2>No articles match “{debouncedQuery}”.</h2>
+                    <h2>No Articles Match “{debouncedQuery}”.</h2>
                     <p>Try a different word, or browse all articles.</p>
                   </>
                 ) : (
                   <>
-                    <h2>No {category} articles yet.</h2>
+                    <h2>No {category} Articles Yet.</h2>
                     <p>We are working on this category. In the meantime, explore our other articles or tell us what you would like to read.</p>
                   </>
                 )}

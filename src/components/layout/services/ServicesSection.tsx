@@ -9,6 +9,7 @@ import socialIcon from '../../../assets/service-social.png';
 import seoIcon from '../../../assets/service-seo.png';
 import brandIcon from '../../../assets/service-brand.png';
 import ikasleLogo from '../../../assets/logo-clean.png';
+import { SectionLink } from '../shared/SectionLink';
 import './ServicesSection.css';
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
@@ -18,6 +19,8 @@ const CYCLE_MS = 6000;
 
 interface ServiceItem {
   id: string;
+  /** App section opened by the main link. */
+  section: string;
   icon: string;
   title: string;
   description: string;
@@ -30,6 +33,7 @@ interface ServiceItem {
 const SERVICES: ServiceItem[] = [
   {
     id: 'digital-marketing',
+    section: 'Digital Marketing',
     icon: targetIcon,
     title: 'Digital Marketing',
     description: 'Strategy, paid advertising, content and analytics working towards the same goals.',
@@ -46,6 +50,7 @@ const SERVICES: ServiceItem[] = [
   },
   {
     id: 'social-media',
+    section: 'Social Media Marketing',
     icon: socialIcon,
     title: 'Social Media Marketing',
     description: 'Content, reels and communities built around your brand and your audience.',
@@ -62,6 +67,7 @@ const SERVICES: ServiceItem[] = [
   },
   {
     id: 'seo-search',
+    section: 'SEO & Search Growth',
     icon: seoIcon,
     title: 'SEO & Search Growth',
     description: 'Technical, on-page and local SEO that helps the right people find you.',
@@ -78,6 +84,7 @@ const SERVICES: ServiceItem[] = [
   },
   {
     id: 'brand-growth',
+    section: 'Brand Growth & Creative',
     icon: brandIcon,
     title: 'Brand Growth & Creative',
     description: 'Brand identity, creative campaigns and website experiences people remember.',
@@ -330,8 +337,8 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onServiceClick
         <header className="hs-header">
           <span className="hs-overline">WHAT WE DO</span>
           <h2 className="hs-title">
-            <span className="hs-title-line"><span>The right strategy.</span></span>
-            <span className="hs-title-line"><span>The right kind of <em>growth.</em></span></span>
+            <span className="hs-title-line"><span>The Right Strategy.</span></span>
+            <span className="hs-title-line"><span>The Right Kind of <em>Growth.</em></span></span>
           </h2>
           <p className="hs-subtitle">From the first impression to the next conversion, we bring your marketing together.</p>
         </header>
@@ -369,13 +376,13 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onServiceClick
               <p>{service.description}</p>
               <div className="hs-chips">
                 {service.chips.map(([label, section]) => (
-                  <button key={section} type="button" className="hs-chip" onClick={() => onNavigate?.(section)}>{label}<ArrowUpRight /></button>
+                  <SectionLink key={section} section={section} className="hs-chip" onOpen={() => onNavigate?.(section)}>{label}<ArrowUpRight /></SectionLink>
                 ))}
               </div>
               <div className="hs-stage-foot">
-                <button type="button" className="hs-explore" onClick={() => onServiceClick?.(service.id)}>
+                <SectionLink section={service.section} className="hs-explore" onOpen={() => onServiceClick?.(service.id)}>
                   <span>{service.linkText}</span><ArrowRight />
-                </button>
+                </SectionLink>
                 <span className="hs-stat"><b>{service.stat[0]}</b>{service.stat[1]}</span>
               </div>
             </div>
@@ -384,9 +391,9 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onServiceClick
 
         <div className="hs-footer">
           <div className="hs-dots" aria-hidden="true">{SERVICES.map((s, i) => <i key={s.id} className={i === active ? 'on' : ''} />)}</div>
-          <button type="button" className="view-all-services-btn" onClick={onViewAllClick}>
+          <SectionLink section="Services" className="view-all-services-btn" onOpen={onViewAllClick}>
             <span>View All Services</span><ArrowRight size={15} />
-          </button>
+          </SectionLink>
         </div>
       </div>
     </section>

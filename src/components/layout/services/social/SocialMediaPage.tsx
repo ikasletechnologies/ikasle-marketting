@@ -8,7 +8,10 @@ import { useGSAP } from '@gsap/react';
 import { ServicesCta } from '../ServicesCta';
 import { SOCIAL_ICONS } from './SocialIcons';
 import './SocialMediaPage.css';
+import { SOCIAL_SECTION_BY_ID } from './socialTemplatePages';
+import { HubGuide } from '../HubGuide';
 import { HubHeroArt } from '../HubHeroArt';
+import { SectionLink } from '../../shared/SectionLink';
 
 gsap.registerPlugin(ScrollTrigger, SplitText, useGSAP);
 
@@ -21,41 +24,24 @@ interface SocialService {
 }
 
 const SERVICES: SocialService[] = [
-  { id: 'strategy', icon: 'strategy', title: 'Social Media Strategy', description: 'Give your social presence a clear direction.', tags: ['Platform planning', 'Content pillars'] },
-  { id: 'profile', icon: 'profile', title: 'Profile Setup & Optimisation', description: 'Make your brand clear and consistent across profiles.', tags: ['Profile branding', 'Bio optimisation'] },
-  { id: 'management', icon: 'management', title: 'Social Media Management', description: 'Keep your channels active and organised.', tags: ['Post scheduling', 'Publishing'] },
-  { id: 'planning', icon: 'planning', title: 'Content Planning & Calendars', description: 'Plan relevant content around your audience and goals.', tags: ['Monthly calendars', 'Campaign themes'] },
-  { id: 'posts', icon: 'posts', title: 'Creative Posts & Carousels', description: 'Turn your message into engaging visual content.', tags: ['Static posts', 'Carousel design'] },
-  { id: 'reels', icon: 'reels', title: 'Reels & Short-Form Video', description: 'Bring your brand story to life through video.', tags: ['Video concepts', 'Editing'] },
-  { id: 'community', icon: 'community', title: 'Community Management', description: 'Support meaningful conversations with your audience.', tags: ['Comment responses', 'Inbox coordination'] },
-  { id: 'advertising', icon: 'advertising', title: 'Social Media Advertising', description: 'Reach relevant audiences with targeted campaigns.', tags: ['Meta campaigns', 'Creative testing'] },
-  { id: 'influencer', icon: 'influencer', title: 'Influencer & Creator Campaigns', description: 'Build collaborations with relevant creators.', tags: ['Creator research', 'Campaign coordination'] },
-  { id: 'analytics', icon: 'analytics', title: 'Social Analytics & Reporting', description: 'Learn what content and campaigns contribute.', tags: ['Performance reviews', 'Content insights'] },
+  { id: 'strategy', icon: 'strategy', title: 'Social Media Strategy', description: 'Decide your goals, platforms, content pillars and tone of voice.', tags: ['Platform planning', 'Content pillars'] },
+  { id: 'profile', icon: 'profile', title: 'Profile Setup & Optimisation', description: 'Set up complete, on-brand profiles with clear bios and useful links.', tags: ['Profile branding', 'Bio optimisation'] },
+  { id: 'management', icon: 'management', title: 'Social Media Management', description: 'Hand over planning, design, captions, publishing and monthly reports.', tags: ['Post scheduling', 'Publishing'] },
+  { id: 'planning', icon: 'planning', title: 'Content Planning & Calendars', description: 'Get a monthly calendar of topics, dates and briefs for your team.', tags: ['Monthly calendars', 'Campaign themes'] },
+  { id: 'posts', icon: 'posts', title: 'Creative Posts & Carousels', description: 'Get branded posts, carousels and stories that explain your offer clearly.', tags: ['Static posts', 'Carousel design'] },
+  { id: 'reels', icon: 'reels', title: 'Reels & Short-Form Video', description: 'Plan, script and edit Instagram Reels and YouTube Shorts.', tags: ['Video concepts', 'Editing'] },
+  { id: 'community', icon: 'community', title: 'Community Management', description: 'Reply to comments and messages promptly, in your brand’s voice.', tags: ['Comment responses', 'Inbox coordination'] },
+  { id: 'advertising', icon: 'advertising', title: 'Social Media Advertising', description: 'Run paid campaigns across Meta, LinkedIn and YouTube.', tags: ['Meta campaigns', 'Creative testing'] },
+  { id: 'influencer', icon: 'influencer', title: 'Influencer & Creator Campaigns', description: 'Find, brief and manage creators who suit your audience.', tags: ['Creator research', 'Campaign coordination'] },
+  { id: 'analytics', icon: 'analytics', title: 'Social Analytics & Reporting', description: 'See which posts and campaigns bring reach, engagement and leads.', tags: ['Performance reviews', 'Content insights'] },
 ];
 
 export interface SocialMediaPageProps {
-  onHomeClick?: () => void;
-  onServicesClick?: () => void;
-  onContactClick?: () => void;
-  onStrategyClick?: () => void;
-  onProfileClick?: () => void;
-
-  onManagementClick?: () => void;
-  onPostsClick?: () => void;
-  /** Opens the detail page for a service card id; used when no specific handler is set. */
-  onServiceClick?: (id: string) => void;
+  /** Opens any app section by name. */
+  onNavigate: (section: string) => void;
 }
 
-export const SocialMediaPage: React.FC<SocialMediaPageProps> = ({
-  onHomeClick,
-  onServicesClick,
-  onContactClick,
-  onStrategyClick,
-  onProfileClick,
-  onManagementClick,
-  onPostsClick,
-  onServiceClick,
-}) => {
+export const SocialMediaPage: React.FC<SocialMediaPageProps> = ({ onNavigate }) => {
   const root = useRef<HTMLElement>(null);
 
   useGSAP(() => {
@@ -182,9 +168,9 @@ export const SocialMediaPage: React.FC<SocialMediaPageProps> = ({
       <section className="sm-hero" aria-labelledby="sm-hero-title">
         <div className="sm-hero-inner">
           <nav className="sm-breadcrumb" aria-label="Breadcrumb">
-            <button type="button" onClick={onHomeClick}>Home</button>
+            <SectionLink section="Home" onOpen={() => onNavigate('Home')}>Home</SectionLink>
             <span aria-hidden="true">/</span>
-            <button type="button" onClick={onServicesClick}>Services</button>
+            <SectionLink section="Services" onOpen={() => onNavigate('Services')}>Services</SectionLink>
             <span aria-hidden="true">/</span>
             <span aria-current="page">Social Media Marketing</span>
           </nav>
@@ -192,10 +178,10 @@ export const SocialMediaPage: React.FC<SocialMediaPageProps> = ({
           <div className="sm-hero-copy">
             <span className="sm-overline">SOCIAL MEDIA MARKETING</span>
             <h1 id="sm-hero-title" className="sm-hero-title">
-              <span>Build your presence.</span>
-              <strong>Connect with your people.</strong>
+              <span>Social Media Marketing</span>
+              <strong>That Connects with People.</strong>
             </h1>
-            <p>Strategy, content and community management that bring your brand’s social presence together.</p>
+            <p>Strategy, content, reels, community management and paid social that keep your brand active and bring in enquiries.</p>
           </div>
 
           <div className="sm-hero-art" aria-hidden="true">
@@ -220,7 +206,7 @@ export const SocialMediaPage: React.FC<SocialMediaPageProps> = ({
       <section className="sm-list" aria-labelledby="sm-list-title">
         <div className="sm-list-inner">
           <header className="sm-list-header">
-            <h2 id="sm-list-title">Explore our social media services.</h2>
+            <h2 id="sm-list-title">Explore Our Social Media Services.</h2>
             <p>Choose focused support or a connected plan for your brand.</p>
           </header>
 
@@ -238,29 +224,27 @@ export const SocialMediaPage: React.FC<SocialMediaPageProps> = ({
                     {service.tags.map((tag) => <li className="sm-tag" key={tag}>{tag}</li>)}
                   </ul>
                 </div>
-                <button
-                  type="button"
-                  className="sm-card-link"
-                  onClick={service.id === 'strategy' && onStrategyClick ? onStrategyClick : service.id === 'profile' && onProfileClick ? onProfileClick : service.id === 'management' && onManagementClick ? onManagementClick : service.id === 'posts' && onPostsClick ? onPostsClick : onServiceClick ? () => onServiceClick(service.id) : onContactClick}
-                >
+                <SectionLink className="sm-card-link" section={SOCIAL_SECTION_BY_ID[service.id]} aria-label={`View Service: ${service.title}`} onOpen={() => onNavigate(SOCIAL_SECTION_BY_ID[service.id])}>
                   <span>View Service</span>
                   <ArrowRight size={16} strokeWidth={2} aria-hidden="true" />
-                </button>
+                </SectionLink>
               </article>
             ))}
           </div>
         </div>
       </section>
 
+      <HubGuide section="Social Media Marketing" onNavigate={onNavigate} />
+
       <ServicesCta
         tone="blue"
-        title="Let’s find your brand’s social direction."
+        title="Let’s Find Your Brand’s Social Direction."
         subtitle="Tell us where you are and what you want to build."
-        onCtaClick={onContactClick}
+        onCtaClick={() => onNavigate('Contact')}
       />
 
       <div className="sm-back">
-        <button type="button" onClick={onServicesClick}>
+        <button type="button" onClick={() => onNavigate('Services')}>
           <ArrowLeft size={18} aria-hidden="true" />
           <span>Back to All Services</span>
         </button>

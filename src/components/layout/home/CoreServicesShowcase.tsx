@@ -3,6 +3,7 @@ import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import { gsap } from 'gsap';
 import { useGSAP } from '@gsap/react';
 import { CORE_SERVICES } from '../services/coreServices';
+import { SectionLink } from '../shared/SectionLink';
 import './CoreServicesShowcase.css';
 
 gsap.registerPlugin(useGSAP);
@@ -85,16 +86,16 @@ export const CoreServicesShowcase: React.FC<CoreServicesShowcaseProps> = ({ onSe
           <div>
             <span className="hcs-eyebrow">OUR CORE SERVICES</span>
             <h2 id="hcs-title" className="hcs-title">
-              <span className="hcs-title-line"><span>Four core services.</span></span>
-              <span className="hcs-title-line"><span>One <em>growth partner.</em></span></span>
+              <span className="hcs-title-line"><span>Four Core Services.</span></span>
+              <span className="hcs-title-line"><span>One <em>Growth Partner.</em></span></span>
             </h2>
           </div>
           <div className="hcs-head-side">
             <p className="hcs-lead">Explore our core services and see how each can support your next step.</p>
-            <button type="button" className="hcs-viewall" onClick={onViewAllClick}>
+            <SectionLink section="Services" className="hcs-viewall" onOpen={onViewAllClick}>
               <span>View All Services</span>
               <ArrowRight size={16} aria-hidden="true" />
-            </button>
+            </SectionLink>
           </div>
         </header>
 
@@ -142,14 +143,10 @@ export const CoreServicesShowcase: React.FC<CoreServicesShowcaseProps> = ({ onSe
                             </li>
                           ))}
                         </ul>
-                        <button
-                          type="button"
-                          className="hcs-cta"
-                          onClick={(event) => { event.stopPropagation(); onServiceClick?.(service.id); }}
-                        >
+                        <SectionLink section={service.section} className="hcs-cta" onOpen={onServiceClick && (() => onServiceClick(service.id))}>
                           <span>{service.linkText}</span>
                           <ArrowRight size={17} aria-hidden="true" />
-                        </button>
+                        </SectionLink>
                       </div>
                     </div>
                   </div>

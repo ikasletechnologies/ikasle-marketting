@@ -15,7 +15,7 @@ const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 export const NewsletterSignup: React.FC<NewsletterSignupProps> = ({
   source,
-  title = 'Growth notes, once a month.',
+  title = 'Growth Notes, Once a Month.',
   text = 'Practical marketing ideas for brands and education providers. No spam, unsubscribe any time.',
   tone = 'light',
 }) => {

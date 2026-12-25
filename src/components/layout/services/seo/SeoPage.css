@@ -30,7 +30,8 @@
   font-size: 12.5px;
 }
 
-.seo-breadcrumb button {
+.seo-breadcrumb a {
+  text-decoration: none;
   padding: 0;
   border: 0;
   background: transparent;
@@ -39,7 +40,7 @@
   font: inherit;
 }
 
-.seo-breadcrumb button:hover { color: #1767b0; text-decoration: underline; }
+.seo-breadcrumb a:hover { color: #1767b0; text-decoration: underline; }
 
 .seo-hero-copy { position: relative; z-index: 2; padding: 74px 0 34px; }
 
@@ -171,6 +172,7 @@
 }
 
 .seo-card-link {
+  text-decoration: none;
   display: inline-flex;
   align-items: center;
   gap: 8px;

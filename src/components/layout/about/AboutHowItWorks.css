@@ -272,25 +272,32 @@
 }
 
 /* ---- Responsive ---- */
+/* Tablets and phones: two rows of two, with a dashed line joining each pair. */
 @media (max-width: 960px) {
   .ahiw-steps-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 36px 24px;
   }
 
-  .ahiw-pill-row::before {
-    display: none;
-  }
+  .ahiw-step:nth-child(odd) .ahiw-pill-row::before { left: 50%; right: -12px; }
+  .ahiw-step:nth-child(even) .ahiw-pill-row::before { left: -12px; right: 50%; }
 }
 
 @media (max-width: 560px) {
-  .ahiw-container {
-    width: min(100% - 32px, 1240px);
-  }
+  .ahiw-section { padding: 44px 0; }
+  .ahiw-container { width: min(100% - 32px, 1240px); }
+  .ahiw-header { margin-bottom: 28px; }
+  .ahiw-title { font-size: clamp(1.45rem, 6.6vw, 1.9rem); }
 
-  .ahiw-steps-grid {
-    grid-template-columns: 1fr;
-    gap: 32px;
-  }
+  .ahiw-steps-grid { gap: 26px 14px; }
+  .ahiw-icon-box { width: 54px; height: 54px; margin-bottom: 12px; }
+  .ahiw-pill-row { margin-bottom: 12px; }
+  .ahiw-step:nth-child(odd) .ahiw-pill-row::before { right: -7px; }
+  .ahiw-step:nth-child(even) .ahiw-pill-row::before { left: -7px; }
+  .ahiw-step-pill { padding: 4px 13px; font-size: 12px; }
+  .ahiw-step-title { margin-bottom: 6px; font-size: 15px; line-height: 1.3; }
+  .ahiw-step-copy { font-size: 13px; line-height: 1.5; }
+
+  .ahiw-tags { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 28px; }
+  .ahiw-tag { justify-content: center; gap: 6px; padding: 8px 6px; font-size: clamp(11px, 3.2vw, 13px); white-space: nowrap; }
 }
-

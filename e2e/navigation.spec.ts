@@ -19,13 +19,13 @@ test('header navigation updates the URL and supports back/forward', async ({ pag
   await page.goto('/');
   const nav = page.getByRole('navigation', { name: 'Primary navigation' });
 
-  await nav.getByRole('button', { name: 'About', exact: true }).click();
+  await nav.getByRole('link', { name: 'About', exact: true }).click();
   await expect(page).toHaveURL('/about');
-  await expect(page).toHaveTitle('About | IKASLĒ Marketing');
+  await expect(page).toHaveTitle('About Our Marketing Agency in Coimbatore | IKASLĒ Marketing');
 
-  await nav.getByRole('button', { name: 'Blogs', exact: true }).click();
+  await nav.getByRole('link', { name: 'Blogs', exact: true }).click();
   await expect(page).toHaveURL('/blogs');
-  await expect(page.getByRole('heading', { level: 1 })).toContainText('Ideas that help brands');
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('Ideas That Help Brands');
 
   await page.goBack();
   await expect(page).toHaveURL('/about');
@@ -42,18 +42,18 @@ test('service detail breadcrumbs show and navigate the full hierarchy', async ({
   await expect(breadcrumb).toContainText('Social Media Marketing');
   await expect(breadcrumb.locator('[aria-current="page"]')).toHaveText('Social Media Strategy');
 
-  await breadcrumb.getByRole('button', { name: 'Social Media Marketing' }).click();
+  await breadcrumb.getByRole('link', { name: 'Social Media Marketing' }).click();
   await expect(page).toHaveURL('/services/social-media-marketing');
 });
 test('services mega-menu opens a social sub-page and highlights it', async ({ page }) => {
   await page.goto('/');
   await page.locator('.services-trigger').hover();
   await page.locator('.services-category', { hasText: 'Social Media Marketing' }).hover();
-  await page.getByRole('button', { name: 'Content Planning & Calendars' }).click();
+  await page.getByRole('link', { name: 'Content Planning & Calendars' }).click();
   await expect(page).toHaveURL('/services/social-media-marketing/content-planning');
-  await expect(page.getByRole('heading', { level: 1 })).toContainText('Social media content planning');
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('Social Media Content Planning');
   // The dropdown closes after navigating, so check the (hidden) item directly.
-  await expect(page.locator('.services-submenu button', { hasText: 'Content Planning & Calendars' })).toHaveClass(/active/);
+  await expect(page.locator('.services-submenu a', { hasText: 'Content Planning & Calendars' })).toHaveClass(/active/);
 });
 
 test('IM-2: desktop service submenus stay inside a short viewport and remain scrollable', async ({ page }) => {
@@ -68,7 +68,7 @@ test('IM-2: desktop service submenus stay inside a short viewport and remain scr
   expect(box).not.toBeNull();
   expect(box!.y + box!.height).toBeLessThanOrEqual(480);
 
-  const lastItem = submenu.getByRole('button').last();
+  const lastItem = submenu.getByRole('link').last();
   await lastItem.scrollIntoViewIfNeeded();
   await expect(lastItem).toBeVisible();
 });
@@ -110,7 +110,7 @@ for (const route of [
     await page.goto(route);
     const cta = page.locator('.services-cta');
     await expect(cta).toHaveCount(1);
-    await expect(cta.getByRole('heading', { name: 'Ready to turn your next idea into action?' })).toBeVisible();
+    await expect(cta.getByRole('heading', { name: 'Ready to Turn Your Next Idea into Action?' })).toBeVisible();
     await expect(cta.getByRole('button', { name: 'Start a Conversation' })).toBeVisible();
   });
 }
@@ -137,7 +137,7 @@ test('hero call to action opens the contact page', async ({ page }) => {
 });
 test('footer service links open their hub pages', async ({ page }) => {
   await page.goto('/');
-  await page.getByRole('navigation', { name: 'Our services' }).getByRole('button', { name: 'SEO & Search Growth' }).click();
+  await page.getByRole('navigation', { name: 'Our services' }).getByRole('link', { name: 'SEO & Search Growth' }).click();
   await expect(page).toHaveURL('/services/seo-search-growth');
 });
 

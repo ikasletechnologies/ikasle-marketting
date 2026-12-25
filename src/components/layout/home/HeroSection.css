@@ -9,6 +9,13 @@
   isolation: isolate;
 }
 
+/* The hero stays in place for this extra distance while scrolling turns the spiral. */
+@media (min-width: 961px) and (prefers-reduced-motion: no-preference) {
+  .hero-track { background: #f3f9fb; }
+  .hero-track::after { content: ''; display: block; height: 110vh; } /* Not padding: a sticky child cannot travel over padding. */
+  .hero-section { position: sticky; top: var(--hero-top, 80px); }
+}
+
 /* ---------- Aurora background ---------- */
 
 .hero-bg {

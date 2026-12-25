@@ -75,8 +75,8 @@ export const CareersPage: React.FC<CareersPageProps> = ({ onNavigate }) => {
             <AppLink to="/" onNavigate={onNavigate}>Home</AppLink><span aria-hidden="true">/</span>
             <span aria-current="page">Careers</span>
           </nav>
-          <p className="cj-eyebrow">Careers at IKASLĒ</p>
-          <h1 id="cj-title">Build your future <em>with IKASLE.</em></h1>
+          <p className="cj-eyebrow">Marketing and design jobs in Coimbatore</p>
+          <h1 id="cj-title">Build Your Future <em>with IKASLĒ.</em></h1>
           <p className="cj-lead">Join a team of designers, editors and marketers in Coimbatore who help brands grow through strategy, creativity and technology.</p>
 
           <div className="cj-search">
@@ -107,7 +107,7 @@ export const CareersPage: React.FC<CareersPageProps> = ({ onNavigate }) => {
           </div>
 
           <div className="cj-results-head">
-            <h2 id="cj-jobs-title">Open positions</h2>
+            <h2 id="cj-jobs-title">Open Positions</h2>
             <p aria-live="polite">{active ? `${results.length} of ${jobs.length} positions match your filters` : `${jobs.length} open ${jobs.length === 1 ? 'position' : 'positions'}`}</p>
           </div>
 

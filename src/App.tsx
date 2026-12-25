@@ -7,9 +7,6 @@ import ChatBot from './components/ui/ChatBot';
 import { ScrollToTop } from './components/ui/FloatingActions';
 import { RouteErrorBoundary } from './components/ui/RouteErrorBoundary';
 import { ServicesCta } from './components/layout/services/ServicesCta';
-import { SOCIAL_SECTION_BY_ID } from './components/layout/services/social/socialTemplatePages';
-import { SEO_SECTION_BY_ID } from './components/layout/services/seo/seoTemplatePages';
-import { BRAND_SECTION_BY_ID } from './components/layout/services/brand/brandTemplatePages';
 import { landingPageFor } from './components/layout/services/landing/landingPages';
 import { lazyNamed } from './lib/lazyNamed';
 import { NOT_FOUND_SECTION, normalise, pathFromSection, sectionFromPath } from './routes';
@@ -42,8 +39,13 @@ const SocialMediaPage = lazyNamed(() => import('./components/layout/services/soc
 
 const currentLocation = () => normalise(window.location.pathname);
 
-export const App: React.FC = () => {
-  const [path, setPath] = useState<string>(currentLocation);
+export interface AppProps {
+  /** Route to render at build time, where there is no window. */
+  initialPath?: string;
+}
+
+export const App: React.FC<AppProps> = ({ initialPath }) => {
+  const [path, setPath] = useState<string>(() => initialPath ?? currentLocation());
   const [isPageLoading, setIsPageLoading] = useState(true);
   const loaderTimerRef = useRef<number | null>(null);
   const pathRef = useRef(path);
@@ -105,11 +107,6 @@ export const App: React.FC = () => {
   const goHome = () => openSection('Home');
   const goServices = () => openSection('Services');
   const goContact = () => openSection('Contact');
-  const openFromMap = (map: Record<string, string>) => (id: string) => {
-    const section = map[id];
-    if (section) openSection(section);
-    return Boolean(section);
-  };
 
   const LandingPage = landingPageFor(activeSection);
 
@@ -147,40 +144,13 @@ export const App: React.FC = () => {
       case 'Sitemap':
         return <SitemapPage onHomeClick={goHome} onNavigate={navigate} />;
       case 'Digital Marketing':
-        return (
-          <DigitalMarketingPage
-            onHomeClick={goHome}
-            onServicesClick={goServices}
-            onContactClick={goContact}
-            onStrategyClick={() => openSection('Digital Marketing Strategy')}
-            onResearchClick={() => openSection('Audience & Competitor Research')}
-            onGoogleAdsClick={() => openSection('Google Search Ads')}
-            onDisplayYoutubeClick={() => openSection('Display & YouTube Advertising')}
-            onMetaAdsClick={() => openSection('Meta Advertising')}
-            onContentClick={() => openSection('Content Marketing')}
-            onEmailClick={() => openSection('Email Marketing')}
-            onLeadsClick={() => openSection('Lead Generation & Nurturing')}
-            onLandingClick={() => openSection('Landing Pages & CRO')}
-            onAnalyticsClick={() => openSection('Analytics & Conversion Tracking')}
-          />
-        );
+        return <DigitalMarketingPage onNavigate={openSection} />;
       case 'Brand Growth & Creative':
-        return <BrandPage onHomeClick={goHome} onServicesClick={goServices} onContactClick={goContact} onServiceClick={openFromMap(BRAND_SECTION_BY_ID)} />;
+        return <BrandPage onNavigate={openSection} />;
       case 'SEO & Search Growth':
-        return <SeoPage onHomeClick={goHome} onServicesClick={goServices} onContactClick={goContact} onServiceClick={openFromMap(SEO_SECTION_BY_ID)} />;
+        return <SeoPage onNavigate={openSection} />;
       case 'Social Media Marketing':
-        return (
-          <SocialMediaPage
-            onHomeClick={goHome}
-            onServicesClick={goServices}
-            onContactClick={goContact}
-            onStrategyClick={() => openSection('Social Media Strategy')}
-            onProfileClick={() => openSection('Profile Setup & Optimisation')}
-            onManagementClick={() => openSection('Social Media Management')}
-            onPostsClick={() => openSection('Creative Posts & Carousels')}
-            onServiceClick={(id) => openSection(SOCIAL_SECTION_BY_ID[id] ?? 'Contact')}
-          />
-        );
+        return <SocialMediaPage onNavigate={openSection} />;
       case NOT_FOUND_SECTION:
       default:
         return <NotFoundPage onHomeClick={goHome} onServicesClick={goServices} onContactClick={goContact} />;
@@ -197,7 +167,7 @@ export const App: React.FC = () => {
             {renderPage()}
             {LandingPage && (
               <ServicesCta
-                title="Ready to turn your next idea into action?"
+                title="Ready to Turn Your Next Idea into Action?"
                 subtitle="Tell us what you want to achieve. We'll help you shape the right next step."
                 buttonLabel="Start a Conversation"
                 onCtaClick={goContact}

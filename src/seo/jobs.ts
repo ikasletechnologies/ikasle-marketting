@@ -14,9 +14,10 @@ export function buildJobMeta(job: Job | undefined): PageMeta {
   if (!job) return { ...getSectionMeta(NOT_FOUND_SECTION), title: titleFor('Job not found') };
   const open = isAcceptingApplications(job);
   return {
-    title: `${job.title}${open ? '' : ' (Closed)'} – ${job.location.split(',')[0]} | Careers at ${SITE_NAME}`,
+    title: `${job.title} Job in ${job.location.split(',')[0]}${open ? '' : ' (Closed)'} | ${SITE_NAME}`,
+    name: job.title,
     description: open
-      ? `${job.title} (${job.employmentType}, ${job.workMode}, ${job.experience}) at ${SITE_NAME}. ${job.summary}`
+      ? `${job.title} job in ${job.location.split(',')[0]} at ${SITE_NAME}. ${job.employmentType}, ${job.workMode.toLowerCase()}, ${job.experience} experience. See the role and apply online.`
       : `This ${job.title} position at ${SITE_NAME} is no longer accepting applications. See our current openings.`,
     path: jobPath(job.slug),
     image: DEFAULT_OG_IMAGE,

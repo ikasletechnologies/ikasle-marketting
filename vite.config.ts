@@ -18,6 +18,8 @@ export default defineConfig({
     proxy: { '/api': apiTarget },
   },
   plugins: [react(), tailwindcss()],
+  // The build-time renderer (src/entry-prerender.tsx) bundles its dependencies: Node cannot load some of them directly.
+  ssr: { noExternal: true },
   resolve: {
     alias: {
       // fileURLToPath (not URL.pathname) so paths with spaces and Windows drive letters resolve.

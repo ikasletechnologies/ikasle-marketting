@@ -10,7 +10,6 @@ import { siteUrl } from './site-url.mjs';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const publicDir = path.join(root, 'public');
 const origin = siteUrl();
-const today = new Date().toISOString().slice(0, 10);
 
 const escapeXml = (value) =>
   value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&apos;');
@@ -28,7 +27,8 @@ const entries = pages
   .map((page) => [
     '  <url>',
     `    <loc>${escapeXml(origin + page.path)}</loc>`,
-    `    <lastmod>${page.publishedAt ?? today}</lastmod>`,
+    // Only real dates: a build date on every page teaches search engines to ignore lastmod.
+    ...(page.publishedAt ? [`    <lastmod>${page.publishedAt}</lastmod>`] : []),
     `    <priority>${priority(page.path)}</priority>`,
     '  </url>',
   ].join('\n'));
@@ -38,7 +38,7 @@ const robots = `User-agent: *\nAllow: /\nDisallow: /dashboard\nDisallow: /api/\n
 const llmsLines = [
   '# IKASLĒ Marketing',
   '',
-  '> Coimbatore-based digital marketing, social media, SEO, and brand growth agency helping brands, academies, and education providers grow through measurable enquiries.',
+  '> Digital marketing agency in Coimbatore, Tamil Nadu, for Google and Meta Ads, social media, SEO and branding.',
   '',
   '## Contact',
   `- Website: ${origin}/`,

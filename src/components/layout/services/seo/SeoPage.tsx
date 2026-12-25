@@ -20,7 +20,9 @@ import { SplitText } from 'gsap/SplitText';
 import { splitReveal } from '../../../../lib/splitReveal';
 import { useGSAP } from '@gsap/react';
 import { SEO_ICONS } from './SeoIcons';
+import { HubGuide } from '../HubGuide';
 import { HubHeroArt } from '../HubHeroArt';
+import { SectionLink } from '../../shared/SectionLink';
 import { ServicesCta } from '../ServicesCta';
 import './SeoPage.css';
 
@@ -35,27 +37,24 @@ interface SeoService {
 }
 
 const SERVICES: SeoService[] = [
-  { id: 'audit', icon: FileSearch, title: 'SEO Audit & Strategy', description: 'Find opportunities and prioritise your next steps.', tags: ['Website audits', 'SEO roadmap'] },
-  { id: 'keyword', icon: KeyRound, title: 'Keyword & Search Intent Research', description: 'Understand what your audience is searching for.', tags: ['Keyword mapping', 'Search intent'] },
-  { id: 'technical', icon: Settings, title: 'Technical SEO', description: 'Help search engines crawl and understand your website.', tags: ['Crawlability', 'Indexing checks'] },
-  { id: 'onpage', icon: LayoutPanelTop, title: 'On-Page SEO', description: 'Make important pages clearer and more relevant.', tags: ['Titles & headings', 'Internal links'] },
-  { id: 'local', icon: MapPin, title: 'Local SEO', description: 'Strengthen your visibility to nearby customers.', tags: ['Local landing pages', 'Listing consistency'] },
-  { id: 'gbp', icon: Store, title: 'Google Business Profile', description: 'Keep your business presence clear and useful.', tags: ['Profile optimisation', 'Review strategy'] },
-  { id: 'content', icon: Pencil, title: 'SEO Content & Topic Planning', description: 'Create useful content around audience needs.', tags: ['Content briefs', 'Topic clusters'] },
-  { id: 'offpage', icon: Link2, title: 'Off-Page SEO & Digital PR', description: 'Build relevant connections and brand visibility.', tags: ['Outreach', 'Brand mentions'] },
-  { id: 'ecommerce', icon: ShoppingBag, title: 'E-Commerce SEO', description: 'Help customers discover products through search.', tags: ['Product pages', 'Category optimisation'] },
-  { id: 'analytics', icon: ChartNoAxesColumnIncreasing, title: 'Search Analytics & Reporting', description: 'Understand visibility and track meaningful progress.', tags: ['Search Console', 'Organic performance'] },
+  { id: 'audit', icon: FileSearch, title: 'SEO Audit & Strategy', description: 'Find what holds your website back and get a prioritised action plan.', tags: ['Website audits', 'SEO roadmap'] },
+  { id: 'keyword', icon: KeyRound, title: 'Keyword & Search Intent Research', description: 'Find the terms customers use and match them to the right pages.', tags: ['Keyword mapping', 'Search intent'] },
+  { id: 'technical', icon: Settings, title: 'Technical SEO', description: 'Fix crawling, indexing, speed, redirects and structured data issues.', tags: ['Crawlability', 'Indexing checks'] },
+  { id: 'onpage', icon: LayoutPanelTop, title: 'On-Page SEO', description: 'Improve titles, headings, content and internal links on key pages.', tags: ['Titles & headings', 'Internal links'] },
+  { id: 'local', icon: MapPin, title: 'Local SEO', description: 'Appear in more nearby searches with location pages and listings.', tags: ['Local landing pages', 'Listing consistency'] },
+  { id: 'gbp', icon: Store, title: 'Google Business Profile', description: 'Set up and maintain your listing on Google Search and Maps.', tags: ['Profile optimisation', 'Review strategy'] },
+  { id: 'content', icon: Pencil, title: 'SEO Content & Topic Planning', description: 'Plan pillar pages and articles that cover your topics in depth.', tags: ['Content briefs', 'Topic clusters'] },
+  { id: 'offpage', icon: Link2, title: 'Off-Page SEO & Digital PR', description: 'Earn relevant links, mentions and coverage from trusted websites.', tags: ['Outreach', 'Brand mentions'] },
+  { id: 'ecommerce', icon: ShoppingBag, title: 'E-Commerce SEO', description: 'Help shoppers find your category and product pages in search.', tags: ['Product pages', 'Category optimisation'] },
+  { id: 'analytics', icon: ChartNoAxesColumnIncreasing, title: 'Search Analytics & Reporting', description: 'Track rankings, organic visits, enquiries and sales in clear reports.', tags: ['Search Console', 'Organic performance'] },
 ];
 
 export interface SeoPageProps {
-  onHomeClick?: () => void;
-  onServicesClick?: () => void;
-  onContactClick?: () => void;
-  /** Opens the detail page for a service card id; return false to fall back to contact. */
-  onServiceClick?: (id: string) => boolean;
+  /** Opens any app section by name. */
+  onNavigate: (section: string) => void;
 }
 
-export const SeoPage: React.FC<SeoPageProps> = ({ onHomeClick, onServicesClick, onContactClick, onServiceClick }) => {
+export const SeoPage: React.FC<SeoPageProps> = ({ onNavigate }) => {
   const root = useRef<HTMLElement>(null);
 
   useGSAP(() => {
@@ -177,9 +176,9 @@ export const SeoPage: React.FC<SeoPageProps> = ({ onHomeClick, onServicesClick, 
       <section className="seo-hero" aria-labelledby="seo-hero-title">
         <div className="seo-hero-inner">
           <nav className="seo-breadcrumb" aria-label="Breadcrumb">
-            <button type="button" onClick={onHomeClick}>Home</button>
+            <SectionLink section="Home" onOpen={() => onNavigate('Home')}>Home</SectionLink>
             <span aria-hidden="true">/</span>
-            <button type="button" onClick={onServicesClick}>Services</button>
+            <SectionLink section="Services" onOpen={() => onNavigate('Services')}>Services</SectionLink>
             <span aria-hidden="true">/</span>
             <span aria-current="page">SEO &amp; Search Growth</span>
           </nav>
@@ -187,10 +186,10 @@ export const SeoPage: React.FC<SeoPageProps> = ({ onHomeClick, onServicesClick, 
           <div className="seo-hero-copy">
             <span className="seo-overline">SEO &amp; SEARCH GROWTH</span>
             <h1 id="seo-hero-title" className="seo-hero-title">
-              <span>Be found by the people</span>
-              <strong>looking for you.</strong>
+              <span>SEO Services That Help</span>
+              <strong>Customers Find You.</strong>
             </h1>
-            <p>Improve your website’s search visibility with thoughtful technical, content and local SEO.</p>
+            <p>Technical, on-page, local and content SEO that improves how your business appears on Google Search, Maps and AI search.</p>
           </div>
 
           <div className="seo-hero-art" aria-hidden="true">
@@ -215,7 +214,7 @@ export const SeoPage: React.FC<SeoPageProps> = ({ onHomeClick, onServicesClick, 
       <section className="seo-list" aria-labelledby="seo-list-title">
         <div className="seo-list-inner">
           <header className="seo-list-header">
-            <h2 id="seo-list-title">Explore our SEO services.</h2>
+            <h2 id="seo-list-title">Explore Our SEO Services.</h2>
             <p>Build a stronger foundation for search, one clear step at a time.</p>
           </header>
 
@@ -234,10 +233,10 @@ export const SeoPage: React.FC<SeoPageProps> = ({ onHomeClick, onServicesClick, 
                     <ul className="seo-tags" aria-label={`${title} includes`}>
                       {tags.map((tag) => <li className="seo-tag" key={tag}>{tag}</li>)}
                     </ul>
-                    <button type="button" className="seo-card-link" onClick={() => { if (!onServiceClick?.(id)) onContactClick?.(); }}>
+                    <SectionLink className="seo-card-link" section={title} aria-label={`View Service: ${title}`} onOpen={() => onNavigate(title)}>
                       <span>View Service</span>
                       <ArrowRight size={16} strokeWidth={2} aria-hidden="true" />
-                    </button>
+                    </SectionLink>
                   </div>
                 </div>
               </article>
@@ -246,16 +245,18 @@ export const SeoPage: React.FC<SeoPageProps> = ({ onHomeClick, onServicesClick, 
         </div>
       </section>
 
+      <HubGuide section="SEO & Search Growth" onNavigate={onNavigate} />
+
       <ServicesCta
         variant="outline"
-        title="Not sure where your SEO stands?"
+        title="Not Sure Where Your SEO Stands?"
         subtitle="Let’s review your goals and identify a suitable starting point."
         buttonLabel="Book an SEO Consultation"
-        onCtaClick={onContactClick}
+        onCtaClick={() => onNavigate('Contact')}
       />
 
       <div className="seo-back">
-        <button type="button" onClick={onServicesClick}>
+        <button type="button" onClick={() => onNavigate('Services')}>
           <ArrowLeft size={18} aria-hidden="true" />
           <span>Back to All Services</span>
         </button>

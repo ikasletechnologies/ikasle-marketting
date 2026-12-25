@@ -8,7 +8,9 @@ import { useGSAP } from '@gsap/react';
 import { ServicesCta } from '../ServicesCta';
 import { DIGITAL_ICONS } from './DigitalIcons';
 import './DigitalMarketingPage.css';
+import { HubGuide } from '../HubGuide';
 import { HubHeroArt } from '../HubHeroArt';
+import { SectionLink } from '../../shared/SectionLink';
 
 gsap.registerPlugin(ScrollTrigger, SplitText, useGSAP);
 
@@ -21,64 +23,26 @@ interface DigitalService {
 }
 
 const SERVICES: DigitalService[] = [
-  { id: 'strategy', icon: 'strategy', title: 'Digital Marketing Strategy', description: 'Turn business goals into a clear marketing roadmap.', tags: ['Marketing audits', 'Channel planning'] },
-  { id: 'research', icon: 'research', title: 'Audience & Competitor Research', description: 'Understand your customers and the market around them.', tags: ['Audience insights', 'Competitor analysis'] },
-  { id: 'google-ads', icon: 'google', title: 'Google Search Ads', description: 'Reach people actively searching for your offering.', tags: ['Keyword targeting', 'Campaign optimisation'] },
-  { id: 'display-youtube', icon: 'video', title: 'Display & YouTube Advertising', description: 'Build awareness through relevant visual and video campaigns.', tags: ['Display campaigns', 'Video advertising'] },
-  { id: 'meta-ads', icon: 'meta', title: 'Meta Advertising', description: 'Connect with relevant audiences on Facebook and Instagram.', tags: ['Audience targeting', 'Creative testing'] },
-  { id: 'content', icon: 'content', title: 'Content Marketing', description: 'Create useful content that supports your customer journey.', tags: ['Website copy', 'Content planning'] },
-  { id: 'email', icon: 'email', title: 'Email Marketing', description: 'Keep your audience informed with relevant campaigns.', tags: ['Newsletters', 'Email sequences'] },
-  { id: 'leads', icon: 'leads', title: 'Lead Generation & Nurturing', description: 'Guide interested prospects towards a meaningful enquiry.', tags: ['Lead campaigns', 'Follow-up journeys'] },
-  { id: 'landing', icon: 'landing', title: 'Landing Pages & CRO', description: 'Make the next step clearer for website visitors.', tags: ['Landing pages', 'Conversion testing'] },
-  { id: 'analytics', icon: 'analytics', title: 'Analytics & Conversion Tracking', description: 'Understand campaign activity and measure meaningful actions.', tags: ['GA4 & GTM', 'Performance reporting'] },
+  { id: 'strategy', icon: 'strategy', title: 'Digital Marketing Strategy', description: 'Turn your business goals into a roadmap with channels, budget and KPIs.', tags: ['Marketing audits', 'Channel planning'] },
+  { id: 'research', icon: 'research', title: 'Audience & Competitor Research', description: 'Learn who your customers are, how they search and what competitors offer.', tags: ['Audience insights', 'Competitor analysis'] },
+  { id: 'google-ads', icon: 'google', title: 'Google Search Ads', description: 'Show ads to people searching for your product or service right now.', tags: ['Keyword targeting', 'Campaign optimisation'] },
+  { id: 'display-youtube', icon: 'video', title: 'Display & YouTube Advertising', description: 'Build awareness with banner and video ads, and bring visitors back.', tags: ['Display campaigns', 'Video advertising'] },
+  { id: 'meta-ads', icon: 'meta', title: 'Meta Advertising', description: 'Generate leads and sales with Facebook and Instagram ad campaigns.', tags: ['Audience targeting', 'Creative testing'] },
+  { id: 'content', icon: 'content', title: 'Content Marketing', description: 'Publish blogs, guides and case studies that answer buyers’ questions.', tags: ['Website copy', 'Content planning'] },
+  { id: 'email', icon: 'email', title: 'Email Marketing', description: 'Send newsletters and automated emails that bring customers back.', tags: ['Newsletters', 'Email sequences'] },
+  { id: 'leads', icon: 'leads', title: 'Lead Generation & Nurturing', description: 'Capture enquiries, score them and follow up until they are ready to buy.', tags: ['Lead campaigns', 'Follow-up journeys'] },
+  { id: 'landing', icon: 'landing', title: 'Landing Pages & CRO', description: 'Build focused campaign pages and test changes that increase enquiries.', tags: ['Landing pages', 'Conversion testing'] },
+  { id: 'analytics', icon: 'analytics', title: 'Analytics & Conversion Tracking', description: 'Set up GA4 and Tag Manager to see which channels bring enquiries.', tags: ['GA4 & GTM', 'Performance reporting'] },
 ];
 
 export interface DigitalMarketingPageProps {
-  onHomeClick?: () => void;
-  onServicesClick?: () => void;
-  onContactClick?: () => void;
-  onStrategyClick?: () => void;
-  onResearchClick?: () => void;
-  onGoogleAdsClick?: () => void;
-  onDisplayYoutubeClick?: () => void;
-  onMetaAdsClick?: () => void;
-  onContentClick?: () => void;
-  onEmailClick?: () => void;
-  onLeadsClick?: () => void;
-  onLandingClick?: () => void;
-  onAnalyticsClick?: () => void;
+  /** Opens any app section by name. */
+  onNavigate: (section: string) => void;
 }
 
-export const DigitalMarketingPage: React.FC<DigitalMarketingPageProps> = ({
-  onHomeClick,
-  onServicesClick,
-  onContactClick,
-  onStrategyClick,
-  onResearchClick,
-  onGoogleAdsClick,
-  onDisplayYoutubeClick,
-  onMetaAdsClick,
-  onContentClick,
-  onEmailClick,
-  onLeadsClick,
-  onLandingClick,
-  onAnalyticsClick,
-}) => {
+export const DigitalMarketingPage: React.FC<DigitalMarketingPageProps> = ({ onNavigate }) => {
   const root = useRef<HTMLElement>(null);
 
-  const openDigitalService = (serviceId: string) => {
-    if (serviceId === 'strategy') onStrategyClick?.();
-    else if (serviceId === 'research') onResearchClick?.();
-    else if (serviceId === 'google-ads') onGoogleAdsClick?.();
-    else if (serviceId === 'display-youtube') onDisplayYoutubeClick?.();
-    else if (serviceId === 'meta-ads') onMetaAdsClick?.();
-    else if (serviceId === 'content') onContentClick?.();
-    else if (serviceId === 'email') onEmailClick?.();
-    else if (serviceId === 'leads') onLeadsClick?.();
-    else if (serviceId === 'landing') onLandingClick?.();
-    else if (serviceId === 'analytics') onAnalyticsClick?.();
-    else onContactClick?.();
-  };
 
   useGSAP(() => {
     const mm = gsap.matchMedia();
@@ -211,9 +175,9 @@ export const DigitalMarketingPage: React.FC<DigitalMarketingPageProps> = ({
       <section className="dm-hero" aria-labelledby="dm-hero-title">
         <div className="dm-hero-inner">
           <nav className="dm-breadcrumb" aria-label="Breadcrumb">
-            <button type="button" onClick={onHomeClick}>Home</button>
+            <SectionLink section="Home" onOpen={() => onNavigate('Home')}>Home</SectionLink>
             <span aria-hidden="true">/</span>
-            <button type="button" onClick={onServicesClick}>Services</button>
+            <SectionLink section="Services" onOpen={() => onNavigate('Services')}>Services</SectionLink>
             <span aria-hidden="true">/</span>
             <span aria-current="page">Digital Marketing</span>
           </nav>
@@ -221,10 +185,10 @@ export const DigitalMarketingPage: React.FC<DigitalMarketingPageProps> = ({
           <div className="dm-hero-copy">
             <span className="dm-overline">DIGITAL MARKETING</span>
             <h1 id="dm-hero-title" className="dm-hero-title">
-              <span>One clear strategy.</span>
-              <strong>More ways to grow.</strong>
+              <span>Digital Marketing Services</span>
+              <strong>Built on One Clear Plan.</strong>
             </h1>
-            <p>Explore focused services for planning, advertising, content and measurable marketing.</p>
+            <p>Strategy, Google Ads, Meta Ads, content, email and analytics, planned together to bring your business measurable enquiries.</p>
           </div>
 
           <div className="dm-hero-art" aria-hidden="true">
@@ -249,13 +213,13 @@ export const DigitalMarketingPage: React.FC<DigitalMarketingPageProps> = ({
       <section className="dm-list" aria-labelledby="dm-list-title">
         <div className="dm-list-inner">
           <header className="dm-list-header">
-            <h2 id="dm-list-title">Explore our digital marketing services.</h2>
+            <h2 id="dm-list-title">Explore Our Digital Marketing Services.</h2>
             <p>Choose a focused service or bring them together in one connected plan.</p>
           </header>
 
           <div className="dm-grid">
             {SERVICES.map((service, index) => (
-              <article className="dm-card" key={service.id} role="link" tabIndex={0} onClick={() => openDigitalService(service.id)} onKeyDown={(event) => { if (event.key === 'Enter' || event.key === ' ') openDigitalService(service.id); }}>
+              <article className="dm-card" key={service.id} onClick={() => onNavigate(service.title)}>
                 <span className="dm-card-number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
                 <span className="dm-card-icon" aria-hidden="true">{DIGITAL_ICONS[service.icon]}</span>
                 <div className="dm-card-body">
@@ -265,10 +229,10 @@ export const DigitalMarketingPage: React.FC<DigitalMarketingPageProps> = ({
                     <ul className="dm-tags" aria-label={`${service.title} includes`}>
                       {service.tags.map((tag) => <li className="dm-tag" key={tag}>{tag}</li>)}
                     </ul>
-                    <button type="button" className="dm-card-link" onClick={(event) => { event.stopPropagation(); openDigitalService(service.id); }}>
+                    <SectionLink className="dm-card-link" section={service.title} aria-label={`View Service: ${service.title}`} onOpen={() => onNavigate(service.title)}>
                       <span>View Service</span>
                       <ArrowRight size={16} strokeWidth={2} aria-hidden="true" />
-                    </button>
+                    </SectionLink>
                   </div>
                 </div>
               </article>
@@ -277,14 +241,16 @@ export const DigitalMarketingPage: React.FC<DigitalMarketingPageProps> = ({
         </div>
       </section>
 
+      <HubGuide section="Digital Marketing" onNavigate={onNavigate} />
+
       <ServicesCta
-        title="Not sure which service fits your goals?"
+        title="Not Sure Which Service Fits Your Goals?"
         subtitle="Let’s build a suitable plan together."
-        onCtaClick={onContactClick}
+        onCtaClick={() => onNavigate('Contact')}
       />
 
       <div className="dm-back">
-        <button type="button" onClick={onServicesClick}>
+        <button type="button" onClick={() => onNavigate('Services')}>
           <ArrowLeft size={18} aria-hidden="true" />
           <span>Back to All Services</span>
         </button>

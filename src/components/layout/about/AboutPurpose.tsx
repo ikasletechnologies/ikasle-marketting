@@ -84,9 +84,9 @@ export const AboutPurpose: React.FC = () => {
             OUR PHILOSOPHY
           </span>
           <h2 id="about-purpose-title">
-            <span className="about-purpose-title-main">Clear purpose.</span>
+            <span className="about-purpose-title-main">Clear Purpose.</span>
             <br />
-            <span className="about-purpose-highlight">Creative direction.</span>
+            <span className="about-purpose-highlight">Creative Direction.</span>
           </h2>
           <p className="about-purpose-sub">
             Every decision we make balances strategic clarity with creative craft—built to move your brand forward.

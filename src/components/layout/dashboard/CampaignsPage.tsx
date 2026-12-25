@@ -93,7 +93,7 @@ export const CampaignsPage: React.FC<CampaignsPageProps> = ({ onNavigate }) => {
   return (
     <DashboardShell
       active="Campaigns Dashboard"
-      title="Campaign performance"
+      title="Campaign Performance"
       subtitle="Cost per lead, acquisition cost and budget pacing across every active campaign."
       onNavigate={onNavigate}
     >

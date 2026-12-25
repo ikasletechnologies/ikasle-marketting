@@ -2,6 +2,7 @@ import React, { useCallback, useRef, useState } from 'react';
 import type { CSSProperties, ReactNode } from 'react';
 import type { LucideIcon } from 'lucide-react';
 import { useInView, useInterval, usePrefersReducedMotion } from '../../../hooks/motion';
+import { SectionLink } from './SectionLink';
 import './PageHero.css';
 
 export interface PageHeroProps {
@@ -59,7 +60,7 @@ export const PageHero: React.FC<PageHeroProps> = ({
       <div className="ph-container">
         <div className="ph-content">
           <nav className="ph-breadcrumb" aria-label="Breadcrumb" style={{ '--i': 0 } as CSSProperties}>
-            <button type="button" onClick={onHomeClick}>Home</button>
+            <SectionLink section="Home" onOpen={onHomeClick}>Home</SectionLink>
             <span aria-hidden="true">/</span>
             <span aria-current="page">{pageName}</span>
           </nav>

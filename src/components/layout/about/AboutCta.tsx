@@ -80,7 +80,7 @@ export const AboutCta: React.FC<AboutCtaProps> = ({ onCtaClick }) => {
       <div className="about-cta-inner">
         <div className="about-cta-copy">
           <span className="about-cta-eyebrow">LET’S TALK</span>
-          <h2 id="about-cta-title">Let’s shape your next chapter.</h2>
+          <h2 id="about-cta-title">Let’s Shape Your Next Chapter.</h2>
         </div>
 
         <button className="about-cta-button cursor-target" data-cursor-label="Contact" type="button" onClick={onCtaClick}>

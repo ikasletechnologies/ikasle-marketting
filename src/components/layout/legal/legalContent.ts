@@ -40,7 +40,7 @@ export const PRIVACY: LegalDocument = {
     },
     {
       id: 'information-we-collect',
-      title: 'Information we collect',
+      title: 'Information We Collect',
       body: ['We only collect information that helps us respond to you and improve our work.'],
       list: [
         'Details you give us, such as your name, email address, phone number and message when you use our contact form.',
@@ -50,7 +50,7 @@ export const PRIVACY: LegalDocument = {
     },
     {
       id: 'how-we-use-it',
-      title: 'How we use your information',
+      title: 'How We Use Your Information',
       list: [
         'To reply to your enquiries and provide the services you request.',
         'To plan, deliver and improve our marketing work and our website.',
@@ -60,7 +60,7 @@ export const PRIVACY: LegalDocument = {
     },
     {
       id: 'cookies',
-      title: 'Cookies and analytics',
+      title: 'Cookies and Analytics',
       body: [
         'We may use cookies and similar technologies to understand how visitors use our site and to keep it working properly.',
         'You can control or delete cookies through your browser settings. Disabling some cookies may affect how parts of the site work.',
@@ -68,7 +68,7 @@ export const PRIVACY: LegalDocument = {
     },
     {
       id: 'sharing',
-      title: 'Sharing your information',
+      title: 'Sharing Your Information',
       body: [
         'We do not sell your personal information. We share it only with trusted service providers who help us run our business, such as hosting, analytics and email tools, and only as needed to do their job.',
         'We may also disclose information when required by law or to protect our rights.',
@@ -76,7 +76,7 @@ export const PRIVACY: LegalDocument = {
     },
     {
       id: 'retention-security',
-      title: 'Retention and security',
+      title: 'Retention and Security',
       body: [
         'We keep your information only as long as needed for the purposes above or as the law requires.',
         'We use reasonable technical and organisational measures to protect it. No online service can be completely secure, so we cannot guarantee absolute security.',
@@ -84,7 +84,7 @@ export const PRIVACY: LegalDocument = {
     },
     {
       id: 'your-rights',
-      title: 'Your rights',
+      title: 'Your Rights',
       body: [
         'Depending on where you live, you may have the right to access, correct, delete or restrict the use of your personal information, or to object to certain processing.',
         'To make a request, please use the Contact page and tell us what you would like us to do.',
@@ -92,7 +92,7 @@ export const PRIVACY: LegalDocument = {
     },
     {
       id: 'changes',
-      title: 'Changes to this policy',
+      title: 'Changes to This Policy',
       body: [
         'We may update this policy from time to time. The date at the top shows when it was last changed. Continued use of the site means you accept the updated policy.',
       ],
@@ -108,21 +108,21 @@ export const TERMS: LegalDocument = {
   sections: [
     {
       id: 'acceptance',
-      title: 'Acceptance of terms',
+      title: 'Acceptance of Terms',
       body: [
         'By accessing this website or engaging IKASLĒ Marketing, you agree to these terms. If you do not agree, please do not use the site.',
       ],
     },
     {
       id: 'services',
-      title: 'Our services',
+      title: 'Our Services',
       body: [
         'We provide digital marketing services including strategy, social media, SEO and branding. The exact scope, timelines and fees for each project are agreed in writing before work begins.',
       ],
     },
     {
       id: 'client-responsibilities',
-      title: 'Client responsibilities',
+      title: 'Client Responsibilities',
       list: [
         'Provide accurate information, assets and approvals on time.',
         'Make sure you have the right to use any content, logos or materials you give us.',
@@ -131,7 +131,7 @@ export const TERMS: LegalDocument = {
     },
     {
       id: 'payments',
-      title: 'Fees and payment',
+      title: 'Fees and Payment',
       body: [
         'Fees and payment schedules are set out in each proposal or agreement. Unless agreed otherwise, invoices are due by the date shown on the invoice.',
         'Marketing results depend on many factors outside our control, so we cannot guarantee specific rankings, traffic or sales outcomes.',
@@ -139,7 +139,7 @@ export const TERMS: LegalDocument = {
     },
     {
       id: 'intellectual-property',
-      title: 'Intellectual property',
+      title: 'Intellectual Property',
       body: [
         'Unless an agreement says otherwise, final approved deliverables become yours once payment is complete. We keep ownership of our tools, methods, templates and any pre-existing materials.',
         'The content on this website, including text, graphics and logos, belongs to IKASLĒ Marketing and may not be copied or reused without permission.',
@@ -147,12 +147,12 @@ export const TERMS: LegalDocument = {
     },
     {
       id: 'acceptable-use',
-      title: 'Acceptable use',
+      title: 'Acceptable Use',
       body: ['You agree not to misuse the site, including by attempting to disrupt it, gain unauthorised access, or use it for unlawful purposes.'],
     },
     {
       id: 'liability',
-      title: 'Limitation of liability',
+      title: 'Limitation of Liability',
       body: [
         'To the fullest extent permitted by law, IKASLĒ Marketing is not liable for indirect or consequential losses arising from your use of the site or our services.',
         'The website and its content are provided "as is" without warranties of any kind.',
@@ -167,7 +167,7 @@ export const TERMS: LegalDocument = {
     },
     {
       id: 'changes',
-      title: 'Changes to these terms',
+      title: 'Changes to These Terms',
       body: [
         'We may update these terms from time to time. The date at the top shows the latest version. Continued use of the site means you accept the changes.',
       ],
@@ -182,7 +182,7 @@ export const TERMS: LegalDocument = {
 
 export const FAQ_GROUPS: FaqGroup[] = [
   {
-    title: 'Working with us',
+    title: 'Working with Us',
     items: [
       {
         question: 'What does IKASLĒ Marketing do?',
@@ -202,7 +202,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
     ],
   },
   {
-    title: 'Services & results',
+    title: 'Services & Results',
     items: [
       {
         question: 'Which services can I choose from?',
@@ -222,7 +222,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
     ],
   },
   {
-    title: 'Process & support',
+    title: 'Process & Support',
     items: [
       {
         question: 'What does your process look like?',
@@ -252,14 +252,14 @@ export const COOKIES: LegalDocument = {
   sections: [
     {
       id: 'what-are-cookies',
-      title: 'What are cookies?',
+      title: 'What Are Cookies?',
       body: [
         'Cookies are small text files stored on your browser or device when you visit a website. They help websites remember preferences, keep features working smoothly, and understand how visitors interact with pages.',
       ],
     },
     {
       id: 'types-we-use',
-      title: 'Types of cookies we use',
+      title: 'Types of Cookies We Use',
       list: [
         'Essential cookies: Required for core site navigation, form security, and reliable page delivery.',
         'Performance & analytics cookies: Help us understand page visits, traffic sources, and how visitors use our site so we can improve content and speed.',
@@ -268,14 +268,14 @@ export const COOKIES: LegalDocument = {
     },
     {
       id: 'managing-cookies',
-      title: 'Managing your cookie preferences',
+      title: 'Managing Your Cookie Preferences',
       body: [
         'You can control, block, or delete cookies at any time through your browser settings. Please note that disabling essential cookies may affect how certain features on our site behave.',
       ],
     },
     {
       id: 'contact',
-      title: 'Questions about this policy',
+      title: 'Questions About This Policy',
       body: [
         'If you have any questions about how we use cookies, email us at business@ikasle.in or reach out via our Contact page.',
       ],

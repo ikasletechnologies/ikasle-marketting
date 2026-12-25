@@ -4,7 +4,7 @@
  */
 import { NOT_FOUND_SECTION, PRIVATE_SECTIONS, ROUTES } from '../routes.ts';
 import { BLOG_POSTS, blogPostPath, getPostBySlug } from '../content/blog/posts.ts';
-import { DEFAULT_OG_IMAGE, SITE_NAME, getSectionMeta, titleFor, type PageMeta } from './meta.ts';
+import { DEFAULT_OG_IMAGE, getSectionMeta, titleFor, type PageMeta } from './meta.ts';
 import { getJobPages } from './jobs.ts';
 
 /** Meta for /blogs/<slug>; unknown slugs get a noindex "not found" entry. */
@@ -12,13 +12,16 @@ export function getBlogPostMeta(slug: string): PageMeta {
   const post = getPostBySlug(slug);
   if (!post) return { ...getSectionMeta(NOT_FOUND_SECTION), title: titleFor('Article not found') };
   return {
-    title: `${post.title} | ${SITE_NAME}`,
+    title: titleFor(post.seoTitle ?? post.title),
+    name: post.title,
     description: post.excerpt,
     path: blogPostPath(post.slug),
     image: DEFAULT_OG_IMAGE,
     type: 'article',
     noindex: false,
     publishedAt: post.publishedAt,
+    category: post.category,
+    tags: post.tags,
   };
 }
 

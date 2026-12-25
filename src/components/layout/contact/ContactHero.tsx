@@ -148,10 +148,10 @@ export const ContactHero: React.FC<ContactHeroProps> = ({ onHomeClick }) => {
       id="contact-hero"
       badge="Let’s connect"
       BadgeIcon={MessageCircle}
-      titleTop="Great ideas start"
-      titleLead="with a"
-      words={['conversation', 'quick call', 'hello', 'coffee chat']}
-      description="Have a question or a project in mind? Call, WhatsApp or send an enquiry: whichever suits you."
+      titleTop="Contact Our Team"
+      titleLead="for a"
+      words={['Conversation', 'Quick Call', 'Quote', 'Coffee Chat']}
+      description="Talk to our Coimbatore office about digital marketing, social media, SEO or branding. Call, WhatsApp or send an enquiry."
       pageName="Contact"
       onHomeClick={onHomeClick}
       actions={
